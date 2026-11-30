@@ -2,7 +2,7 @@
 
 [返回首页](README.md) · [月度归档](archive/index.md)
 
-更新日期：2026-11-29。收录 276 个项目。500–999 Star 须近一年有代码更新且 Star 增长 ≥ 30%。1,000 Star 及以上须近三年有代码更新。
+更新日期：2026-11-30。收录 275 个项目。500–999 Star 须近一年有代码更新且 Star 增长 ≥ 30%。1,000 Star 及以上须近三年有代码更新。
 
 涨幅按窗口内最早一条有效 Star 快照与当前值比较，缺少历史快照时无法验证增长。
 
@@ -24,555 +24,553 @@
 
 | 排名 | 项目 | ⭐ | 分类 | 市场/因子 | 语言 | 最近代码更新 | 核验日期 | 一年内已观测涨幅 |
 |---:|---|---:|---|---|---|---|---|---|
-| 1 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124073 | Agent | 未明确（需查文档） | TypeScript | 2026-11-25 | 2026-11-29 | +1.7%（自 2026-11-11） |
-| 2 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 75840 | Agent | 虚拟货币、期货 | Python | 2026-11-29 | 2026-11-29 | +0.7%（自 2026-11-11） |
-| 3 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75240 | Agent | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-29 | +7.9%（自 2026-11-11） |
-| 4 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | 57374 | 工具 | 虚拟货币 | Python | 2026-11-28 | 2026-11-29 | — |
-| 5 | [microsoft/qlib](https://github.com/microsoft/qlib) | 50683 | Agent | 未明确（需查文档） | Python | 2026-11-04 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 6 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 48287 | 工具 | 未明确（需查文档） | Python | 2026-04-13 | 2026-11-29 | +1.4%（自 2026-11-11） |
-| 7 | [vnpy/vnpy](https://github.com/vnpy/vnpy) | 46542 | 交易框架 | 未明确（需查文档） | Python | 2026-11-11 | 2026-11-29 | — |
-| 8 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | 45027 | 工具 | 虚拟货币 | Python | 2026-11-27 | 2026-11-29 | — |
-| 9 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39240 | Agent | 未明确（需查文档） | Python | 2026-11-28 | 2026-11-29 | +6.6%（自 2026-10-27） |
-| 10 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30628 | Agent | 未明确（需查文档） | Python | 2026-11-27 | 2026-11-29 | +3.4%（自 2026-11-11） |
-| 11 | [virattt/dexter](https://github.com/virattt/dexter) | 28045 | Agent | 未明确（需查文档） | TypeScript | 2026-09-23 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 12 | [mementum/backtrader](https://github.com/mementum/backtrader) | 23830 | 交易框架 | 未明确（需查文档） | Python | 2024-08-19 | 2026-11-29 | +0.5%（自 2026-11-11） |
-| 13 | [akfamily/akshare](https://github.com/akfamily/akshare) | 23515 | 工具 | A股、期货 | Python | 2026-11-25 | 2026-11-29 | +1.0%（自 2026-11-11） |
-| 14 | [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | 23414 | Agent | 未明确（需查文档） | Python | 2026-06-11 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 15 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22776 | 交易框架 | 未明确（需查文档） | C# | 2026-11-27 | 2026-11-29 | +1.3%（自 2026-11-11） |
-| 16 | [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22112 | Agent | 未明确（需查文档） | Jupyter Notebook | 2026-11-27 | 2026-11-29 | +2.5%（自 2026-10-27） |
-| 17 | [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | 21737 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-11-18 | 2026-11-29 | +0.3%（自 2026-11-22） |
-| 18 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | 21425 | Agent | 虚拟货币 | Python | 2026-11-27 | 2026-11-29 | — |
-| 19 | [quantopian/zipline](https://github.com/quantopian/zipline) | 20274 | 工具 | 未明确（需查文档） | Python | 2024-02-13 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 20 | [bbfamily/abu](https://github.com/bbfamily/abu) | 19277 | 工具 | 虚拟货币、期货 | Python | 2026-10-16 | 2026-11-29 | +0.6%（自 2026-11-11） |
-| 21 | [UFund-Me/Qbot](https://github.com/UFund-Me/Qbot) | 18882 | 论文研究 | 虚拟货币 | Jupyter Notebook | 2026-03-11 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 22 | [myhhub/stock](https://github.com/myhhub/stock) | 15444 | 交易框架 | 未明确（需查文档） | Python | 2026-04-02 | 2026-11-29 | +2.3%（自 2026-11-11） |
-| 23 | [xcanwin/KeepChatGPT](https://github.com/xcanwin/KeepChatGPT) | 14886 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-11 | 2026-11-29 | -0.0%（自 2026-11-11） |
-| 24 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14069 | Agent | 虚拟货币、因子 | Python | 2026-11-29 | 2026-11-29 | +7.0%（自 2026-10-27） |
-| 25 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13361 | Agent | 美股、虚拟货币 | Go | 2026-11-04 | 2026-11-29 | +1.5%（自 2026-10-27） |
-| 26 | [wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter) | 13191 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-09 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 27 | [simonlin1212/a-stock-data](https://github.com/simonlin1212/a-stock-data) | 12101 | Agent | A股、期货 | Python | 2026-11-28 | 2026-11-29 | +8.4%（自 2026-10-27） |
-| 28 | [yutiansut/QUANTAXIS](https://github.com/yutiansut/QUANTAXIS) | 11398 | 交易框架 | 期货 | Python | 2026-09-18 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 29 | [daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming) | 11172 | 工具 | 未明确（需查文档） | Java | 2026-04-15 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 30 | [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | 11172 | 交易框架 | 虚拟货币 | C# | 2026-11-27 | 2026-11-29 | — |
-| 31 | [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) | 11070 | Agent | 虚拟货币 | Python | 2026-03-09 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 32 | [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki) | 10601 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-23 | 2026-11-29 | +1.0%（自 2026-11-11） |
-| 33 | [shidenggui/easytrader](https://github.com/shidenggui/easytrader) | 10284 | 工具 | 未明确（需查文档） | Python | 2026-10-16 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 34 | [JessYanCoding/MVPArms](https://github.com/JessYanCoding/MVPArms) | 10219 | 工具 | 未明确（需查文档） | Java | 2026-11-04 | 2026-11-29 | -0.0%（自 2026-11-11） |
-| 35 | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 10061 | 交易框架 | 未明确（需查文档） | Python | 2026-10-20 | 2026-11-29 | +47.5%（自 2026-11-11） |
-| 36 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | 9976 | 论文研究 | 虚拟货币 | Python | 2026-11-28 | 2026-11-29 | +4.4%（自 2026-10-27） |
-| 37 | [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) | 9321 | 工具 | 未明确（需查文档） | Go | 2026-11-29 | 2026-11-29 | +342.4%（自 2026-11-11） |
-| 38 | [kernc/backtesting.py](https://github.com/kernc/backtesting.py) | 9313 | 交易框架 | 未明确（需查文档） | Python | 2026-08-05 | 2026-11-29 | +1.0%（自 2026-11-11） |
-| 39 | [Rockyzsu/stock](https://github.com/Rockyzsu/stock) | 9161 | 工具 | 未明确（需查文档） | Python | 2026-04-17 | 2026-11-29 | +1.5%（自 2026-11-11） |
-| 40 | [sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X) | 8922 | 工具 | A股 | Python | 2026-07-10 | 2026-11-29 | +3.6%（自 2026-11-11） |
-| 41 | [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | 8847 | 工具 | 美股、虚拟货币 | Python | 2026-11-28 | 2026-11-29 | +1.6%（自 2026-10-27） |
-| 42 | [ccxt/binance-trade-bot](https://github.com/ccxt/binance-trade-bot) | 8843 | 工具 | 虚拟货币 | Python | 2025-03-12 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 43 | [lihaoyun6/QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) | 8823 | 工具 | 未明确（需查文档） | Swift | 2025-06-11 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 44 | [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8492 | Agent | 未明确（需查文档） | Python | 2026-10-24 | 2026-11-29 | +1.0%（自 2026-11-11） |
-| 45 | [timercrack/trader](https://github.com/timercrack/trader) | 8483 | 工具 | 期货 | C | 2026-02-28 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 46 | [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) | 8399 | 工具 | 未明确（需查文档） | Python | 2026-11-27 | 2026-11-29 | +12.3%（自 2026-11-11） |
-| 47 | [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | 8390 | Agent | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-29 | +32.0%（自 2026-10-27） |
-| 48 | [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) | 8295 | 工具 | A股 | Go | 2026-11-29 | 2026-11-29 | +2.2%（自 2026-11-11） |
-| 49 | [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) | 7726 | 工具 | A股 | Python | 2026-11-23 | 2026-11-29 | +1.9%（自 2026-11-11） |
-| 50 | [TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice) | 7525 | Agent | 虚拟货币 | TypeScript | 2026-11-29 | 2026-11-29 | +2.0%（自 2026-10-27） |
-| 51 | [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) | 7352 | Agent | 未明确（需查文档） | Python | 2026-02-19 | 2026-11-29 | +1.1%（自 2026-11-11） |
-| 52 | [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | 6994 | 论文研究 | 虚拟货币 | Python | 2026-11-28 | 2026-11-29 | +1.9%（自 2026-10-27） |
-| 53 | [hugo2046/QuantsPlaybook](https://github.com/hugo2046/QuantsPlaybook) | 6946 | 论文研究 | 未明确（需查文档） | Jupyter Notebook | 2026-10-03 | 2026-11-29 | +1.1%（自 2026-11-11） |
-| 54 | [ricequant/rqalpha](https://github.com/ricequant/rqalpha) | 6904 | 交易框架 | 期货 | Python | 2026-10-28 | 2026-11-29 | +0.9%（自 2026-10-27） |
-| 55 | [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | 6751 | Agent | 未明确（需查文档） | Python | 2026-05-11 | 2026-11-29 | +1.1%（自 2026-11-11） |
-| 56 | [waditu/czsc](https://github.com/waditu/czsc) | 6654 | 工具 | A股、期货 | Rust | 2026-11-08 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 57 | [wondertrader/wondertrader](https://github.com/wondertrader/wondertrader) | 6459 | 工具 | 期货 | C++ | 2026-09-01 | 2026-11-29 | — |
-| 58 | [cmliu/WorkerVless2sub](https://github.com/cmliu/WorkerVless2sub) | 6341 | 工具 | 未明确（需查文档） | JavaScript | 2026-09-11 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 59 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6275 | 工具 | 虚拟货币、期货 | Go | 2026-06-28 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 60 | [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | 6188 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-07-07 | 2026-11-29 | +0.5%（自 2026-11-11） |
-| 61 | [fmzquant/strategies](https://github.com/fmzquant/strategies) | 6066 | 工具 | 未明确（需查文档） |  | 2025-04-30 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 62 | [WeiYe-Jing/datax-web](https://github.com/WeiYe-Jing/datax-web) | 6025 | 工具 | 未明确（需查文档） | Java | 2024-06-02 | 2026-11-29 | -0.0%（自 2026-11-11） |
-| 63 | [Mathieu2301/TradingView-API](https://github.com/Mathieu2301/TradingView-API) | 5973 | 交易框架 | 虚拟货币 | TypeScript | 2026-11-14 | 2026-11-29 | +3.7%（自 2026-10-27） |
-| 64 | [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) | 5827 | 论文研究 | 虚拟货币 | JavaScript | 2026-11-14 | 2026-11-29 | — |
-| 65 | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies) | 5688 | 工具 | 虚拟货币 | Python | 2026-09-08 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 66 | [CryptoSignal/Crypto-Signal](https://github.com/CryptoSignal/Crypto-Signal) | 5667 | 工具 | 虚拟货币 | Python | 2024-07-07 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 67 | [chrisleekr/binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) | 5629 | Agent | 虚拟货币 | TypeScript | 2026-11-22 | 2026-11-29 | +0.7%（自 2026-10-27） |
-| 68 | [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 5574 | 工具 | 因子 | Python | 2026-11-29 | 2026-11-29 | +1.9%（自 2026-10-27） |
-| 69 | [1nchaos/adata](https://github.com/1nchaos/adata) | 5439 | 工具 | A股 | Python | 2026-10-31 | 2026-11-29 | +1.0%（自 2026-11-11） |
-| 70 | [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) | 5352 | 交易框架 | 虚拟货币、期货 | Python | 2026-11-28 | 2026-11-29 | +4.0%（自 2026-10-27） |
-| 71 | [WeThinkIn/AIGC-Interview-Book](https://github.com/WeThinkIn/AIGC-Interview-Book) | 5331 | Agent | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-29 | +2.3%（自 2026-11-11） |
-| 72 | [shinnytech/tqsdk-python](https://github.com/shinnytech/tqsdk-python) | 5164 | 工具 | 期货 | Python | 2026-11-25 | 2026-11-29 | +0.6%（自 2026-11-11） |
-| 73 | [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | 5151 | 交易框架 | 虚拟货币 | Rust | 2025-12-23 | 2026-11-29 | +1.5%（自 2026-11-11） |
-| 74 | [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) | 5069 | 工具 | 未明确（需查文档） | Python | 2026-10-14 | 2026-11-29 | +4.1%（自 2026-11-11） |
-| 75 | [shibing624/text2vec](https://github.com/shibing624/text2vec) | 4971 | 工具 | 未明确（需查文档） | Python | 2026-02-14 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 76 | [RomelTorres/alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | 4943 | 工具 | 虚拟货币 | Python | 2026-07-26 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 77 | [MemeCalculate/moyin-creator](https://github.com/MemeCalculate/moyin-creator) | 4890 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-26 | 2026-11-29 | +1.1%（自 2026-11-11） |
-| 78 | [skyming/iOS-Performance-Optimization](https://github.com/skyming/iOS-Performance-Optimization) | 4883 | 工具 | 未明确（需查文档） | Objective-C | 2025-07-05 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 79 | [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 4830 | 工具 | 虚拟货币、期货 |  | 2026-10-03 | 2026-11-29 | +8.5%（自 2026-11-11） |
-| 80 | [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) | 4715 | Agent | A股 | HTML | 2026-11-27 | 2026-11-29 | +14.2%（自 2026-11-12） |
-| 81 | [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | 4627 | 工具 | 因子 | C++ | 2026-11-04 | 2026-11-29 | +0.5%（自 2026-11-11） |
-| 82 | [quantopian/alphalens](https://github.com/quantopian/alphalens) | 4529 | 工具 | 因子 | Jupyter Notebook | 2024-02-12 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 83 | [LLMQuant/quant-wiki](https://github.com/LLMQuant/quant-wiki) | 4477 | 工具 | 未明确（需查文档） |  | 2026-04-16 | 2026-11-29 | +0.7%（自 2026-11-11） |
-| 84 | [matplotlib/mplfinance](https://github.com/matplotlib/mplfinance) | 4475 | 工具 | 未明确（需查文档） | Python | 2024-08-08 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 85 | [shashankvemuri/Finance](https://github.com/shashankvemuri/Finance) | 4414 | 交易框架 | 未明确（需查文档） | Python | 2026-09-12 | 2026-11-29 | +4.6%（自 2026-09-11） |
-| 86 | [zvtvz/zvt](https://github.com/zvtvz/zvt) | 4345 | 交易框架 | 虚拟货币 | Python | 2026-07-01 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 87 | [cybergeekgyan/Quant-Developers-Resources](https://github.com/cybergeekgyan/Quant-Developers-Resources) | 4205 | 论文研究 | 未明确（需查文档） | Python | 2026-09-19 | 2026-11-29 | +6.7%（自 2026-09-19） |
-| 88 | [Micro-sheep/efinance](https://github.com/Micro-sheep/efinance) | 4194 | 交易框架 | 期货 | Python | 2026-07-17 | 2026-11-29 | +0.6%（自 2026-11-11） |
-| 89 | [donknap/dpanel](https://github.com/donknap/dpanel) | 4185 | 工具 | 未明确（需查文档） | Go | 2026-11-27 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 90 | [Hacker233/resume-design](https://github.com/Hacker233/resume-design) | 4132 | 工具 | 未明确（需查文档） | Vue | 2026-04-20 | 2026-11-29 | +0.5%（自 2026-11-11） |
-| 91 | [simonlin1212/TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock) | 4063 | Agent | A股 | Python | 2026-10-30 | 2026-11-29 | +2.9%（自 2026-11-11） |
-| 92 | [Nixtla/nixtla](https://github.com/Nixtla/nixtla) | 4054 | Agent | 未明确（需查文档） | Jupyter Notebook | 2026-11-24 | 2026-11-29 | — |
-| 93 | [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading) | 3982 | 论文研究 | 未明确（需查文档） | Python | 2026-09-18 | 2026-11-29 | +7.3%（自 2026-09-18） |
-| 94 | [simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 3970 | Agent | A股 | TypeScript | 2026-11-28 | 2026-11-29 | +12.9%（自 2026-11-07） |
-| 95 | [Jon-Becker/prediction-market-analysis](https://github.com/Jon-Becker/prediction-market-analysis) | 3965 | 工具 | 未明确（需查文档） | Python | 2026-10-29 | 2026-11-29 | +0.7%（自 2026-11-11） |
-| 96 | [mpquant/Ashare](https://github.com/mpquant/Ashare) | 3954 | 论文研究 | A股 | Python | 2025-12-24 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 97 | [gaboolic/rime-frost](https://github.com/gaboolic/rime-frost) | 3872 | 工具 | 未明确（需查文档） | Lua | 2026-11-29 | 2026-11-29 | +1.3%（自 2026-11-11） |
-| 98 | [cuemacro/finmarketpy](https://github.com/cuemacro/finmarketpy) | 3831 | 交易框架 | 未明确（需查文档） | Python | 2026-04-16 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 99 | [fasiondog/hikyuu](https://github.com/fasiondog/hikyuu) | 3796 | 交易框架 | 未明确（需查文档） | C++ | 2026-11-26 | 2026-11-29 | +4.5%（自 2026-10-27） |
-| 100 | [ctubio/Krypto-trading-bot](https://github.com/ctubio/Krypto-trading-bot) | 3736 | 工具 | 虚拟货币 | C++ | 2024-12-15 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 101 | [edtechre/pybroker](https://github.com/edtechre/pybroker) | 3730 | 交易框架 | 虚拟货币 | Python | 2026-11-28 | 2026-11-29 | +1.9%（自 2026-10-27） |
-| 102 | [shidenggui/easyquant](https://github.com/shidenggui/easyquant) | 3701 | 交易框架 | 未明确（需查文档） | Python | 2025-03-27 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 103 | [himself65/finance-skills](https://github.com/himself65/finance-skills) | 3620 | Agent | 未明确（需查文档） | JavaScript | 2026-11-04 | 2026-11-29 | +4.6%（自 2026-10-27） |
-| 104 | [Haehnchen/crypto-trading-bot](https://github.com/Haehnchen/crypto-trading-bot) | 3552 | 工具 | 虚拟货币 | TypeScript | 2026-08-02 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 105 | [iterativv/NostalgiaForInfinity](https://github.com/iterativv/NostalgiaForInfinity) | 3549 | 工具 | 虚拟货币 | Python | 2026-11-29 | 2026-11-29 | +4.0%（自 2026-09-16） |
-| 106 | [mhallsmoore/qstrader](https://github.com/mhallsmoore/qstrader) | 3492 | 交易框架 | 未明确（需查文档） | Python | 2024-06-30 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 107 | [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) | 3470 | 工具 | 虚拟货币 | Go | 2026-11-27 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 108 | [jones2000/HQChart](https://github.com/jones2000/HQChart) | 3431 | 工具 | A股、虚拟货币、期货 | JavaScript | 2026-11-24 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 109 | [liyupi/sql-generator](https://github.com/liyupi/sql-generator) | 3412 | 工具 | 未明确（需查文档） | Vue | 2026-11-23 | 2026-11-29 | +0.1%（自 2026-11-23） |
-| 110 | [LLMQuant/quant-mind](https://github.com/LLMQuant/quant-mind) | 3262 | Agent | 未明确（需查文档） | Python | 2026-08-15 | 2026-11-29 | +4.2%（自 2026-11-11） |
-| 111 | [AlphaGBM/skills](https://github.com/AlphaGBM/skills) | 3219 | Agent | 未明确（需查文档） | Python | 2026-11-28 | 2026-11-29 | +1.1%（自 2026-11-27） |
-| 112 | [hello245m/free-stockdb](https://github.com/hello245m/free-stockdb) | 3214 | 论文研究 | A股 | HTML | 2026-11-11 | 2026-11-29 | +1.7%（自 2026-11-11） |
-| 113 | [TradeMaster-NTU/TradeMaster](https://github.com/TradeMaster-NTU/TradeMaster) | 3142 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2025-06-04 | 2026-11-29 | +0.5%（自 2026-11-11） |
-| 114 | [bmoscon/cryptofeed](https://github.com/bmoscon/cryptofeed) | 3048 | 工具 | 虚拟货币 | Python | 2026-11-27 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 115 | [pmorissette/bt](https://github.com/pmorissette/bt) | 3046 | 交易框架 | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 116 | [0xemmkty/QuantMuse](https://github.com/0xemmkty/QuantMuse) | 3044 | 工具 | 未明确（需查文档） | Python | 2025-07-29 | 2026-11-29 | +1.9%（自 2026-11-11） |
-| 117 | [weslynn/AlphaTree-graphic-deep-neural-network](https://github.com/weslynn/AlphaTree-graphic-deep-neural-network) | 3028 | 论文研究 | 未明确（需查文档） |  | 2026-10-13 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 118 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | 3014 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-27 | 2026-11-29 | +140.9%（自 2026-11-11） |
-| 119 | [hosseinmoein/DataFrame](https://github.com/hosseinmoein/DataFrame) | 2997 | 工具 | 未明确（需查文档） | C++ | 2026-11-28 | 2026-11-29 | +0.2%（自 2026-10-27） |
-| 120 | [openctp/openctp](https://github.com/openctp/openctp) | 2997 | 工具 | A股、期货 | C++ | 2026-11-24 | 2026-11-29 | — |
-| 121 | [datawhalechina/whale-quant](https://github.com/datawhalechina/whale-quant) | 2971 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-11-22 | 2026-11-29 | +1.3%（自 2026-11-11） |
-| 122 | [binance/binance-connector-python](https://github.com/binance/binance-connector-python) | 2963 | 工具 | 虚拟货币 | Python | 2026-11-27 | 2026-11-29 | +1.1%（自 2026-09-20） |
-| 123 | [Open-Trader/opentrader](https://github.com/Open-Trader/opentrader) | 2953 | 工具 | 虚拟货币 | TypeScript | 2025-06-29 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 124 | [FinMind/FinMind](https://github.com/FinMind/FinMind) | 2939 | 工具 | 未明确（需查文档） | HTML | 2026-11-28 | 2026-11-29 | — |
-| 125 | [nickmccullum/algorithmic-trading-python](https://github.com/nickmccullum/algorithmic-trading-python) | 2928 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2024-06-20 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 126 | [xiaojinzi123/Component](https://github.com/xiaojinzi123/Component) | 2916 | 工具 | 未明确（需查文档） | Java | 2024-08-28 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 127 | [mpquant/MyTT](https://github.com/mpquant/MyTT) | 2896 | 交易框架 | 虚拟货币、期货 | Python | 2026-06-13 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 128 | [codercup/unibest](https://github.com/codercup/unibest) | 2863 | 工具 | 未明确（需查文档） | TypeScript | 2026-03-28 | 2026-11-29 | -0.0%（自 2026-11-11） |
-| 129 | [neavo/LinguaGacha](https://github.com/neavo/LinguaGacha) | 2817 | Agent | 未明确（需查文档） | TypeScript | 2026-11-29 | 2026-11-29 | +5.2%（自 2026-11-11） |
-| 130 | [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | 2800 | Agent | 未明确（需查文档） | Java | 2026-11-23 | 2026-11-29 | +1.0%（自 2026-11-11） |
-| 131 | [yasinkuyu/binance-trader](https://github.com/yasinkuyu/binance-trader) | 2763 | 工具 | 虚拟货币 | Python | 2026-01-03 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 132 | [wquguru/nof0](https://github.com/wquguru/nof0) | 2755 | Agent | 虚拟货币 | Go | 2025-12-07 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 133 | [likaia/nginxpulse](https://github.com/likaia/nginxpulse) | 2718 | 工具 | 未明确（需查文档） | Go | 2026-11-04 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 134 | [skfolio/skfolio](https://github.com/skfolio/skfolio) | 2682 | 交易框架 | 因子 | Python | 2026-11-29 | 2026-11-29 | — |
-| 135 | [akfamily/akquant](https://github.com/akfamily/akquant) | 2650 | 论文研究 | A股 | Python | 2026-11-27 | 2026-11-29 | +7.5%（自 2026-10-27） |
-| 136 | [Ocyss/boss-helper](https://github.com/Ocyss/boss-helper) | 2622 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-18 | 2026-11-29 | +3.9%（自 2026-11-11） |
-| 137 | [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) | 2597 | Agent | A股 | Python | 2026-11-27 | 2026-11-29 | +6.2%（自 2026-11-11） |
-| 138 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 2575 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-29 | 2026-11-29 | +357.4%（自 2026-11-25） |
-| 139 | [shirosaidev/stocksight](https://github.com/shirosaidev/stocksight) | 2563 | 工具 | 未明确（需查文档） | Python | 2023-12-05 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 140 | [xtuhcy/gecco](https://github.com/xtuhcy/gecco) | 2508 | 工具 | 未明确（需查文档） | Java | 2026-10-09 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 141 | [mlt131220/Astral3D](https://github.com/mlt131220/Astral3D) | 2500 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-16 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 142 | [blankly-finance/blankly](https://github.com/blankly-finance/blankly) | 2484 | 交易框架 | 虚拟货币 | Python | 2024-12-30 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 143 | [barter-rs/barter-rs](https://github.com/barter-rs/barter-rs) | 2380 | 交易框架 | 虚拟货币 | Rust | 2026-08-24 | 2026-11-29 | — |
-| 144 | [ginlix-ai/LangAlpha](https://github.com/ginlix-ai/LangAlpha) | 2351 | Agent | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-29 | +3.6%（自 2026-11-11） |
-| 145 | [warp-id/solana-trading-bot](https://github.com/warp-id/solana-trading-bot) | 2351 | 工具 | 虚拟货币 | TypeScript | 2024-08-10 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 146 | [feige996/unibest](https://github.com/feige996/unibest) | 2332 | 工具 | 未明确（需查文档） | Vue | 2026-11-09 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 147 | [tvjsx/trading-vue-js](https://github.com/tvjsx/trading-vue-js) | 2312 | 工具 | 虚拟货币 | JavaScript | 2024-06-24 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 148 | [Moonofweisheng/wot-design-uni](https://github.com/Moonofweisheng/wot-design-uni) | 2299 | 工具 | 未明确（需查文档） | TypeScript | 2026-09-24 | 2026-11-29 | -0.0%（自 2026-11-11） |
-| 149 | [mizhexiaoxiao/vue-fastapi-admin](https://github.com/mizhexiaoxiao/vue-fastapi-admin) | 2292 | 工具 | 未明确（需查文档） | Vue | 2025-07-04 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 150 | [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT) | 2291 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-10-12 | 2026-11-29 | +1.7%（自 2026-10-14） |
-| 151 | [joshyattridge/smart-money-concepts](https://github.com/joshyattridge/smart-money-concepts) | 2279 | 工具 | 虚拟货币 | Python | 2026-04-03 | 2026-11-29 | +3.2%（自 2026-11-11） |
-| 152 | [coding-kitties/investing-algorithm-framework](https://github.com/coding-kitties/investing-algorithm-framework) | 2276 | 交易框架 | 虚拟货币 | Python | 2026-11-28 | 2026-11-29 | +3.7%（自 2026-10-27） |
-| 153 | [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | 2259 | Agent | 美股、虚拟货币、期货 | Python | 2026-11-28 | 2026-11-29 | +4.0%（自 2026-10-27） |
-| 154 | [jiawanlong/Cesium-Examples](https://github.com/jiawanlong/Cesium-Examples) | 2235 | 工具 | 未明确（需查文档） | JavaScript | 2026-10-16 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 155 | [dou-jiang/codex-console](https://github.com/dou-jiang/codex-console) | 2207 | 工具 | 未明确（需查文档） | Python | 2026-08-06 | 2026-11-29 | -0.3%（自 2026-11-11） |
-| 156 | [enarjord/passivbot](https://github.com/enarjord/passivbot) | 2195 | 工具 | 虚拟货币、期货 | Python | 2026-11-28 | 2026-11-29 | +2.2%（自 2026-10-27） |
-| 157 | [continew-org/continew-admin](https://github.com/continew-org/continew-admin) | 2181 | 工具 | 未明确（需查文档） | Java | 2026-11-29 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 158 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | 2179 | 工具 | 未明确（需查文档） | Shell | 2026-11-29 | 2026-11-29 | +7.1%（自 2026-11-11） |
-| 159 | [phodal/ledge](https://github.com/phodal/ledge) | 2171 | 工具 | 未明确（需查文档） | TypeScript | 2023-12-05 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 160 | [jmfernandes/robin_stocks](https://github.com/jmfernandes/robin_stocks) | 2131 | 工具 | 虚拟货币 | Python | 2026-02-11 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 161 | [oficcejo/aiagents-stock](https://github.com/oficcejo/aiagents-stock) | 2115 | Agent | A股 | Python | 2026-10-10 | 2026-11-29 | +1.5%（自 2026-11-11） |
-| 162 | [frankiejun/serv00-play](https://github.com/frankiejun/serv00-play) | 2113 | 工具 | 未明确（需查文档） | Shell | 2026-11-29 | 2026-11-29 | -0.2%（自 2026-11-11） |
-| 163 | [liyupi/yuindex](https://github.com/liyupi/yuindex) | 2112 | 游戏 | 未明确（需查文档） | TypeScript | 2026-11-23 | 2026-11-29 | +0.0%（自 2026-11-23） |
-| 164 | [liyupi/sql-father-backend-public](https://github.com/liyupi/sql-father-backend-public) | 2101 | 工具 | 未明确（需查文档） | Java | 2026-11-23 | 2026-11-29 | +0.0%（自 2026-11-23） |
-| 165 | [LastAncientOne/Stock_Analysis_For_Quant](https://github.com/LastAncientOne/Stock_Analysis_For_Quant) | 2095 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2025-05-04 | 2026-11-29 | +0.3%（自 2026-11-11） |
-| 166 | [jundizhou/easy-stock](https://github.com/jundizhou/easy-stock) | 2089 | Agent | A股 | Go | 2026-11-25 | 2026-11-29 | +14.8%（自 2026-11-11） |
-| 167 | [chen-zeong/DTV](https://github.com/chen-zeong/DTV) | 2085 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-26 | 2026-11-29 | +2.0%（自 2026-11-11） |
-| 168 | [whittlem/pycryptobot](https://github.com/whittlem/pycryptobot) | 2060 | 交易框架 | 虚拟货币 | Python | 2026-03-26 | 2026-11-29 | -0.0%（自 2026-11-11） |
-| 169 | [virattt/ai-financial-agent](https://github.com/virattt/ai-financial-agent) | 2044 | Agent | 未明确（需查文档） | TypeScript | 2025-08-19 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 170 | [qusong0627/QuantMind](https://github.com/qusong0627/QuantMind) | 2043 | Agent | A股、期货、因子 | Python | 2026-11-29 | 2026-11-29 | +7.2%（自 2026-11-11） |
-| 171 | [zhangxiangliang/stock-api](https://github.com/zhangxiangliang/stock-api) | 2012 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-29 | 2026-11-29 | +0.6%（自 2026-11-11） |
-| 172 | [tkfy920/qstock](https://github.com/tkfy920/qstock) | 1953 | 交易框架 | 未明确（需查文档） | Python | 2025-03-16 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 173 | [SleepingBag945/dddd](https://github.com/SleepingBag945/dddd) | 1951 | 工具 | 未明确（需查文档） | Go | 2024-08-02 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 174 | [questflowai/investorskills](https://github.com/questflowai/investorskills) | 1950 | Agent | 未明确（需查文档） | Swift | 2026-08-23 | 2026-11-29 | +1.5%（自 2026-11-11） |
-| 175 | [simonlin1212/global-stock-data](https://github.com/simonlin1212/global-stock-data) | 1950 | 工具 | 未明确（需查文档） |  | 2026-11-02 | 2026-11-29 | +4.4%（自 2026-11-11） |
-| 176 | [Yvictor/TradingGym](https://github.com/Yvictor/TradingGym) | 1932 | Agent | 未明确（需查文档） | Python | 2024-02-11 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 177 | [cinar/indicator](https://github.com/cinar/indicator) | 1930 | 交易框架 | 未明确（需查文档） | Go | 2026-11-24 | 2026-11-29 | +0.7%（自 2026-11-09） |
-| 178 | [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 1920 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-28 | 2026-11-29 | +268.5%（自 2026-11-21） |
-| 179 | [fabston/TradingView-Webhook-Bot](https://github.com/fabston/TradingView-Webhook-Bot) | 1920 | 工具 | 虚拟货币 | Python | 2026-11-26 | 2026-11-29 | +1.0%（自 2026-11-11） |
-| 180 | [liangdabiao/ecom-details-image](https://github.com/liangdabiao/ecom-details-image) | 1916 | Agent | 未明确（需查文档） | Python | 2026-11-27 | 2026-11-29 | +16.3%（自 2026-11-11） |
-| 181 | [abc123info/BlueTeamTools](https://github.com/abc123info/BlueTeamTools) | 1912 | 工具 | 未明确（需查文档） |  | 2026-11-12 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 182 | [asavinov/intelligent-trading-bot](https://github.com/asavinov/intelligent-trading-bot) | 1908 | 工具 | 虚拟货币 | Python | 2026-11-18 | 2026-11-29 | +0.6%（自 2026-11-11） |
-| 183 | [Barca0412/Introduction-to-Quantitative-Finance](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) | 1900 | Agent | 因子 | Python | 2026-11-28 | 2026-11-29 | +3.1%（自 2026-10-27） |
-| 184 | [quant-science/sunday-quant-scientist](https://github.com/quant-science/sunday-quant-scientist) | 1887 | 工具 | 未明确（需查文档） | HTML | 2025-09-20 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 185 | [guchengwuyue/yshop-oa-crm](https://github.com/guchengwuyue/yshop-oa-crm) | 1883 | 工具 | 未明确（需查文档） | Java | 2026-11-25 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 186 | [alvarobartt/investpy](https://github.com/alvarobartt/investpy) | 1868 | 工具 | 未明确（需查文档） | Python | 2026-04-13 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 187 | [avhz/RustQuant](https://github.com/avhz/RustQuant) | 1849 | 工具 | 未明确（需查文档） | Rust | 2026-10-04 | 2026-11-29 | +1.5%（自 2026-10-04） |
-| 188 | [hanliang97/MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 1813 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-26 | 2026-11-29 | +43.2%（自 2026-11-11） |
-| 189 | [ib-api-reloaded/ib_async](https://github.com/ib-api-reloaded/ib_async) | 1805 | 工具 | 未明确（需查文档） | Python | 2026-11-28 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 190 | [thinkgem/jeesite5](https://github.com/thinkgem/jeesite5) | 1802 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-28 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 191 | [ScottfreeLLC/AlphaPy](https://github.com/ScottfreeLLC/AlphaPy) | 1791 | 交易框架 | 虚拟货币 | Python | 2026-10-05 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 192 | [austin-starks/NextTrade](https://github.com/austin-starks/NextTrade) | 1776 | 工具 | 未明确（需查文档） | TypeScript | 2025-05-15 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 193 | [ZeroDeng01/sublinkPro](https://github.com/ZeroDeng01/sublinkPro) | 1773 | 工具 | 未明确（需查文档） | Go | 2026-11-27 | 2026-11-29 | +1.4%（自 2026-11-11） |
-| 194 | [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) | 1751 | 交易框架 | 未明确（需查文档） | C | 2026-11-29 | 2026-11-29 | — |
-| 195 | [ivopetiz/algotrading](https://github.com/ivopetiz/algotrading) | 1721 | 交易框架 | 虚拟货币 | Python | 2026-01-07 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 196 | [intel/auto-round](https://github.com/intel/auto-round) | 1709 | 工具 | 未明确（需查文档） | Python | 2026-11-27 | 2026-11-29 | +1.7%（自 2026-10-20） |
-| 197 | [khscience/OSkhQuant](https://github.com/khscience/OSkhQuant) | 1709 | 交易框架 | A股 | Python | 2026-10-19 | 2026-11-29 | +4.3%（自 2026-11-11） |
-| 198 | [cryptocj520/crypto-trading-open](https://github.com/cryptocj520/crypto-trading-open) | 1699 | 工具 | 虚拟货币 | Python | 2025-12-20 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 199 | [QuantaAlpha/QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1692 | Agent | 因子 | Python | 2026-06-29 | 2026-11-29 | — |
-| 200 | [c9s/bbgo](https://github.com/c9s/bbgo) | 1682 | 工具 | 虚拟货币 | Go | 2026-11-28 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 201 | [ccxt/node-binance-api](https://github.com/ccxt/node-binance-api) | 1670 | 工具 | 虚拟货币 | TypeScript | 2026-10-31 | 2026-11-29 | -0.2%（自 2026-11-11） |
-| 202 | [samwafgo/SamWaf](https://github.com/samwafgo/SamWaf) | 1665 | 工具 | 未明确（需查文档） | Go | 2026-11-28 | 2026-11-29 | +1.8%（自 2026-11-11） |
-| 203 | [jd-opensource/drip-table](https://github.com/jd-opensource/drip-table) | 1660 | 工具 | 未明确（需查文档） | TypeScript | 2025-02-21 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 204 | [PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original](https://github.com/PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original) | 1651 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-04-22 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 205 | [rodrigo-brito/ninjabot](https://github.com/rodrigo-brito/ninjabot) | 1636 | 工具 | 虚拟货币 | Go | 2026-11-01 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 206 | [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | 1614 | 工具 | 美股、虚拟货币 | Python | 2026-11-27 | 2026-11-29 | +1.4%（自 2026-11-11） |
-| 207 | [akfamily/aktools](https://github.com/akfamily/aktools) | 1586 | Agent | A股 | Python | 2026-11-24 | 2026-11-29 | +5.5%（自 2026-10-30） |
-| 208 | [FinanceData/FinanceDataReader](https://github.com/FinanceData/FinanceDataReader) | 1581 | 工具 | 虚拟货币 | Python | 2026-05-13 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 209 | [goldspanlabs/optopsy](https://github.com/goldspanlabs/optopsy) | 1529 | 论文研究 | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 210 | [DemonDamon/FinnewsHunter](https://github.com/DemonDamon/FinnewsHunter) | 1521 | Agent | 因子 | Python | 2026-11-10 | 2026-11-29 | +1.2%（自 2026-10-29） |
-| 211 | [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP) | 1496 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2024-07-01 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 212 | [pegasusTrader/PandoraTrader](https://github.com/pegasusTrader/PandoraTrader) | 1493 | 工具 | 未明确（需查文档） | C++ | 2025-10-18 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 213 | [Nriver/Episode-ReName](https://github.com/Nriver/Episode-ReName) | 1491 | 工具 | 未明确（需查文档） | Python | 2025-05-19 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 214 | [ScottZt/jin-ce-zhi-suan](https://github.com/ScottZt/jin-ce-zhi-suan) | 1473 | 交易框架 | 未明确（需查文档） | HTML | 2026-07-20 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 215 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | 1453 | Agent | 虚拟货币 | Python | 2026-11-24 | 2026-11-29 | +0.6%（自 2026-11-11） |
-| 216 | [JoinQuant/jqdatasdk](https://github.com/JoinQuant/jqdatasdk) | 1442 | 工具 | 未明确（需查文档） | Python | 2026-01-29 | 2026-11-29 | +0.6%（自 2026-11-11） |
-| 217 | [thinh-vu/vnstock](https://github.com/thinh-vu/vnstock) | 1426 | 工具 | 未明确（需查文档） |  | 2026-11-23 | 2026-11-29 | +0.6%（自 2026-10-27） |
-| 218 | [arrobalytics/django-ledger](https://github.com/arrobalytics/django-ledger) | 1399 | 工具 | 未明确（需查文档） | Python | 2026-11-25 | 2026-11-29 | +0.4%（自 2026-10-27） |
-| 219 | [shner-elmo/TradingView-Screener](https://github.com/shner-elmo/TradingView-Screener) | 1378 | 工具 | 虚拟货币 | Python | 2026-11-28 | 2026-11-29 | +1.7%（自 2026-11-11） |
-| 220 | [sensorsdata/sa-sdk-android](https://github.com/sensorsdata/sa-sdk-android) | 1375 | 工具 | 未明确（需查文档） | Java | 2026-11-23 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 221 | [berndruecker/flowing-retail](https://github.com/berndruecker/flowing-retail) | 1331 | 工具 | 未明确（需查文档） | Java | 2024-08-01 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 222 | [cvxgrp/cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | 1328 | 工具 | 未明确（需查文档） | Python | 2026-04-27 | 2026-11-29 | +0.5%（自 2026-11-11） |
-| 223 | [dromara/orion-visor](https://github.com/dromara/orion-visor) | 1327 | 工具 | 未明确（需查文档） | Java | 2026-11-26 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 224 | [Kami958/WhoShitsonMyC](https://github.com/Kami958/WhoShitsonMyC) | 1323 | 工具 | 未明确（需查文档） | Python | 2026-11-16 | 2026-11-29 | +16.8%（自 2026-11-11） |
-| 225 | [ICT-FinD-Lab/alphagen](https://github.com/ICT-FinD-Lab/alphagen) | 1305 | 论文研究 | 因子 | Python | 2026-06-04 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 226 | [alibaba/GaiaX](https://github.com/alibaba/GaiaX) | 1282 | 工具 | 未明确（需查文档） | C | 2026-01-08 | 2026-11-29 | -0.2%（自 2026-11-11） |
-| 227 | [evan-kolberg/prediction-market-backtesting](https://github.com/evan-kolberg/prediction-market-backtesting) | 1277 | 交易框架 | 未明确（需查文档） | Python | 2026-05-16 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 228 | [appspa/app-space](https://github.com/appspa/app-space) | 1274 | 工具 | 未明确（需查文档） | C | 2024-08-08 | 2026-11-29 | -0.2%（自 2026-11-11） |
-| 229 | [FinHackCN/finhack](https://github.com/FinHackCN/finhack) | 1263 | 交易框架 | 因子 | Python | 2026-10-22 | 2026-11-29 | +1.2%（自 2026-10-22） |
-| 230 | [facioquo/stock-indicators-dotnet](https://github.com/facioquo/stock-indicators-dotnet) | 1259 | 交易框架 | 虚拟货币 | C# | 2026-11-28 | 2026-11-29 | +0.8%（自 2026-10-27） |
-| 231 | [PacktPublishing/Python-for-Algorithmic-Trading-Cookbook](https://github.com/PacktPublishing/Python-for-Algorithmic-Trading-Cookbook) | 1259 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-03-02 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 232 | [sinall/StrategyEase-Python-SDK](https://github.com/sinall/StrategyEase-Python-SDK) | 1241 | 工具 | 未明确（需查文档） | Python | 2025-02-05 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 233 | [binance/binance-futures-connector-python](https://github.com/binance/binance-futures-connector-python) | 1237 | 工具 | 虚拟货币、期货 | Python | 2025-07-18 | 2026-11-29 | -0.2%（自 2026-11-11） |
-| 234 | [visualHFT/VisualHFT](https://github.com/visualHFT/VisualHFT) | 1227 | 工具 | 未明确（需查文档） | C# | 2026-11-26 | 2026-11-29 | — |
-| 235 | [herve76/node-binance-trader](https://github.com/herve76/node-binance-trader) | 1225 | 工具 | 虚拟货币 | TypeScript | 2024-08-19 | 2026-11-29 | +0.0%（自 2026-11-21） |
-| 236 | [bwjoke/BTC-Trading-Since-2020](https://github.com/bwjoke/BTC-Trading-Since-2020) | 1224 | 工具 | 虚拟货币 |  | 2026-09-11 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 237 | [qu-niao/LimApiTest](https://github.com/qu-niao/LimApiTest) | 1218 | 工具 | 未明确（需查文档） | TypeScript | 2025-11-27 | 2026-11-29 | -0.2%（自 2026-11-11） |
-| 238 | [HammerGPT/Hyper-Alpha-Arena](https://github.com/HammerGPT/Hyper-Alpha-Arena) | 1211 | 交易框架 | 虚拟货币、期货 | Python | 2026-11-03 | 2026-11-29 | +1.1%（自 2026-11-04） |
-| 239 | [jankrepl/deepdow](https://github.com/jankrepl/deepdow) | 1203 | 工具 | 未明确（需查文档） | Python | 2024-01-24 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 240 | [kkyon/botflow](https://github.com/kkyon/botflow) | 1196 | 工具 | 未明确（需查文档） | Python | 2026-02-03 | 2026-11-29 | +0.2%（自 2026-11-11） |
-| 241 | [mars-tw/anti-gambling-trader-tw](https://github.com/mars-tw/anti-gambling-trader-tw) | 1188 | 论文研究 | 虚拟货币 | Python | 2026-11-02 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 242 | [JKorf/Binance.Net](https://github.com/JKorf/Binance.Net) | 1175 | 工具 | 虚拟货币、期货 | C# | 2026-11-27 | 2026-11-29 | +0.1%（自 2026-10-27） |
-| 243 | [zgsfsec/Full-Chain-Sentinel-System](https://github.com/zgsfsec/Full-Chain-Sentinel-System) | 1173 | Agent | 未明确（需查文档） | TypeScript | 2026-11-27 | 2026-11-29 | +35.0%（自 2026-11-11） |
-| 244 | [51bitquant/bitquant](https://github.com/51bitquant/bitquant) | 1167 | 交易框架 | 虚拟货币 | Python | 2025-04-10 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 245 | [DR-lin-eng/stock-scanner](https://github.com/DR-lin-eng/stock-scanner) | 1159 | 工具 | A股 | Python | 2026-03-02 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 246 | [ztx888/HaloWebUI](https://github.com/ztx888/HaloWebUI) | 1148 | 工具 | 未明确（需查文档） | Python | 2026-06-04 | 2026-11-29 | -0.8%（自 2026-11-11） |
-| 247 | [whchien/ai-trader](https://github.com/whchien/ai-trader) | 1146 | Agent | 未明确（需查文档） | Python | 2026-03-28 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 248 | [simonlin1212/vibe-astock](https://github.com/simonlin1212/vibe-astock) | 1139 | Agent | A股 | TypeScript | 2026-11-28 | 2026-11-29 | +13.6%（自 2026-11-11） |
-| 249 | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1128 | 工具 | 美股、虚拟货币 | Python | 2026-11-24 | 2026-11-29 | +4.9%（自 2026-11-11） |
-| 250 | [yijixiuxin/chanlun-pro](https://github.com/yijixiuxin/chanlun-pro) | 1113 | 工具 | 未明确（需查文档） | Python | 2026-11-17 | 2026-11-29 | +1.9%（自 2026-11-11） |
-| 251 | [PyPatel/Options-Trading-Strategies-in-Python](https://github.com/PyPatel/Options-Trading-Strategies-in-Python) | 1111 | 工具 | 未明确（需查文档） | Python | 2024-04-22 | 2026-11-29 | +0.8%（自 2026-11-11） |
-| 252 | [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) | 1104 | Agent | A股、期货 | Python | 2026-11-24 | 2026-11-29 | +26.0%（自 2026-10-27） |
-| 253 | [kingston-csj/jforgame](https://github.com/kingston-csj/jforgame) | 1103 | 游戏 | 未明确（需查文档） | Java | 2026-11-23 | 2026-11-29 | +0.1%（自 2026-11-11） |
-| 254 | [Finnhub-Stock-API/finnhub-python](https://github.com/Finnhub-Stock-API/finnhub-python) | 1101 | 工具 | 未明确（需查文档） | Python | 2026-11-05 | 2026-11-29 | +0.4%（自 2026-11-07） |
-| 255 | [phoenix-zhou/goshop](https://github.com/phoenix-zhou/goshop) | 1089 | 工具 | 未明确（需查文档） | CSS | 2025-10-12 | 2026-11-29 | +0.0%（自 2026-11-11） |
-| 256 | [santoshlite/EigenLedger](https://github.com/santoshlite/EigenLedger) | 1086 | 交易框架 | 期货 | Python | 2025-09-14 | 2026-11-29 | -0.2%（自 2026-11-11） |
-| 257 | [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) | 1080 | 工具 | 未明确（需查文档） | Python | 2026-11-28 | 2026-11-29 | +1.2%（自 2026-11-11） |
-| 258 | [hustcer/star](https://github.com/hustcer/star) | 1062 | 论文研究 | 未明确（需查文档） | JavaScript | 2024-10-07 | 2026-11-29 | +0.4%（自 2026-11-11） |
-| 259 | [ijry/lyadmin](https://github.com/ijry/lyadmin) | 1058 | 工具 | 未明确（需查文档） | JavaScript | 2026-06-07 | 2026-11-29 | -0.1%（自 2026-11-11） |
-| 260 | [RuoJi6/audit-skills](https://github.com/RuoJi6/audit-skills) | 1057 | 工具 | 未明确（需查文档） | Python | 2026-06-16 | 2026-11-29 | +1.3%（自 2026-11-11） |
-| 261 | [beizhu-1209/AIHelms](https://github.com/beizhu-1209/AIHelms) | 1043 | Agent | 未明确（需查文档） | Python | 2026-11-27 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 262 | [TreborNamor/TradingView-Machine-Learning-GUI](https://github.com/TreborNamor/TradingView-Machine-Learning-GUI) | 1030 | 交易框架 | 未明确（需查文档） | Python | 2026-08-18 | 2026-11-29 | +0.9%（自 2026-11-11） |
-| 263 | [ctpbee/ctpbee](https://github.com/ctpbee/ctpbee) | 1025 | 工具 | 期货 | Python | 2026-11-28 | 2026-11-29 | — |
-| 264 | [uniswap-python/uniswap-python](https://github.com/uniswap-python/uniswap-python) | 1017 | 工具 | 虚拟货币 | Python | 2026-11-28 | 2026-11-29 | — |
-| 265 | [bennycode/trading-signals](https://github.com/bennycode/trading-signals) | 1011 | 工具 | 虚拟货币 | TypeScript | 2026-11-27 | 2026-11-29 | +0.9%（自 2026-10-27） |
-| 266 | [0xfdf/toraniko](https://github.com/0xfdf/toraniko) | 1005 | 工具 | 因子 | Python | 2024-08-16 | 2026-11-29 | +2.3%（自 2026-11-11） |
-| 267 | [G-Joker/WeaponApp](https://github.com/G-Joker/WeaponApp) | 1000 | 工具 | 未明确（需查文档） | Java | 2024-05-27 | 2026-11-29 | -0.3%（自 2026-11-11） |
-| 268 | [CM-idea/SnowAir](https://github.com/CM-idea/SnowAir) | 844 | 工具 | 未明确（需查文档） | C++ | 2026-11-27 | 2026-11-29 | +46.8%（自 2026-11-19） |
-| 269 | [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | 794 | Agent | 未明确（需查文档） | JavaScript | 2026-11-25 | 2026-11-29 | +36.4%（自 2026-11-11） |
-| 270 | [jaikydota/BullFlow](https://github.com/jaikydota/BullFlow) | 753 | Agent | 未明确（需查文档） | TypeScript | 2026-10-14 | 2026-11-29 | +44.0%（自 2026-11-14） |
-| 271 | [open-net-worth-ai/open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) | 743 | Agent | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-29 | +47.4%（自 2026-11-15） |
-| 272 | [nkjDSLcvanv/antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | 710 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-28 | 2026-11-29 | +39.8%（自 2026-11-24） |
-| 273 | [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) | 608 | Agent | 虚拟货币 | Python | 2026-09-03 | 2026-11-29 | +82.6%（自 2026-09-02） |
-| 274 | [zadescoxp/calibrain-harness](https://github.com/zadescoxp/calibrain-harness) | 586 | 工具 | 虚拟货币 | Python | 2026-11-23 | 2026-11-29 | +91.5%（自 2026-11-15） |
-| 275 | [JustinGongjj/chan-structure-workstation](https://github.com/JustinGongjj/chan-structure-workstation) | 528 | 工具 | A股、虚拟货币 | JavaScript | 2026-11-19 | 2026-11-29 | +53.5%（自 2026-11-17） |
-| 276 | [zandy700/supply-chain-shock-map](https://github.com/zandy700/supply-chain-shock-map) | 521 | 交易框架 | 美股 | JavaScript | 2026-11-29 | 2026-11-29 | +37.5%（自 2026-11-14） |
+| 1 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124166 | Agent | 未明确（需查文档） | TypeScript | 2026-11-25 | 2026-11-30 | +1.8%（自 2026-11-11） |
+| 2 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 75899 | Agent | 虚拟货币、期货 | Python | 2026-11-29 | 2026-11-30 | +0.8%（自 2026-11-11） |
+| 3 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75419 | Agent | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-30 | +8.2%（自 2026-11-11） |
+| 4 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | 57405 | 工具 | 虚拟货币 | Python | 2026-11-30 | 2026-11-30 | — |
+| 5 | [microsoft/qlib](https://github.com/microsoft/qlib) | 50710 | Agent | 未明确（需查文档） | Python | 2026-11-04 | 2026-11-30 | +1.0%（自 2026-11-11） |
+| 6 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 48310 | 工具 | 未明确（需查文档） | Python | 2026-04-13 | 2026-11-30 | +1.5%（自 2026-11-11） |
+| 7 | [vnpy/vnpy](https://github.com/vnpy/vnpy) | 46561 | 交易框架 | 未明确（需查文档） | Python | 2026-11-11 | 2026-11-30 | — |
+| 8 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | 45039 | 工具 | 虚拟货币 | Python | 2026-11-30 | 2026-11-30 | — |
+| 9 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39342 | Agent | 未明确（需查文档） | Python | 2026-11-30 | 2026-11-30 | +6.9%（自 2026-10-27） |
+| 10 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30669 | Agent | 未明确（需查文档） | Python | 2026-11-30 | 2026-11-30 | +3.5%（自 2026-11-11） |
+| 11 | [virattt/dexter](https://github.com/virattt/dexter) | 28046 | Agent | 未明确（需查文档） | TypeScript | 2026-09-23 | 2026-11-30 | +0.8%（自 2026-11-11） |
+| 12 | [mementum/backtrader](https://github.com/mementum/backtrader) | 23834 | 交易框架 | 未明确（需查文档） | Python | 2024-08-19 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 13 | [akfamily/akshare](https://github.com/akfamily/akshare) | 23530 | 工具 | A股、期货 | Python | 2026-11-25 | 2026-11-30 | +1.0%（自 2026-11-11） |
+| 14 | [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | 23429 | Agent | 未明确（需查文档） | Python | 2026-06-11 | 2026-11-30 | +0.9%（自 2026-11-11） |
+| 15 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22793 | 交易框架 | 未明确（需查文档） | C# | 2026-11-27 | 2026-11-30 | +1.4%（自 2026-11-11） |
+| 16 | [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22125 | Agent | 未明确（需查文档） | Jupyter Notebook | 2026-11-30 | 2026-11-30 | +2.6%（自 2026-10-27） |
+| 17 | [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | 21742 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-11-18 | 2026-11-30 | +0.3%（自 2026-11-22） |
+| 18 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | 21441 | Agent | 虚拟货币 | Python | 2026-11-29 | 2026-11-30 | — |
+| 19 | [quantopian/zipline](https://github.com/quantopian/zipline) | 20277 | 工具 | 未明确（需查文档） | Python | 2024-02-13 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 20 | [bbfamily/abu](https://github.com/bbfamily/abu) | 19290 | 工具 | 虚拟货币、期货 | Python | 2026-10-16 | 2026-11-30 | +0.7%（自 2026-11-11） |
+| 21 | [UFund-Me/Qbot](https://github.com/UFund-Me/Qbot) | 18885 | 论文研究 | 虚拟货币 | Jupyter Notebook | 2026-03-11 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 22 | [myhhub/stock](https://github.com/myhhub/stock) | 15462 | 交易框架 | 未明确（需查文档） | Python | 2026-04-02 | 2026-11-30 | +2.4%（自 2026-11-11） |
+| 23 | [xcanwin/KeepChatGPT](https://github.com/xcanwin/KeepChatGPT) | 14886 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-11 | 2026-11-30 | -0.0%（自 2026-11-11） |
+| 24 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14098 | Agent | 虚拟货币、因子 | Python | 2026-11-30 | 2026-11-30 | +7.2%（自 2026-10-27） |
+| 25 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13363 | Agent | 美股、虚拟货币 | Go | 2026-11-04 | 2026-11-30 | +1.6%（自 2026-10-27） |
+| 26 | [wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter) | 13196 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-09 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 27 | [simonlin1212/a-stock-data](https://github.com/simonlin1212/a-stock-data) | 12124 | Agent | A股、期货 | Python | 2026-11-28 | 2026-11-30 | +8.6%（自 2026-10-27） |
+| 28 | [yutiansut/QUANTAXIS](https://github.com/yutiansut/QUANTAXIS) | 11403 | 交易框架 | 期货 | Python | 2026-09-18 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 29 | [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | 11177 | 交易框架 | 虚拟货币 | C# | 2026-11-29 | 2026-11-30 | — |
+| 30 | [daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming) | 11171 | 工具 | 未明确（需查文档） | Java | 2026-04-15 | 2026-11-30 | -0.0%（自 2026-11-11） |
+| 31 | [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) | 11071 | Agent | 虚拟货币 | Python | 2026-03-09 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 32 | [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki) | 10608 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-23 | 2026-11-30 | +1.1%（自 2026-11-11） |
+| 33 | [shidenggui/easytrader](https://github.com/shidenggui/easytrader) | 10285 | 工具 | 未明确（需查文档） | Python | 2026-10-16 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 34 | [JessYanCoding/MVPArms](https://github.com/JessYanCoding/MVPArms) | 10219 | 工具 | 未明确（需查文档） | Java | 2026-11-04 | 2026-11-30 | -0.0%（自 2026-11-11） |
+| 35 | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 10206 | 交易框架 | 未明确（需查文档） | Python | 2026-10-20 | 2026-11-30 | +49.6%（自 2026-11-11） |
+| 36 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | 9989 | 论文研究 | 虚拟货币 | Python | 2026-11-28 | 2026-11-30 | +4.6%（自 2026-10-27） |
+| 37 | [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) | 9535 | 工具 | 未明确（需查文档） | Go | 2026-11-30 | 2026-11-30 | +352.5%（自 2026-11-11） |
+| 38 | [kernc/backtesting.py](https://github.com/kernc/backtesting.py) | 9323 | 交易框架 | 未明确（需查文档） | Python | 2026-08-05 | 2026-11-30 | +1.1%（自 2026-11-11） |
+| 39 | [Rockyzsu/stock](https://github.com/Rockyzsu/stock) | 9169 | 工具 | 未明确（需查文档） | Python | 2026-04-17 | 2026-11-30 | +1.6%（自 2026-11-11） |
+| 40 | [sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X) | 8936 | 工具 | A股 | Python | 2026-07-10 | 2026-11-30 | +3.8%（自 2026-11-11） |
+| 41 | [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | 8851 | 工具 | 美股、虚拟货币 | Python | 2026-11-28 | 2026-11-30 | +1.6%（自 2026-10-27） |
+| 42 | [ccxt/binance-trade-bot](https://github.com/ccxt/binance-trade-bot) | 8841 | 工具 | 虚拟货币 | Python | 2025-03-12 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 43 | [lihaoyun6/QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) | 8824 | 工具 | 未明确（需查文档） | Swift | 2025-06-11 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 44 | [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8495 | Agent | 未明确（需查文档） | Python | 2026-10-24 | 2026-11-30 | +1.0%（自 2026-11-11） |
+| 45 | [timercrack/trader](https://github.com/timercrack/trader) | 8485 | 工具 | 期货 | C | 2026-02-28 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 46 | [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) | 8465 | 工具 | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-30 | +13.1%（自 2026-11-11） |
+| 47 | [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | 8447 | Agent | 未明确（需查文档） | Python | 2026-11-30 | 2026-11-30 | +32.9%（自 2026-10-27） |
+| 48 | [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) | 8307 | 工具 | A股 | Go | 2026-11-29 | 2026-11-30 | +2.3%（自 2026-11-11） |
+| 49 | [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) | 7732 | 工具 | A股 | Python | 2026-11-23 | 2026-11-30 | +2.0%（自 2026-11-11） |
+| 50 | [TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice) | 7528 | Agent | 虚拟货币 | TypeScript | 2026-11-30 | 2026-11-30 | +2.0%（自 2026-10-27） |
+| 51 | [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) | 7357 | Agent | 未明确（需查文档） | Python | 2026-02-19 | 2026-11-30 | +1.2%（自 2026-11-11） |
+| 52 | [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | 6998 | 论文研究 | 虚拟货币 | Python | 2026-11-28 | 2026-11-30 | +1.9%（自 2026-10-27） |
+| 53 | [hugo2046/QuantsPlaybook](https://github.com/hugo2046/QuantsPlaybook) | 6952 | 论文研究 | 未明确（需查文档） | Jupyter Notebook | 2026-10-03 | 2026-11-30 | +1.1%（自 2026-11-11） |
+| 54 | [ricequant/rqalpha](https://github.com/ricequant/rqalpha) | 6907 | 交易框架 | 期货 | Python | 2026-10-28 | 2026-11-30 | +1.0%（自 2026-10-27） |
+| 55 | [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | 6758 | Agent | 未明确（需查文档） | Python | 2026-05-11 | 2026-11-30 | +1.2%（自 2026-11-11） |
+| 56 | [waditu/czsc](https://github.com/waditu/czsc) | 6661 | 工具 | A股、期货 | Rust | 2026-11-08 | 2026-11-30 | +1.0%（自 2026-11-11） |
+| 57 | [wondertrader/wondertrader](https://github.com/wondertrader/wondertrader) | 6462 | 工具 | 期货 | C++ | 2026-09-01 | 2026-11-30 | — |
+| 58 | [cmliu/WorkerVless2sub](https://github.com/cmliu/WorkerVless2sub) | 6343 | 工具 | 未明确（需查文档） | JavaScript | 2026-09-11 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 59 | [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6276 | 工具 | 虚拟货币、期货 | Go | 2026-06-28 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 60 | [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | 6190 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-07-07 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 61 | [fmzquant/strategies](https://github.com/fmzquant/strategies) | 6070 | 工具 | 未明确（需查文档） |  | 2025-04-30 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 62 | [WeiYe-Jing/datax-web](https://github.com/WeiYe-Jing/datax-web) | 6024 | 工具 | 未明确（需查文档） | Java | 2024-06-02 | 2026-11-30 | -0.0%（自 2026-11-11） |
+| 63 | [Mathieu2301/TradingView-API](https://github.com/Mathieu2301/TradingView-API) | 5981 | 交易框架 | 虚拟货币 | TypeScript | 2026-11-14 | 2026-11-30 | +3.8%（自 2026-10-27） |
+| 64 | [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) | 5830 | 论文研究 | 虚拟货币 | JavaScript | 2026-11-14 | 2026-11-30 | — |
+| 65 | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies) | 5689 | 工具 | 虚拟货币 | Python | 2026-09-08 | 2026-11-30 | +0.8%（自 2026-11-11） |
+| 66 | [CryptoSignal/Crypto-Signal](https://github.com/CryptoSignal/Crypto-Signal) | 5667 | 工具 | 虚拟货币 | Python | 2024-07-07 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 67 | [chrisleekr/binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) | 5629 | Agent | 虚拟货币 | TypeScript | 2026-11-29 | 2026-11-30 | +0.7%（自 2026-10-27） |
+| 68 | [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 5577 | 工具 | 因子 | Python | 2026-11-29 | 2026-11-30 | +2.0%（自 2026-10-27） |
+| 69 | [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 5502 | 工具 | 虚拟货币、期货 |  | 2026-10-03 | 2026-11-30 | +23.6%（自 2026-11-11） |
+| 70 | [1nchaos/adata](https://github.com/1nchaos/adata) | 5447 | 工具 | A股 | Python | 2026-10-31 | 2026-11-30 | +1.1%（自 2026-11-11） |
+| 71 | [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) | 5357 | 交易框架 | 虚拟货币、期货 | Python | 2026-11-28 | 2026-11-30 | +4.1%（自 2026-10-27） |
+| 72 | [WeThinkIn/AIGC-Interview-Book](https://github.com/WeThinkIn/AIGC-Interview-Book) | 5335 | Agent | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-30 | +2.4%（自 2026-11-11） |
+| 73 | [shinnytech/tqsdk-python](https://github.com/shinnytech/tqsdk-python) | 5165 | 工具 | 期货 | Python | 2026-11-25 | 2026-11-30 | +0.6%（自 2026-11-11） |
+| 74 | [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | 5161 | 交易框架 | 虚拟货币 | Rust | 2025-12-23 | 2026-11-30 | +1.7%（自 2026-11-11） |
+| 75 | [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) | 5082 | 工具 | 未明确（需查文档） | Python | 2026-10-14 | 2026-11-30 | +4.4%（自 2026-11-11） |
+| 76 | [shibing624/text2vec](https://github.com/shibing624/text2vec) | 4970 | 工具 | 未明确（需查文档） | Python | 2026-02-14 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 77 | [RomelTorres/alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | 4944 | 工具 | 虚拟货币 | Python | 2026-07-26 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 78 | [MemeCalculate/moyin-creator](https://github.com/MemeCalculate/moyin-creator) | 4893 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-30 | 2026-11-30 | +1.2%（自 2026-11-11） |
+| 79 | [skyming/iOS-Performance-Optimization](https://github.com/skyming/iOS-Performance-Optimization) | 4882 | 工具 | 未明确（需查文档） | Objective-C | 2025-07-05 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 80 | [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) | 4727 | Agent | A股 | HTML | 2026-11-30 | 2026-11-30 | +14.5%（自 2026-11-12） |
+| 81 | [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | 4631 | 工具 | 因子 | C++ | 2026-11-04 | 2026-11-30 | +0.6%（自 2026-11-11） |
+| 82 | [quantopian/alphalens](https://github.com/quantopian/alphalens) | 4530 | 工具 | 因子 | Jupyter Notebook | 2024-02-12 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 83 | [LLMQuant/quant-wiki](https://github.com/LLMQuant/quant-wiki) | 4478 | 工具 | 未明确（需查文档） |  | 2026-04-16 | 2026-11-30 | +0.8%（自 2026-11-11） |
+| 84 | [matplotlib/mplfinance](https://github.com/matplotlib/mplfinance) | 4476 | 工具 | 未明确（需查文档） | Python | 2024-08-08 | 2026-11-30 | +0.3%（自 2026-11-11） |
+| 85 | [shashankvemuri/Finance](https://github.com/shashankvemuri/Finance) | 4421 | 交易框架 | 未明确（需查文档） | Python | 2026-09-12 | 2026-11-30 | +4.8%（自 2026-09-11） |
+| 86 | [zvtvz/zvt](https://github.com/zvtvz/zvt) | 4346 | 交易框架 | 虚拟货币 | Python | 2026-07-01 | 2026-11-30 | +0.3%（自 2026-11-11） |
+| 87 | [cybergeekgyan/Quant-Developers-Resources](https://github.com/cybergeekgyan/Quant-Developers-Resources) | 4214 | 论文研究 | 未明确（需查文档） | Python | 2026-09-19 | 2026-11-30 | +6.9%（自 2026-09-19） |
+| 88 | [Micro-sheep/efinance](https://github.com/Micro-sheep/efinance) | 4194 | 交易框架 | 期货 | Python | 2026-07-17 | 2026-11-30 | +0.6%（自 2026-11-11） |
+| 89 | [donknap/dpanel](https://github.com/donknap/dpanel) | 4187 | 工具 | 未明确（需查文档） | Go | 2026-11-27 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 90 | [Hacker233/resume-design](https://github.com/Hacker233/resume-design) | 4134 | 工具 | 未明确（需查文档） | Vue | 2026-04-20 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 91 | [simonlin1212/TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock) | 4069 | Agent | A股 | Python | 2026-10-30 | 2026-11-30 | +3.1%（自 2026-11-11） |
+| 92 | [Nixtla/nixtla](https://github.com/Nixtla/nixtla) | 4054 | Agent | 未明确（需查文档） | Jupyter Notebook | 2026-11-30 | 2026-11-30 | — |
+| 93 | [simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 3989 | Agent | A股 | TypeScript | 2026-11-28 | 2026-11-30 | +13.4%（自 2026-11-07） |
+| 94 | [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading) | 3985 | 论文研究 | 未明确（需查文档） | Python | 2026-09-18 | 2026-11-30 | +7.4%（自 2026-09-18） |
+| 95 | [Jon-Becker/prediction-market-analysis](https://github.com/Jon-Becker/prediction-market-analysis) | 3967 | 工具 | 未明确（需查文档） | Python | 2026-10-29 | 2026-11-30 | +0.7%（自 2026-11-11） |
+| 96 | [mpquant/Ashare](https://github.com/mpquant/Ashare) | 3954 | 论文研究 | A股 | Python | 2025-12-24 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 97 | [gaboolic/rime-frost](https://github.com/gaboolic/rime-frost) | 3879 | 工具 | 未明确（需查文档） | Lua | 2026-11-30 | 2026-11-30 | +1.4%（自 2026-11-11） |
+| 98 | [cuemacro/finmarketpy](https://github.com/cuemacro/finmarketpy) | 3830 | 交易框架 | 未明确（需查文档） | Python | 2026-04-16 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 99 | [fasiondog/hikyuu](https://github.com/fasiondog/hikyuu) | 3796 | 交易框架 | 未明确（需查文档） | C++ | 2026-11-26 | 2026-11-30 | +4.5%（自 2026-10-27） |
+| 100 | [ctubio/Krypto-trading-bot](https://github.com/ctubio/Krypto-trading-bot) | 3735 | 工具 | 虚拟货币 | C++ | 2024-12-15 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 101 | [edtechre/pybroker](https://github.com/edtechre/pybroker) | 3732 | 交易框架 | 虚拟货币 | Python | 2026-11-30 | 2026-11-30 | +1.9%（自 2026-10-27） |
+| 102 | [shidenggui/easyquant](https://github.com/shidenggui/easyquant) | 3702 | 交易框架 | 未明确（需查文档） | Python | 2025-03-27 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 103 | [himself65/finance-skills](https://github.com/himself65/finance-skills) | 3621 | Agent | 未明确（需查文档） | JavaScript | 2026-11-04 | 2026-11-30 | +4.6%（自 2026-10-27） |
+| 104 | [Haehnchen/crypto-trading-bot](https://github.com/Haehnchen/crypto-trading-bot) | 3551 | 工具 | 虚拟货币 | TypeScript | 2026-08-02 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 105 | [iterativv/NostalgiaForInfinity](https://github.com/iterativv/NostalgiaForInfinity) | 3548 | 工具 | 虚拟货币 | Python | 2026-11-30 | 2026-11-30 | +4.0%（自 2026-09-16） |
+| 106 | [mhallsmoore/qstrader](https://github.com/mhallsmoore/qstrader) | 3493 | 交易框架 | 未明确（需查文档） | Python | 2024-06-30 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 107 | [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) | 3470 | 工具 | 虚拟货币 | Go | 2026-11-30 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 108 | [jones2000/HQChart](https://github.com/jones2000/HQChart) | 3432 | 工具 | A股、虚拟货币、期货 | JavaScript | 2026-11-24 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 109 | [liyupi/sql-generator](https://github.com/liyupi/sql-generator) | 3412 | 工具 | 未明确（需查文档） | Vue | 2026-11-23 | 2026-11-30 | +0.1%（自 2026-11-23） |
+| 110 | [LLMQuant/quant-mind](https://github.com/LLMQuant/quant-mind) | 3271 | Agent | 未明确（需查文档） | Python | 2026-08-15 | 2026-11-30 | +4.5%（自 2026-11-11） |
+| 111 | [AlphaGBM/skills](https://github.com/AlphaGBM/skills) | 3241 | Agent | 未明确（需查文档） | Python | 2026-11-28 | 2026-11-30 | +1.8%（自 2026-11-27） |
+| 112 | [hello245m/free-stockdb](https://github.com/hello245m/free-stockdb) | 3217 | 论文研究 | A股 | HTML | 2026-11-11 | 2026-11-30 | +1.8%（自 2026-11-11） |
+| 113 | [TradeMaster-NTU/TradeMaster](https://github.com/TradeMaster-NTU/TradeMaster) | 3143 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2025-06-04 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 114 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 3112 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-30 | 2026-11-30 | +452.8%（自 2026-11-25） |
+| 115 | [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | 3087 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-30 | 2026-11-30 | +146.8%（自 2026-11-11） |
+| 116 | [bmoscon/cryptofeed](https://github.com/bmoscon/cryptofeed) | 3050 | 工具 | 虚拟货币 | Python | 2026-11-27 | 2026-11-30 | +1.0%（自 2026-11-11） |
+| 117 | [pmorissette/bt](https://github.com/pmorissette/bt) | 3046 | 交易框架 | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-30 | +0.9%（自 2026-11-11） |
+| 118 | [0xemmkty/QuantMuse](https://github.com/0xemmkty/QuantMuse) | 3045 | 工具 | 未明确（需查文档） | Python | 2025-07-29 | 2026-11-30 | +1.9%（自 2026-11-11） |
+| 119 | [weslynn/AlphaTree-graphic-deep-neural-network](https://github.com/weslynn/AlphaTree-graphic-deep-neural-network) | 3028 | 论文研究 | 未明确（需查文档） |  | 2026-10-13 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 120 | [hosseinmoein/DataFrame](https://github.com/hosseinmoein/DataFrame) | 2997 | 工具 | 未明确（需查文档） | C++ | 2026-11-29 | 2026-11-30 | +0.2%（自 2026-10-27） |
+| 121 | [openctp/openctp](https://github.com/openctp/openctp) | 2996 | 工具 | A股、期货 | C++ | 2026-11-24 | 2026-11-30 | — |
+| 122 | [datawhalechina/whale-quant](https://github.com/datawhalechina/whale-quant) | 2973 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-11-22 | 2026-11-30 | +1.4%（自 2026-11-11） |
+| 123 | [binance/binance-connector-python](https://github.com/binance/binance-connector-python) | 2965 | 工具 | 虚拟货币 | Python | 2026-11-27 | 2026-11-30 | +1.1%（自 2026-09-20） |
+| 124 | [Open-Trader/opentrader](https://github.com/Open-Trader/opentrader) | 2953 | 工具 | 虚拟货币 | TypeScript | 2025-06-29 | 2026-11-30 | +0.9%（自 2026-11-11） |
+| 125 | [FinMind/FinMind](https://github.com/FinMind/FinMind) | 2940 | 工具 | 未明确（需查文档） | HTML | 2026-11-28 | 2026-11-30 | — |
+| 126 | [nickmccullum/algorithmic-trading-python](https://github.com/nickmccullum/algorithmic-trading-python) | 2928 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2024-06-20 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 127 | [xiaojinzi123/Component](https://github.com/xiaojinzi123/Component) | 2916 | 工具 | 未明确（需查文档） | Java | 2024-08-28 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 128 | [mpquant/MyTT](https://github.com/mpquant/MyTT) | 2896 | 交易框架 | 虚拟货币、期货 | Python | 2026-06-13 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 129 | [codercup/unibest](https://github.com/codercup/unibest) | 2863 | 工具 | 未明确（需查文档） | TypeScript | 2026-03-28 | 2026-11-30 | -0.0%（自 2026-11-11） |
+| 130 | [neavo/LinguaGacha](https://github.com/neavo/LinguaGacha) | 2829 | Agent | 未明确（需查文档） | TypeScript | 2026-11-30 | 2026-11-30 | +5.6%（自 2026-11-11） |
+| 131 | [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | 2803 | Agent | 未明确（需查文档） | Java | 2026-11-23 | 2026-11-30 | +1.2%（自 2026-11-11） |
+| 132 | [yasinkuyu/binance-trader](https://github.com/yasinkuyu/binance-trader) | 2763 | 工具 | 虚拟货币 | Python | 2026-01-03 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 133 | [wquguru/nof0](https://github.com/wquguru/nof0) | 2756 | Agent | 虚拟货币 | Go | 2025-12-07 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 134 | [likaia/nginxpulse](https://github.com/likaia/nginxpulse) | 2719 | 工具 | 未明确（需查文档） | Go | 2026-11-04 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 135 | [skfolio/skfolio](https://github.com/skfolio/skfolio) | 2686 | 交易框架 | 因子 | Python | 2026-11-29 | 2026-11-30 | — |
+| 136 | [akfamily/akquant](https://github.com/akfamily/akquant) | 2656 | 论文研究 | A股 | Python | 2026-11-27 | 2026-11-30 | +7.7%（自 2026-10-27） |
+| 137 | [Ocyss/boss-helper](https://github.com/Ocyss/boss-helper) | 2635 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-18 | 2026-11-30 | +4.4%（自 2026-11-11） |
+| 138 | [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) | 2601 | Agent | A股 | Python | 2026-11-27 | 2026-11-30 | +6.4%（自 2026-11-11） |
+| 139 | [shirosaidev/stocksight](https://github.com/shirosaidev/stocksight) | 2565 | 工具 | 未明确（需查文档） | Python | 2023-12-05 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 140 | [xtuhcy/gecco](https://github.com/xtuhcy/gecco) | 2508 | 工具 | 未明确（需查文档） | Java | 2026-10-09 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 141 | [mlt131220/Astral3D](https://github.com/mlt131220/Astral3D) | 2501 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-16 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 142 | [blankly-finance/blankly](https://github.com/blankly-finance/blankly) | 2485 | 交易框架 | 虚拟货币 | Python | 2024-12-30 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 143 | [barter-rs/barter-rs](https://github.com/barter-rs/barter-rs) | 2383 | 交易框架 | 虚拟货币 | Rust | 2026-08-24 | 2026-11-30 | — |
+| 144 | [ginlix-ai/LangAlpha](https://github.com/ginlix-ai/LangAlpha) | 2353 | Agent | 未明确（需查文档） | Python | 2026-11-30 | 2026-11-30 | +3.7%（自 2026-11-11） |
+| 145 | [warp-id/solana-trading-bot](https://github.com/warp-id/solana-trading-bot) | 2351 | 工具 | 虚拟货币 | TypeScript | 2024-08-10 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 146 | [feige996/unibest](https://github.com/feige996/unibest) | 2333 | 工具 | 未明确（需查文档） | Vue | 2026-11-09 | 2026-11-30 | +0.3%（自 2026-11-11） |
+| 147 | [tvjsx/trading-vue-js](https://github.com/tvjsx/trading-vue-js) | 2312 | 工具 | 虚拟货币 | JavaScript | 2024-06-24 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 148 | [Moonofweisheng/wot-design-uni](https://github.com/Moonofweisheng/wot-design-uni) | 2299 | 工具 | 未明确（需查文档） | TypeScript | 2026-09-24 | 2026-11-30 | -0.0%（自 2026-11-11） |
+| 149 | [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT) | 2294 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-10-12 | 2026-11-30 | +1.8%（自 2026-10-14） |
+| 150 | [mizhexiaoxiao/vue-fastapi-admin](https://github.com/mizhexiaoxiao/vue-fastapi-admin) | 2292 | 工具 | 未明确（需查文档） | Vue | 2025-07-04 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 151 | [joshyattridge/smart-money-concepts](https://github.com/joshyattridge/smart-money-concepts) | 2281 | 工具 | 虚拟货币 | Python | 2026-04-03 | 2026-11-30 | +3.3%（自 2026-11-11） |
+| 152 | [coding-kitties/investing-algorithm-framework](https://github.com/coding-kitties/investing-algorithm-framework) | 2278 | 交易框架 | 虚拟货币 | Python | 2026-11-28 | 2026-11-30 | +3.8%（自 2026-10-27） |
+| 153 | [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | 2262 | Agent | 美股、虚拟货币、期货 | Python | 2026-11-30 | 2026-11-30 | +4.1%（自 2026-10-27） |
+| 154 | [jiawanlong/Cesium-Examples](https://github.com/jiawanlong/Cesium-Examples) | 2236 | 工具 | 未明确（需查文档） | JavaScript | 2026-10-16 | 2026-11-30 | +0.3%（自 2026-11-11） |
+| 155 | [dou-jiang/codex-console](https://github.com/dou-jiang/codex-console) | 2207 | 工具 | 未明确（需查文档） | Python | 2026-08-06 | 2026-11-30 | -0.3%（自 2026-11-11） |
+| 156 | [enarjord/passivbot](https://github.com/enarjord/passivbot) | 2196 | 工具 | 虚拟货币、期货 | Python | 2026-11-29 | 2026-11-30 | +2.3%（自 2026-10-27） |
+| 157 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | 2183 | 工具 | 未明确（需查文档） | Shell | 2026-11-30 | 2026-11-30 | +7.3%（自 2026-11-11） |
+| 158 | [continew-org/continew-admin](https://github.com/continew-org/continew-admin) | 2182 | 工具 | 未明确（需查文档） | Java | 2026-11-30 | 2026-11-30 | +0.9%（自 2026-11-11） |
+| 159 | [phodal/ledge](https://github.com/phodal/ledge) | 2171 | 工具 | 未明确（需查文档） | TypeScript | 2023-12-05 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 160 | [jmfernandes/robin_stocks](https://github.com/jmfernandes/robin_stocks) | 2131 | 工具 | 虚拟货币 | Python | 2026-02-11 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 161 | [oficcejo/aiagents-stock](https://github.com/oficcejo/aiagents-stock) | 2117 | Agent | A股 | Python | 2026-10-10 | 2026-11-30 | +1.6%（自 2026-11-11） |
+| 162 | [frankiejun/serv00-play](https://github.com/frankiejun/serv00-play) | 2114 | 工具 | 未明确（需查文档） | Shell | 2026-11-29 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 163 | [liyupi/yuindex](https://github.com/liyupi/yuindex) | 2112 | 游戏 | 未明确（需查文档） | TypeScript | 2026-11-23 | 2026-11-30 | +0.0%（自 2026-11-23） |
+| 164 | [liyupi/sql-father-backend-public](https://github.com/liyupi/sql-father-backend-public) | 2101 | 工具 | 未明确（需查文档） | Java | 2026-11-23 | 2026-11-30 | +0.0%（自 2026-11-23） |
+| 165 | [jundizhou/easy-stock](https://github.com/jundizhou/easy-stock) | 2098 | Agent | A股 | Go | 2026-11-30 | 2026-11-30 | +15.3%（自 2026-11-11） |
+| 166 | [LastAncientOne/Stock_Analysis_For_Quant](https://github.com/LastAncientOne/Stock_Analysis_For_Quant) | 2095 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2025-05-04 | 2026-11-30 | +0.3%（自 2026-11-11） |
+| 167 | [chen-zeong/DTV](https://github.com/chen-zeong/DTV) | 2086 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-26 | 2026-11-30 | +2.1%（自 2026-11-11） |
+| 168 | [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 2066 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-28 | 2026-11-30 | +296.5%（自 2026-11-21） |
+| 169 | [whittlem/pycryptobot](https://github.com/whittlem/pycryptobot) | 2059 | 交易框架 | 虚拟货币 | Python | 2026-03-26 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 170 | [virattt/ai-financial-agent](https://github.com/virattt/ai-financial-agent) | 2046 | Agent | 未明确（需查文档） | TypeScript | 2025-08-19 | 2026-11-30 | +0.3%（自 2026-11-11） |
+| 171 | [qusong0627/QuantMind](https://github.com/qusong0627/QuantMind) | 2045 | Agent | A股、期货、因子 | Python | 2026-11-30 | 2026-11-30 | +7.3%（自 2026-11-11） |
+| 172 | [zhangxiangliang/stock-api](https://github.com/zhangxiangliang/stock-api) | 2014 | 工具 | 未明确（需查文档） | TypeScript | 2026-11-30 | 2026-11-30 | +0.7%（自 2026-11-11） |
+| 173 | [simonlin1212/global-stock-data](https://github.com/simonlin1212/global-stock-data) | 1956 | 工具 | 未明确（需查文档） |  | 2026-11-02 | 2026-11-30 | +4.8%（自 2026-11-11） |
+| 174 | [tkfy920/qstock](https://github.com/tkfy920/qstock) | 1953 | 交易框架 | 未明确（需查文档） | Python | 2025-03-16 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 175 | [questflowai/investorskills](https://github.com/questflowai/investorskills) | 1951 | Agent | 未明确（需查文档） | Swift | 2026-08-23 | 2026-11-30 | +1.5%（自 2026-11-11） |
+| 176 | [SleepingBag945/dddd](https://github.com/SleepingBag945/dddd) | 1951 | 工具 | 未明确（需查文档） | Go | 2024-08-02 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 177 | [Yvictor/TradingGym](https://github.com/Yvictor/TradingGym) | 1933 | Agent | 未明确（需查文档） | Python | 2024-02-11 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 178 | [liangdabiao/ecom-details-image](https://github.com/liangdabiao/ecom-details-image) | 1931 | Agent | 未明确（需查文档） | Python | 2026-11-27 | 2026-11-30 | +17.2%（自 2026-11-11） |
+| 179 | [cinar/indicator](https://github.com/cinar/indicator) | 1930 | 交易框架 | 未明确（需查文档） | Go | 2026-11-24 | 2026-11-30 | +0.7%（自 2026-11-09） |
+| 180 | [fabston/TradingView-Webhook-Bot](https://github.com/fabston/TradingView-Webhook-Bot) | 1922 | 工具 | 虚拟货币 | Python | 2026-11-26 | 2026-11-30 | +1.1%（自 2026-11-11） |
+| 181 | [abc123info/BlueTeamTools](https://github.com/abc123info/BlueTeamTools) | 1913 | 工具 | 未明确（需查文档） |  | 2026-11-12 | 2026-11-30 | +0.9%（自 2026-11-11） |
+| 182 | [asavinov/intelligent-trading-bot](https://github.com/asavinov/intelligent-trading-bot) | 1908 | 工具 | 虚拟货币 | Python | 2026-11-29 | 2026-11-30 | +0.6%（自 2026-11-11） |
+| 183 | [Barca0412/Introduction-to-Quantitative-Finance](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) | 1900 | Agent | 因子 | Python | 2026-11-30 | 2026-11-30 | +3.1%（自 2026-10-27） |
+| 184 | [quant-science/sunday-quant-scientist](https://github.com/quant-science/sunday-quant-scientist) | 1887 | 工具 | 未明确（需查文档） | HTML | 2025-09-20 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 185 | [guchengwuyue/yshop-oa-crm](https://github.com/guchengwuyue/yshop-oa-crm) | 1884 | 工具 | 未明确（需查文档） | Java | 2026-11-25 | 2026-11-30 | +0.3%（自 2026-11-11） |
+| 186 | [alvarobartt/investpy](https://github.com/alvarobartt/investpy) | 1868 | 工具 | 未明确（需查文档） | Python | 2026-04-13 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 187 | [avhz/RustQuant](https://github.com/avhz/RustQuant) | 1849 | 工具 | 未明确（需查文档） | Rust | 2026-10-04 | 2026-11-30 | +1.5%（自 2026-10-04） |
+| 188 | [hanliang97/MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 1827 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-26 | 2026-11-30 | +44.3%（自 2026-11-11） |
+| 189 | [ib-api-reloaded/ib_async](https://github.com/ib-api-reloaded/ib_async) | 1806 | 工具 | 未明确（需查文档） | Python | 2026-11-28 | 2026-11-30 | +1.0%（自 2026-11-11） |
+| 190 | [thinkgem/jeesite5](https://github.com/thinkgem/jeesite5) | 1802 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-29 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 191 | [ScottfreeLLC/AlphaPy](https://github.com/ScottfreeLLC/AlphaPy) | 1791 | 交易框架 | 虚拟货币 | Python | 2026-10-05 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 192 | [austin-starks/NextTrade](https://github.com/austin-starks/NextTrade) | 1777 | 工具 | 未明确（需查文档） | TypeScript | 2025-05-15 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 193 | [ZeroDeng01/sublinkPro](https://github.com/ZeroDeng01/sublinkPro) | 1775 | 工具 | 未明确（需查文档） | Go | 2026-11-30 | 2026-11-30 | +1.5%（自 2026-11-11） |
+| 194 | [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) | 1752 | 交易框架 | 未明确（需查文档） | C | 2026-11-30 | 2026-11-30 | — |
+| 195 | [ivopetiz/algotrading](https://github.com/ivopetiz/algotrading) | 1722 | 交易框架 | 虚拟货币 | Python | 2026-01-07 | 2026-11-30 | +0.3%（自 2026-11-11） |
+| 196 | [khscience/OSkhQuant](https://github.com/khscience/OSkhQuant) | 1714 | 交易框架 | A股 | Python | 2026-10-19 | 2026-11-30 | +4.6%（自 2026-11-11） |
+| 197 | [intel/auto-round](https://github.com/intel/auto-round) | 1712 | 工具 | 未明确（需查文档） | Python | 2026-11-30 | 2026-11-30 | +1.9%（自 2026-10-20） |
+| 198 | [cryptocj520/crypto-trading-open](https://github.com/cryptocj520/crypto-trading-open) | 1703 | 工具 | 虚拟货币 | Python | 2025-12-20 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 199 | [QuantaAlpha/QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1695 | Agent | 因子 | Python | 2026-06-29 | 2026-11-30 | — |
+| 200 | [c9s/bbgo](https://github.com/c9s/bbgo) | 1683 | 工具 | 虚拟货币 | Go | 2026-11-30 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 201 | [ccxt/node-binance-api](https://github.com/ccxt/node-binance-api) | 1670 | 工具 | 虚拟货币 | TypeScript | 2026-10-31 | 2026-11-30 | -0.2%（自 2026-11-11） |
+| 202 | [samwafgo/SamWaf](https://github.com/samwafgo/SamWaf) | 1669 | 工具 | 未明确（需查文档） | Go | 2026-11-30 | 2026-11-30 | +2.0%（自 2026-11-11） |
+| 203 | [jd-opensource/drip-table](https://github.com/jd-opensource/drip-table) | 1660 | 工具 | 未明确（需查文档） | TypeScript | 2025-02-21 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 204 | [PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original](https://github.com/PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original) | 1651 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-04-22 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 205 | [rodrigo-brito/ninjabot](https://github.com/rodrigo-brito/ninjabot) | 1636 | 工具 | 虚拟货币 | Go | 2026-11-01 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 206 | [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | 1616 | 工具 | 美股、虚拟货币 | Python | 2026-11-30 | 2026-11-30 | +1.5%（自 2026-11-11） |
+| 207 | [akfamily/aktools](https://github.com/akfamily/aktools) | 1588 | Agent | A股 | Python | 2026-11-24 | 2026-11-30 | +5.7%（自 2026-10-30） |
+| 208 | [FinanceData/FinanceDataReader](https://github.com/FinanceData/FinanceDataReader) | 1582 | 工具 | 虚拟货币 | Python | 2026-05-13 | 2026-11-30 | +0.5%（自 2026-11-11） |
+| 209 | [goldspanlabs/optopsy](https://github.com/goldspanlabs/optopsy) | 1530 | 论文研究 | 未明确（需查文档） | Python | 2026-11-29 | 2026-11-30 | +0.9%（自 2026-11-11） |
+| 210 | [DemonDamon/FinnewsHunter](https://github.com/DemonDamon/FinnewsHunter) | 1522 | Agent | 因子 | Python | 2026-11-10 | 2026-11-30 | +1.3%（自 2026-10-29） |
+| 211 | [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP) | 1497 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2024-07-01 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 212 | [pegasusTrader/PandoraTrader](https://github.com/pegasusTrader/PandoraTrader) | 1493 | 工具 | 未明确（需查文档） | C++ | 2025-10-18 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 213 | [Nriver/Episode-ReName](https://github.com/Nriver/Episode-ReName) | 1491 | 工具 | 未明确（需查文档） | Python | 2025-05-19 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 214 | [ScottZt/jin-ce-zhi-suan](https://github.com/ScottZt/jin-ce-zhi-suan) | 1472 | 交易框架 | 未明确（需查文档） | HTML | 2026-07-20 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 215 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | 1453 | Agent | 虚拟货币 | Python | 2026-11-24 | 2026-11-30 | +0.6%（自 2026-11-11） |
+| 216 | [JoinQuant/jqdatasdk](https://github.com/JoinQuant/jqdatasdk) | 1442 | 工具 | 未明确（需查文档） | Python | 2026-01-29 | 2026-11-30 | +0.6%（自 2026-11-11） |
+| 217 | [thinh-vu/vnstock](https://github.com/thinh-vu/vnstock) | 1426 | 工具 | 未明确（需查文档） |  | 2026-11-23 | 2026-11-30 | +0.6%（自 2026-10-27） |
+| 218 | [arrobalytics/django-ledger](https://github.com/arrobalytics/django-ledger) | 1399 | 工具 | 未明确（需查文档） | Python | 2026-11-25 | 2026-11-30 | +0.4%（自 2026-10-27） |
+| 219 | [shner-elmo/TradingView-Screener](https://github.com/shner-elmo/TradingView-Screener) | 1380 | 工具 | 虚拟货币 | Python | 2026-11-29 | 2026-11-30 | +1.8%（自 2026-11-11） |
+| 220 | [sensorsdata/sa-sdk-android](https://github.com/sensorsdata/sa-sdk-android) | 1375 | 工具 | 未明确（需查文档） | Java | 2026-11-23 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 221 | [Kami958/WhoShitsonMyC](https://github.com/Kami958/WhoShitsonMyC) | 1334 | 工具 | 未明确（需查文档） | Python | 2026-11-16 | 2026-11-30 | +17.7%（自 2026-11-11） |
+| 222 | [berndruecker/flowing-retail](https://github.com/berndruecker/flowing-retail) | 1331 | 工具 | 未明确（需查文档） | Java | 2024-08-01 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 223 | [cvxgrp/cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | 1329 | 工具 | 未明确（需查文档） | Python | 2026-04-27 | 2026-11-30 | +0.6%（自 2026-11-11） |
+| 224 | [dromara/orion-visor](https://github.com/dromara/orion-visor) | 1327 | 工具 | 未明确（需查文档） | Java | 2026-11-26 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 225 | [ICT-FinD-Lab/alphagen](https://github.com/ICT-FinD-Lab/alphagen) | 1306 | 论文研究 | 因子 | Python | 2026-06-04 | 2026-11-30 | +0.8%（自 2026-11-11） |
+| 226 | [evan-kolberg/prediction-market-backtesting](https://github.com/evan-kolberg/prediction-market-backtesting) | 1282 | 交易框架 | 未明确（需查文档） | Python | 2026-05-16 | 2026-11-30 | +1.2%（自 2026-11-11） |
+| 227 | [alibaba/GaiaX](https://github.com/alibaba/GaiaX) | 1281 | 工具 | 未明确（需查文档） | C | 2026-01-08 | 2026-11-30 | -0.2%（自 2026-11-11） |
+| 228 | [appspa/app-space](https://github.com/appspa/app-space) | 1274 | 工具 | 未明确（需查文档） | C | 2024-08-08 | 2026-11-30 | -0.2%（自 2026-11-11） |
+| 229 | [FinHackCN/finhack](https://github.com/FinHackCN/finhack) | 1265 | 交易框架 | 因子 | Python | 2026-10-22 | 2026-11-30 | +1.4%（自 2026-10-22） |
+| 230 | [facioquo/stock-indicators-dotnet](https://github.com/facioquo/stock-indicators-dotnet) | 1259 | 交易框架 | 虚拟货币 | C# | 2026-11-30 | 2026-11-30 | +0.8%（自 2026-10-27） |
+| 231 | [PacktPublishing/Python-for-Algorithmic-Trading-Cookbook](https://github.com/PacktPublishing/Python-for-Algorithmic-Trading-Cookbook) | 1259 | 工具 | 未明确（需查文档） | Jupyter Notebook | 2026-03-02 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 232 | [sinall/StrategyEase-Python-SDK](https://github.com/sinall/StrategyEase-Python-SDK) | 1242 | 工具 | 未明确（需查文档） | Python | 2025-02-05 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 233 | [binance/binance-futures-connector-python](https://github.com/binance/binance-futures-connector-python) | 1238 | 工具 | 虚拟货币、期货 | Python | 2025-07-18 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 234 | [visualHFT/VisualHFT](https://github.com/visualHFT/VisualHFT) | 1228 | 工具 | 未明确（需查文档） | C# | 2026-11-26 | 2026-11-30 | — |
+| 235 | [bwjoke/BTC-Trading-Since-2020](https://github.com/bwjoke/BTC-Trading-Since-2020) | 1225 | 工具 | 虚拟货币 |  | 2026-09-11 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 236 | [herve76/node-binance-trader](https://github.com/herve76/node-binance-trader) | 1225 | 工具 | 虚拟货币 | TypeScript | 2024-08-19 | 2026-11-30 | +0.0%（自 2026-11-21） |
+| 237 | [qu-niao/LimApiTest](https://github.com/qu-niao/LimApiTest) | 1218 | 工具 | 未明确（需查文档） | TypeScript | 2025-11-27 | 2026-11-30 | -0.2%（自 2026-11-11） |
+| 238 | [HammerGPT/Hyper-Alpha-Arena](https://github.com/HammerGPT/Hyper-Alpha-Arena) | 1212 | 交易框架 | 虚拟货币、期货 | Python | 2026-11-03 | 2026-11-30 | +1.2%（自 2026-11-04） |
+| 239 | [jankrepl/deepdow](https://github.com/jankrepl/deepdow) | 1203 | 工具 | 未明确（需查文档） | Python | 2024-01-24 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 240 | [kkyon/botflow](https://github.com/kkyon/botflow) | 1196 | 工具 | 未明确（需查文档） | Python | 2026-02-03 | 2026-11-30 | +0.2%（自 2026-11-11） |
+| 241 | [mars-tw/anti-gambling-trader-tw](https://github.com/mars-tw/anti-gambling-trader-tw) | 1188 | 论文研究 | 虚拟货币 | Python | 2026-11-02 | 2026-11-30 | +0.8%（自 2026-11-11） |
+| 242 | [zgsfsec/Full-Chain-Sentinel-System](https://github.com/zgsfsec/Full-Chain-Sentinel-System) | 1186 | Agent | 未明确（需查文档） | TypeScript | 2026-11-29 | 2026-11-30 | +36.5%（自 2026-11-11） |
+| 243 | [JKorf/Binance.Net](https://github.com/JKorf/Binance.Net) | 1175 | 工具 | 虚拟货币、期货 | C# | 2026-11-27 | 2026-11-30 | +0.1%（自 2026-10-27） |
+| 244 | [51bitquant/bitquant](https://github.com/51bitquant/bitquant) | 1167 | 交易框架 | 虚拟货币 | Python | 2025-04-10 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 245 | [DR-lin-eng/stock-scanner](https://github.com/DR-lin-eng/stock-scanner) | 1159 | 工具 | A股 | Python | 2026-03-02 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 246 | [ztx888/HaloWebUI](https://github.com/ztx888/HaloWebUI) | 1147 | 工具 | 未明确（需查文档） | Python | 2026-06-04 | 2026-11-30 | -0.9%（自 2026-11-11） |
+| 247 | [whchien/ai-trader](https://github.com/whchien/ai-trader) | 1146 | Agent | 未明确（需查文档） | Python | 2026-03-28 | 2026-11-30 | +0.8%（自 2026-11-11） |
+| 248 | [simonlin1212/vibe-astock](https://github.com/simonlin1212/vibe-astock) | 1145 | Agent | A股 | TypeScript | 2026-11-28 | 2026-11-30 | +14.2%（自 2026-11-11） |
+| 249 | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1132 | 工具 | 美股、虚拟货币 | Python | 2026-11-24 | 2026-11-30 | +5.3%（自 2026-11-11） |
+| 250 | [yijixiuxin/chanlun-pro](https://github.com/yijixiuxin/chanlun-pro) | 1115 | 工具 | 未明确（需查文档） | Python | 2026-11-17 | 2026-11-30 | +2.1%（自 2026-11-11） |
+| 251 | [PyPatel/Options-Trading-Strategies-in-Python](https://github.com/PyPatel/Options-Trading-Strategies-in-Python) | 1111 | 工具 | 未明确（需查文档） | Python | 2024-04-22 | 2026-11-30 | +0.8%（自 2026-11-11） |
+| 252 | [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) | 1109 | Agent | A股、期货 | Python | 2026-11-30 | 2026-11-30 | +26.6%（自 2026-10-27） |
+| 253 | [kingston-csj/jforgame](https://github.com/kingston-csj/jforgame) | 1103 | 游戏 | 未明确（需查文档） | Java | 2026-11-23 | 2026-11-30 | +0.1%（自 2026-11-11） |
+| 254 | [Finnhub-Stock-API/finnhub-python](https://github.com/Finnhub-Stock-API/finnhub-python) | 1101 | 工具 | 未明确（需查文档） | Python | 2026-11-05 | 2026-11-30 | +0.4%（自 2026-11-07） |
+| 255 | [phoenix-zhou/goshop](https://github.com/phoenix-zhou/goshop) | 1089 | 工具 | 未明确（需查文档） | CSS | 2025-10-12 | 2026-11-30 | +0.0%（自 2026-11-11） |
+| 256 | [santoshlite/EigenLedger](https://github.com/santoshlite/EigenLedger) | 1086 | 交易框架 | 期货 | Python | 2025-09-14 | 2026-11-30 | -0.2%（自 2026-11-11） |
+| 257 | [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) | 1080 | 工具 | 未明确（需查文档） | Python | 2026-11-30 | 2026-11-30 | +1.2%（自 2026-11-11） |
+| 258 | [hustcer/star](https://github.com/hustcer/star) | 1062 | 论文研究 | 未明确（需查文档） | JavaScript | 2024-10-07 | 2026-11-30 | +0.4%（自 2026-11-11） |
+| 259 | [ijry/lyadmin](https://github.com/ijry/lyadmin) | 1058 | 工具 | 未明确（需查文档） | JavaScript | 2026-06-07 | 2026-11-30 | -0.1%（自 2026-11-11） |
+| 260 | [RuoJi6/audit-skills](https://github.com/RuoJi6/audit-skills) | 1058 | 工具 | 未明确（需查文档） | Python | 2026-06-16 | 2026-11-30 | +1.4%（自 2026-11-11） |
+| 261 | [beizhu-1209/AIHelms](https://github.com/beizhu-1209/AIHelms) | 1044 | Agent | 未明确（需查文档） | Python | 2026-11-27 | 2026-11-30 | +1.0%（自 2026-11-11） |
+| 262 | [TreborNamor/TradingView-Machine-Learning-GUI](https://github.com/TreborNamor/TradingView-Machine-Learning-GUI) | 1030 | 交易框架 | 未明确（需查文档） | Python | 2026-08-18 | 2026-11-30 | +0.9%（自 2026-11-11） |
+| 263 | [ctpbee/ctpbee](https://github.com/ctpbee/ctpbee) | 1025 | 工具 | 期货 | Python | 2026-11-28 | 2026-11-30 | — |
+| 264 | [uniswap-python/uniswap-python](https://github.com/uniswap-python/uniswap-python) | 1017 | 工具 | 虚拟货币 | Python | 2026-11-29 | 2026-11-30 | — |
+| 265 | [bennycode/trading-signals](https://github.com/bennycode/trading-signals) | 1012 | 工具 | 虚拟货币 | TypeScript | 2026-11-29 | 2026-11-30 | +1.0%（自 2026-10-27） |
+| 266 | [0xfdf/toraniko](https://github.com/0xfdf/toraniko) | 1005 | 工具 | 因子 | Python | 2024-08-16 | 2026-11-30 | +2.3%（自 2026-11-11） |
+| 267 | [G-Joker/WeaponApp](https://github.com/G-Joker/WeaponApp) | 1000 | 工具 | 未明确（需查文档） | Java | 2024-05-27 | 2026-11-30 | -0.3%（自 2026-11-11） |
+| 268 | [CM-idea/SnowAir](https://github.com/CM-idea/SnowAir) | 876 | 工具 | 未明确（需查文档） | C++ | 2026-11-30 | 2026-11-30 | +52.3%（自 2026-11-19） |
+| 269 | [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | 802 | Agent | 未明确（需查文档） | JavaScript | 2026-11-29 | 2026-11-30 | +37.8%（自 2026-11-11） |
+| 270 | [jaikydota/BullFlow](https://github.com/jaikydota/BullFlow) | 773 | Agent | 未明确（需查文档） | TypeScript | 2026-10-14 | 2026-11-30 | +47.8%（自 2026-11-14） |
+| 271 | [open-net-worth-ai/open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) | 741 | Agent | 未明确（需查文档） | Python | 2026-11-30 | 2026-11-30 | +47.0%（自 2026-11-15） |
+| 272 | [nkjDSLcvanv/antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | 730 | 工具 | 未明确（需查文档） | JavaScript | 2026-11-30 | 2026-11-30 | +43.7%（自 2026-11-24） |
+| 273 | [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) | 610 | Agent | 虚拟货币 | Python | 2026-09-03 | 2026-11-30 | +83.2%（自 2026-09-02） |
+| 274 | [zadescoxp/calibrain-harness](https://github.com/zadescoxp/calibrain-harness) | 588 | 工具 | 虚拟货币 | Python | 2026-11-23 | 2026-11-30 | +92.2%（自 2026-11-15） |
+| 275 | [JustinGongjj/chan-structure-workstation](https://github.com/JustinGongjj/chan-structure-workstation) | 528 | 工具 | A股、虚拟货币 | JavaScript | 2026-11-19 | 2026-11-30 | +53.5%（自 2026-11-17） |
 
 ## Agent
 
 | 项目 | ⭐ | 简介 | 市场/因子 | 语言 | 能力/用途 |
 |---|---:|---|---|---|---|
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124073 | TradingAgents: Towards Agentic Finance Research | 未明确（需查文档） | TypeScript | Agent |
-| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 75840 | Open Data Platform for analysts, quants and AI agents. | 虚拟货币、期货 | Python | Agent |
-| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75240 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. | 未明确（需查文档） | Python | Agent |
-| [microsoft/qlib](https://github.com/microsoft/qlib) | 50683 | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process. | 未明确（需查文档） | Python | Agent |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39240 | "Vibe-Trading: Your Personal Trading Agent" | 未明确（需查文档） | Python | Agent |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30628 | 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills. | 未明确（需查文档） | Python | Agent |
-| [virattt/dexter](https://github.com/virattt/dexter) | 28045 | An autonomous agent for deep financial research | 未明确（需查文档） | TypeScript | Agent |
-| [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | 23414 | "AI-Trader: 100% Fully-Automated Agent-Native Trading"   | 未明确（需查文档） | Python | Agent |
-| [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22112 | Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. | 未明确（需查文档） | Jupyter Notebook | Agent |
-| [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | 21425 | Open source software that helps you create and deploy high-frequency crypto trading bots | 虚拟货币 | Python | Agent |
-| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14069 | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack. | 虚拟货币、因子 | Python | Agent |
-| [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13361 | Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. | 美股、虚拟货币 | Go | Agent |
-| [simonlin1212/a-stock-data](https://github.com/simonlin1212/a-stock-data) | 12101 | A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 \| 15层·87端点·34数据源·除iwencai外免Key \| A-share data for AI agents: K-lines, ticks, reports, fund flow, news, financials, filings, options, macro, futures, events, convertibles \| 15 layers·87 endpoints·34 sources | A股、期货 | Python | Agent |
-| [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) | 11070 | ValueCell is a community-driven, multi-agent platform for financial applications. | 虚拟货币 | Python | Agent |
-| [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8492 | FinRobot: An Open-Source AI Agent Platform for Financial Applications using Large Language Models | 未明确（需查文档） | Python | Agent |
-| [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | 8390 | TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台  \| LLM能力驱使策略定制+个股分析+复盘 \| 自由接入第三方数据源与个性化扩展数据  | 未明确（需查文档） | Python | Agent |
-| [TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice) | 7525 | Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit. | 虚拟货币 | TypeScript | Agent |
-| [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) | 7352 | An open source reinforcement learning framework for training, evaluating, and deploying robust trading agents. | 未明确（需查文档） | Python | Agent |
-| [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | 6751 | Build your autonomous hedge fund in minutes. AutoHedge harnesses the power of swarm intelligence and AI agents to automate market analysis, risk management, and trade execution. | 未明确（需查文档） | Python | Agent |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124166 | TradingAgents: Towards Agentic Finance Research | 未明确（需查文档） | TypeScript | Agent |
+| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 75899 | Open Data Platform for analysts, quants and AI agents. | 虚拟货币、期货 | Python | Agent |
+| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75419 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. | 未明确（需查文档） | Python | Agent |
+| [microsoft/qlib](https://github.com/microsoft/qlib) | 50710 | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process. | 未明确（需查文档） | Python | Agent |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 39342 | "Vibe-Trading: Your Personal Trading Agent" | 未明确（需查文档） | Python | Agent |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 30669 | 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills. | 未明确（需查文档） | Python | Agent |
+| [virattt/dexter](https://github.com/virattt/dexter) | 28046 | An autonomous agent for deep financial research | 未明确（需查文档） | TypeScript | Agent |
+| [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) | 23429 | "AI-Trader: 100% Fully-Automated Agent-Native Trading"   | 未明确（需查文档） | Python | Agent |
+| [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) | 22125 | Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution. | 未明确（需查文档） | Jupyter Notebook | Agent |
+| [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | 21441 | Open source software that helps you create and deploy high-frequency crypto trading bots | 虚拟货币 | Python | Agent |
+| [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14098 | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack. | 虚拟货币、因子 | Python | Agent |
+| [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | 13363 | Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. | 美股、虚拟货币 | Go | Agent |
+| [simonlin1212/a-stock-data](https://github.com/simonlin1212/a-stock-data) | 12124 | A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 \| 15层·87端点·34数据源·除iwencai外免Key \| A-share data for AI agents: K-lines, ticks, reports, fund flow, news, financials, filings, options, macro, futures, events, convertibles \| 15 layers·87 endpoints·34 sources | A股、期货 | Python | Agent |
+| [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell) | 11071 | ValueCell is a community-driven, multi-agent platform for financial applications. | 虚拟货币 | Python | Agent |
+| [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | 8495 | FinRobot: An Open-Source AI Agent Platform for Financial Applications using Large Language Models | 未明确（需查文档） | Python | Agent |
+| [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | 8447 | TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 \| LLM能力驱使策略定制+个股分析+复盘 \| 自由接入第三方数据源与个性化扩展数据 \| 能力插件化可自由扩展开发 | 未明确（需查文档） | Python | Agent |
+| [TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice) | 7528 | Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit. | 虚拟货币 | TypeScript | Agent |
+| [tensortrade-org/tensortrade](https://github.com/tensortrade-org/tensortrade) | 7357 | An open source reinforcement learning framework for training, evaluating, and deploying robust trading agents. | 未明确（需查文档） | Python | Agent |
+| [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | 6758 | Build your autonomous hedge fund in minutes. AutoHedge harnesses the power of swarm intelligence and AI agents to automate market analysis, risk management, and trade execution. | 未明确（需查文档） | Python | Agent |
 | [chrisleekr/binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) | 5629 | Automated Binance trading bot with pluggable strategies, historical backtesting, a live dashboard, and connect an AI agent over MCP | 虚拟货币 | TypeScript | Agent |
-| [WeThinkIn/AIGC-Interview-Book](https://github.com/WeThinkIn/AIGC-Interview-Book) | 5331 | 【三年面试五年模拟】AIGC/LLM/AI Agent算法工程师面试资源平台。涵盖AIGC、LLM大模型、AI Agent、具身智能、传统深度学习、计算机视觉、自然语言处理、自动驾驶、机器学习、强化学习、大数据挖掘、世界模型、元宇宙、AGI等AI行业面试笔试干货经验与核心跨周期知识。 | 未明确（需查文档） | Python | Agent |
-| [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) | 4715 | 同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development. | A股 | HTML | Agent |
-| [simonlin1212/TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock) | 4063 | A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。 | A股 | Python | Agent |
+| [WeThinkIn/AIGC-Interview-Book](https://github.com/WeThinkIn/AIGC-Interview-Book) | 5335 | 【三年面试五年模拟】AIGC/LLM/AI Agent算法工程师面试资源平台。涵盖AIGC、LLM大模型、AI Agent、具身智能、传统深度学习、计算机视觉、自然语言处理、自动驾驶、机器学习、强化学习、大数据挖掘、世界模型、元宇宙、AGI等AI行业面试笔试干货经验与核心跨周期知识。 | 未明确（需查文档） | Python | Agent |
+| [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) | 4727 | 同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development. | A股 | HTML | Agent |
+| [simonlin1212/TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock) | 4069 | A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。 | A股 | Python | Agent |
 | [Nixtla/nixtla](https://github.com/Nixtla/nixtla) | 4054 | TimeGPT-2.1: production ready pre-trained Time Series Foundation Model  for forecasting and anomaly detection. Generative pretrained transformer for time series trained on over 100B data points. It's capable of accurately predicting various domains such as retail, electricity, finance, and IoT with just a few lines of code 🚀. | 未明确（需查文档） | Jupyter Notebook | Agent |
-| [simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 3970 | Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 \| A research workbench for China A-shares, US and HK stocks. | A股 | TypeScript | Agent |
-| [himself65/finance-skills](https://github.com/himself65/finance-skills) | 3620 | A collection of skills for AI financial analysis. | 未明确（需查文档） | JavaScript | Agent |
-| [LLMQuant/quant-mind](https://github.com/LLMQuant/quant-mind) | 3262 | QuantMind is an open source agent-native knowledge extraction and retrieval framework for quantitative finance. | 未明确（需查文档） | Python | Agent |
-| [AlphaGBM/skills](https://github.com/AlphaGBM/skills) | 3219 | Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits. | 未明确（需查文档） | Python | Agent |
-| [neavo/LinguaGacha](https://github.com/neavo/LinguaGacha) | 2817 | 全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一键 · 高质量 · 全格式 | 未明确（需查文档） | TypeScript | Agent |
-| [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | 2800 | 基于 Spring Boot 3、Java 21 与 Spring AI 打造的开源 AI 智能体实战项目，由程序员鱼皮编程导航出品，包含 AI 恋爱大师应用与基于 ReAct 模式的自主规划超级智能体 YuManus（OpenManus Java 实现）。项目完整覆盖 LLM 大模型接入、Ollama 本地部署、Prompt 工程优化、ChatMemory 对话记忆、结构化输出、RAG 知识库与 PgVector 向量检索、Tool Calling 工具调用、MCP 模型上下文协议服务开发、SSE 流式推送与 Serverless 部署上线，配套 Vue 3 前端与独立图片搜索 MCP 服务，助你系统掌握企业级 Java AI Agent 开发。 | 未明确（需查文档） | Java | Agent |
-| [wquguru/nof0](https://github.com/wquguru/nof0) | 2755 | Open-source AI trading arena. A full reproduction of NOF1 Alpha Arena for running and comparing LLM agents. | 虚拟货币 | Go | Agent |
-| [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) | 2597 | PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港股/美股的 AI 盯盘、持仓分析、实时提醒与自动报告。 | A股 | Python | Agent |
-| [ginlix-ai/LangAlpha](https://github.com/ginlix-ai/LangAlpha) | 2351 | Claude Code for Financial Market | 未明确（需查文档） | Python | Agent |
-| [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | 2259 | Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto and prediction markets. | 美股、虚拟货币、期货 | Python | Agent |
-| [oficcejo/aiagents-stock](https://github.com/oficcejo/aiagents-stock) | 2115 | 复合多AI智能体股票团队分析盯盘系统，基于多个ai智能体，模拟证券分析师团队分析过程，提供全方位的股票投资分析和决策建议，新增游资龙虎榜跟踪分析、板块预警轮动分析，支持批量多线程分析，支持实时监测关键点位，发送警报信息，预留miniqmt接口，支持量化交易，真正做到了ai帮你来炒股，适合大陆A股。下方测试网站请填入deepseek临时key，测试完请删除，否则有泄露风险。注：测试云服务访问过多，数据源有可能会拒绝，如需使用，请部署本地。 | A股 | Python | Agent |
-| [jundizhou/easy-stock](https://github.com/jundizhou/easy-stock) | 2089 | A股 AI 投研 | A股 | Go | Agent |
-| [virattt/ai-financial-agent](https://github.com/virattt/ai-financial-agent) | 2044 | A financial agent for investment research | 未明确（需查文档） | TypeScript | Agent |
-| [qusong0627/QuantMind](https://github.com/qusong0627/QuantMind) | 2043 |  QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到通达信深度联动（板块推送/预警雷达/闪电下单）与实盘模拟交易的完整闭环。支持 A股、港股、美股、期货及区块链。可免费商用，系统采用 Docker Compose 一键私有化部署，数据与模型完全本地化，保障策略隐私，功能零门槛无限制。 | A股、期货、因子 | Python | Agent |
-| [questflowai/investorskills](https://github.com/questflowai/investorskills) | 1950 | Investor Skills is an open-source library that turns durable investing judgment into portable, structured formats. It collects how great investors think, filter opportunities, size risk, and act under uncertainty — then structures those patterns so humans can study them and AI finance agents can apply them. | 未明确（需查文档） | Swift | Agent |
-| [Yvictor/TradingGym](https://github.com/Yvictor/TradingGym) | 1932 | Trading and Backtesting environment for training reinforcement learning agent or simple rule base algo. | 未明确（需查文档） | Python | Agent |
-| [liangdabiao/ecom-details-image](https://github.com/liangdabiao/ecom-details-image) | 1916 | 一个面向workbuddy / Codex 等agent 的跨境电商和国内电商通用视觉创作 Skill。我精选25个高质量案例，涵盖纯色底产品主图、场景化生活图、平铺图、电商详情图、真实场景等等，全部配完整提示词，都可以利用 GPT-Image-2 、Seedream 5.5 API生成最终效果。一键生成电商相关图片！输入产品图片和需求描述，自动生成完整的电商主图、详情页图片、社媒推广图、直播间场景图等全套视觉素材。 与众不同之处是：**Campaign Style Lock** 机制 和 **强推广** 和 **重视转化效果**。 | 未明确（需查文档） | Python | Agent |
+| [simonlin1212/Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | 3989 | Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，168 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 \| A research workbench for China A-shares, US and HK stocks. | A股 | TypeScript | Agent |
+| [himself65/finance-skills](https://github.com/himself65/finance-skills) | 3621 | A collection of skills for AI financial analysis. | 未明确（需查文档） | JavaScript | Agent |
+| [LLMQuant/quant-mind](https://github.com/LLMQuant/quant-mind) | 3271 | QuantMind is an open source agent-native knowledge extraction and retrieval framework for quantitative finance. | 未明确（需查文档） | Python | Agent |
+| [AlphaGBM/skills](https://github.com/AlphaGBM/skills) | 3241 | Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits. | 未明确（需查文档） | Python | Agent |
+| [neavo/LinguaGacha](https://github.com/neavo/LinguaGacha) | 2829 | 全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一键 · 高质量 · 全格式 | 未明确（需查文档） | TypeScript | Agent |
+| [liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent) | 2803 | 基于 Spring Boot 3、Java 21 与 Spring AI 打造的开源 AI 智能体实战项目，由程序员鱼皮编程导航出品，包含 AI 恋爱大师应用与基于 ReAct 模式的自主规划超级智能体 YuManus（OpenManus Java 实现）。项目完整覆盖 LLM 大模型接入、Ollama 本地部署、Prompt 工程优化、ChatMemory 对话记忆、结构化输出、RAG 知识库与 PgVector 向量检索、Tool Calling 工具调用、MCP 模型上下文协议服务开发、SSE 流式推送与 Serverless 部署上线，配套 Vue 3 前端与独立图片搜索 MCP 服务，助你系统掌握企业级 Java AI Agent 开发。 | 未明确（需查文档） | Java | Agent |
+| [wquguru/nof0](https://github.com/wquguru/nof0) | 2756 | Open-source AI trading arena. A full reproduction of NOF1 Alpha Arena for running and comparing LLM agents. | 虚拟货币 | Go | Agent |
+| [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) | 2601 | PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港股/美股的 AI 盯盘、持仓分析、实时提醒与自动报告。 | A股 | Python | Agent |
+| [ginlix-ai/LangAlpha](https://github.com/ginlix-ai/LangAlpha) | 2353 | Claude Code for Financial Market | 未明确（需查文档） | Python | Agent |
+| [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | 2262 | Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto and prediction markets. | 美股、虚拟货币、期货 | Python | Agent |
+| [oficcejo/aiagents-stock](https://github.com/oficcejo/aiagents-stock) | 2117 | 复合多AI智能体股票团队分析盯盘系统，基于多个ai智能体，模拟证券分析师团队分析过程，提供全方位的股票投资分析和决策建议，新增游资龙虎榜跟踪分析、板块预警轮动分析，支持批量多线程分析，支持实时监测关键点位，发送警报信息，预留miniqmt接口，支持量化交易，真正做到了ai帮你来炒股，适合大陆A股。下方测试网站请填入deepseek临时key，测试完请删除，否则有泄露风险。注：测试云服务访问过多，数据源有可能会拒绝，如需使用，请部署本地。 | A股 | Python | Agent |
+| [jundizhou/easy-stock](https://github.com/jundizhou/easy-stock) | 2098 | A股 AI 投研 | A股 | Go | Agent |
+| [virattt/ai-financial-agent](https://github.com/virattt/ai-financial-agent) | 2046 | A financial agent for investment research | 未明确（需查文档） | TypeScript | Agent |
+| [qusong0627/QuantMind](https://github.com/qusong0627/QuantMind) | 2045 |  QuantMind（量化大脑）开源版是一款面向个人开发者与投研团队的 AI 原生多市场量化交易平台。深度集成微软 Qlib、RD-Agent 因子演化与 QuantBot全能工作台，提供从 300+ 维因子挖掘、13 种机器学习与深度学习模型工场、Qlib 高性能回测、截面批量推理、7x24 实时舆情情绪分析，到通达信深度联动（板块推送/预警雷达/闪电下单）与实盘模拟交易的完整闭环。支持 A股、港股、美股、期货及区块链。可免费商用，系统采用 Docker Compose 一键私有化部署，数据与模型完全本地化，保障策略隐私，功能零门槛无限制。 | A股、期货、因子 | Python | Agent |
+| [questflowai/investorskills](https://github.com/questflowai/investorskills) | 1951 | Investor Skills is an open-source library that turns durable investing judgment into portable, structured formats. It collects how great investors think, filter opportunities, size risk, and act under uncertainty — then structures those patterns so humans can study them and AI finance agents can apply them. | 未明确（需查文档） | Swift | Agent |
+| [Yvictor/TradingGym](https://github.com/Yvictor/TradingGym) | 1933 | Trading and Backtesting environment for training reinforcement learning agent or simple rule base algo. | 未明确（需查文档） | Python | Agent |
+| [liangdabiao/ecom-details-image](https://github.com/liangdabiao/ecom-details-image) | 1931 | 一个面向workbuddy / Codex 等agent 的跨境电商和国内电商通用视觉创作 Skill。我精选25个高质量案例，涵盖纯色底产品主图、场景化生活图、平铺图、电商详情图、真实场景等等，全部配完整提示词，都可以利用 GPT-Image-2 、Seedream 5.5 API生成最终效果。一键生成电商相关图片！输入产品图片和需求描述，自动生成完整的电商主图、详情页图片、社媒推广图、直播间场景图等全套视觉素材。 与众不同之处是：**Campaign Style Lock** 机制 和 **强推广** 和 **重视转化效果**。 | 未明确（需查文档） | Python | Agent |
 | [Barca0412/Introduction-to-Quantitative-Finance](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) | 1900 | AI+金融（量化）：1.多因子股票量化框架开源教程 2.学界和业界的经典资料收录 3.AI + 金融的相关工作，包括LLM, Agent, benchmark(evaluation), etc. | 因子 | Python | Agent |
-| [QuantaAlpha/QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1692 | QuantaAlpha transforms how you discover quantitative alpha factors by combining LLM intelligence with evolutionary strategies. Just describe your research direction, and watch as factors are automatically mined, evolved, and validated through self-evolving trajectories. | 因子 | Python | Agent |
-| [akfamily/aktools](https://github.com/akfamily/aktools) | 1586 | HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor) | A股 | Python | Agent |
-| [DemonDamon/FinnewsHunter](https://github.com/DemonDamon/FinnewsHunter) | 1521 | FinnewsHunter: Multi-agent financial intelligence platform powered by AgenticX. Real-time news analysis, sentiment fusion, and alpha factor mining. | 因子 | Python | Agent |
+| [QuantaAlpha/QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | 1695 | QuantaAlpha transforms how you discover quantitative alpha factors by combining LLM intelligence with evolutionary strategies. Just describe your research direction, and watch as factors are automatically mined, evolved, and validated through self-evolving trajectories. | 因子 | Python | Agent |
+| [akfamily/aktools](https://github.com/akfamily/aktools) | 1588 | HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor) | A股 | Python | Agent |
+| [DemonDamon/FinnewsHunter](https://github.com/DemonDamon/FinnewsHunter) | 1522 | FinnewsHunter: Multi-agent financial intelligence platform powered by AgenticX. Real-time news analysis, sentiment fusion, and alpha factor mining. | 因子 | Python | Agent |
 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | 1453 | Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, tamper-evident SHA-256 chain with RFC 3161 anchoring, 20 MCP tools. | 虚拟货币 | Python | Agent |
-| [zgsfsec/Full-Chain-Sentinel-System](https://github.com/zgsfsec/Full-Chain-Sentinel-System) | 1173 | 全链哨兵，是集Web 渗透、安卓 App 安全测试、iOS APP安全测试、攻防批量打点、自动化应急响应、开源漏洞监测、网络安全检查为一体的网络安全 Agent，用于安全服务交付自动化辅助，禁止用于非法用途。 | 未明确（需查文档） | TypeScript | Agent |
+| [zgsfsec/Full-Chain-Sentinel-System](https://github.com/zgsfsec/Full-Chain-Sentinel-System) | 1186 | 全链哨兵，是集Web 渗透、安卓 App 安全测试、iOS APP安全测试、攻防批量打点、自动化应急响应、开源漏洞监测、网络安全检查为一体的网络安全 Agent，用于安全服务交付自动化辅助，禁止用于非法用途。 | 未明确（需查文档） | TypeScript | Agent |
 | [whchien/ai-trader](https://github.com/whchien/ai-trader) | 1146 | Backtrader-powered backtesting framework for algorithmic trading, featuring 20+ strategies, multi-market support, CLI tools, and an integrated MCP server for professional traders. | 未明确（需查文档） | Python | Agent |
-| [simonlin1212/vibe-astock](https://github.com/simonlin1212/vibe-astock) | 1139 | Vibe AStock：A 股短线复盘与跟踪工作台 · 盯盘异动、情绪复盘（连板天梯、题材轮动、明日验证）、AI 复盘与周报、交易日志、盘前提醒，182 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 \| A short-term trading review and tracking workbench for China A-shares. | A股 | TypeScript | Agent |
-| [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) | 1104 | 开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market data lake for quant research, backtesting and AI agents. | A股、期货 | Python | Agent |
-| [beizhu-1209/AIHelms](https://github.com/beizhu-1209/AIHelms) | 1043 | 企业级 AI 资源纳管平台，提供统一 AI网关、Token调度能力，纳管 OpenAI、Azure、Claude、DeepSeek 等主流模型，并支持 MCP 工具与 Skill 的集中注册分发。具备内外双轨定价、成本归因、统一身份认证、安全审计与效能报表，帮助企业精准控制成本、量化 ROI，高效治理 AI 资产。 | 未明确（需查文档） | Python | Agent |
-| [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | 794 | 让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token | 未明确（需查文档） | JavaScript | Agent |
-| [jaikydota/BullFlow](https://github.com/jaikydota/BullFlow) | 753 | 推量牛 BullFlow — 开源企业级 RAG 解决方案：从企业知识库、营销内容自动化生产到全域内容分发 \| Open-source enterprise RAG solution: knowledge base → automated marketing content → omnichannel publishing. 知识库全链路本地开源模型，无需付费模型；AI Agent 创作图文 / 图片 / 视频，一键发布抖音、小红书、公众号、LinkedIn、YouTube 等 17 个平台。Commercial-grade, multi-tenant, billing & admin built in. MIT | 未明确（需查文档） | TypeScript | Agent |
-| [open-net-worth-ai/open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) | 743 | Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades. | 未明确（需查文档） | Python | Agent |
-| [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) | 608 | 68 trading, DeFi, and quantitative finance Agent Skills. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ other tools. | 虚拟货币 | Python | Agent |
+| [simonlin1212/vibe-astock](https://github.com/simonlin1212/vibe-astock) | 1145 | Vibe AStock：A 股短线复盘与跟踪工作台 · 盯盘异动、情绪复盘（连板天梯、题材轮动、明日验证）、AI 复盘与周报、交易日志、盘前提醒，182 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 \| A short-term trading review and tracking workbench for China A-shares. | A股 | TypeScript | Agent |
+| [rootSunc/CNEquity](https://github.com/rootSunc/CNEquity) | 1109 | 开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market data lake for quant research, backtesting and AI agents. | A股、期货 | Python | Agent |
+| [beizhu-1209/AIHelms](https://github.com/beizhu-1209/AIHelms) | 1044 | 企业级 AI 资源纳管平台，提供统一 AI网关、Token调度能力，纳管 OpenAI、Azure、Claude、DeepSeek 等主流模型，并支持 MCP 工具与 Skill 的集中注册分发。具备内外双轨定价、成本归因、统一身份认证、安全审计与效能报表，帮助企业精准控制成本、量化 ROI，高效治理 AI 资产。 | 未明确（需查文档） | Python | Agent |
+| [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | 802 | 让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token | 未明确（需查文档） | JavaScript | Agent |
+| [jaikydota/BullFlow](https://github.com/jaikydota/BullFlow) | 773 | 推量牛 BullFlow — 开源企业级 RAG 解决方案：从企业知识库、营销内容自动化生产到全域内容分发 \| Open-source enterprise RAG solution: knowledge base → automated marketing content → omnichannel publishing. 知识库全链路本地开源模型，无需付费模型；AI Agent 创作图文 / 图片 / 视频，一键发布抖音、小红书、公众号、LinkedIn、YouTube 等 17 个平台。Commercial-grade, multi-tenant, billing & admin built in. MIT | 未明确（需查文档） | TypeScript | Agent |
+| [open-net-worth-ai/open-net-worth](https://github.com/open-net-worth-ai/open-net-worth) | 741 | Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades. | 未明确（需查文档） | Python | Agent |
+| [agiprolabs/claude-trading-skills](https://github.com/agiprolabs/claude-trading-skills) | 610 | 68 trading, DeFi, and quantitative finance Agent Skills. Works with Claude Code, Cursor, Codex, Gemini CLI, and 30+ other tools. | 虚拟货币 | Python | Agent |
 
 ## 交易框架
 
 | 项目 | ⭐ | 简介 | 市场/因子 | 语言 | 能力/用途 |
 |---|---:|---|---|---|---|
-| [vnpy/vnpy](https://github.com/vnpy/vnpy) | 46542 | 基于Python的开源量化交易平台开发框架 | 未明确（需查文档） | Python | 回测：未明确，需查文档 |
-| [mementum/backtrader](https://github.com/mementum/backtrader) | 23830 | Python Backtesting library for trading strategies | 未明确（需查文档） | Python | 回测：明确提及 |
-| [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22776 | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) | 未明确（需查文档） | C# | 回测：未明确，需查文档 |
-| [myhhub/stock](https://github.com/myhhub/stock) | 15444 | stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。 | 未明确（需查文档） | Python | 回测：明确提及 |
-| [yutiansut/QUANTAXIS](https://github.com/yutiansut/QUANTAXIS) | 11398 | QUANTAXIS 支持任务调度 分布式部署的 股票/期货/期权  数据/回测/模拟/交易/可视化/多账户 纯本地量化解决方案 | 期货 | Python | 回测：明确提及 |
-| [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | 11172 | Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options). | 虚拟货币 | C# | 回测：明确提及 |
-| [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 10061 | 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar. | 未明确（需查文档） | Python | 回测：明确提及 |
-| [kernc/backtesting.py](https://github.com/kernc/backtesting.py) | 9313 | 🔎 📈 🐍 💰  Backtest trading strategies in Python. | 未明确（需查文档） | Python | 回测：明确提及 |
-| [ricequant/rqalpha](https://github.com/ricequant/rqalpha) | 6904 | A extendable, replaceable Python algorithmic backtest && trading framework supporting multiple securities | 期货 | Python | 回测：明确提及 |
-| [Mathieu2301/TradingView-API](https://github.com/Mathieu2301/TradingView-API) | 5973 | 📈 Get real-time stocks from TradingView | 虚拟货币 | TypeScript | 回测：明确提及 |
-| [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) | 5352 | MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the hosted version, TradingMCP. | 虚拟货币、期货 | Python | 回测：明确提及 |
-| [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | 5151 | Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, utilizing full tick data for trades and order books(Level-2 and Level-3), with real-world crypto trading examples for Binance and Bybit | 虚拟货币 | Rust | 回测：明确提及 |
-| [shashankvemuri/Finance](https://github.com/shashankvemuri/Finance) | 4414 | Python toolkit for quantitative finance: stock analysis, technical indicators, strategy backtesting, portfolio optimization, and financial modeling. | 未明确（需查文档） | Python | 回测：明确提及 |
-| [zvtvz/zvt](https://github.com/zvtvz/zvt) | 4345 | modular quant framework. | 虚拟货币 | Python | 回测：明确提及 |
+| [vnpy/vnpy](https://github.com/vnpy/vnpy) | 46561 | 基于Python的开源量化交易平台开发框架 | 未明确（需查文档） | Python | 回测：未明确，需查文档 |
+| [mementum/backtrader](https://github.com/mementum/backtrader) | 23834 | Python Backtesting library for trading strategies | 未明确（需查文档） | Python | 回测：明确提及 |
+| [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22793 | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) | 未明确（需查文档） | C# | 回测：未明确，需查文档 |
+| [myhhub/stock](https://github.com/myhhub/stock) | 15462 | stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。 | 未明确（需查文档） | Python | 回测：明确提及 |
+| [yutiansut/QUANTAXIS](https://github.com/yutiansut/QUANTAXIS) | 11403 | QUANTAXIS 支持任务调度 分布式部署的 股票/期货/期权  数据/回测/模拟/交易/可视化/多账户 纯本地量化解决方案 | 期货 | Python | 回测：明确提及 |
+| [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | 11177 | Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options). | 虚拟货币 | C# | 回测：明确提及 |
+| [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 10206 | 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar. | 未明确（需查文档） | Python | 回测：明确提及 |
+| [kernc/backtesting.py](https://github.com/kernc/backtesting.py) | 9323 | 🔎 📈 🐍 💰  Backtest trading strategies in Python. | 未明确（需查文档） | Python | 回测：明确提及 |
+| [ricequant/rqalpha](https://github.com/ricequant/rqalpha) | 6907 | A extendable, replaceable Python algorithmic backtest && trading framework supporting multiple securities | 期货 | Python | 回测：明确提及 |
+| [Mathieu2301/TradingView-API](https://github.com/Mathieu2301/TradingView-API) | 5981 | 📈 Get real-time stocks from TradingView | 虚拟货币 | TypeScript | 回测：明确提及 |
+| [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) | 5357 | MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the hosted version, TradingMCP. | 虚拟货币、期货 | Python | 回测：明确提及 |
+| [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest) | 5161 | Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, utilizing full tick data for trades and order books(Level-2 and Level-3), with real-world crypto trading examples for Binance and Bybit | 虚拟货币 | Rust | 回测：明确提及 |
+| [shashankvemuri/Finance](https://github.com/shashankvemuri/Finance) | 4421 | Python toolkit for quantitative finance: stock analysis, technical indicators, strategy backtesting, portfolio optimization, and financial modeling. | 未明确（需查文档） | Python | 回测：明确提及 |
+| [zvtvz/zvt](https://github.com/zvtvz/zvt) | 4346 | modular quant framework. | 虚拟货币 | Python | 回测：明确提及 |
 | [Micro-sheep/efinance](https://github.com/Micro-sheep/efinance) | 4194 | efinance 是一个可以快速获取基金、股票、债券、期货数据的 Python 库，回测以及量化交易的好帮手！🚀🚀🚀 | 期货 | Python | 回测：明确提及 |
-| [cuemacro/finmarketpy](https://github.com/cuemacro/finmarketpy) | 3831 | Python library for backtesting trading strategies & analyzing financial markets (formerly pythalesians) | 未明确（需查文档） | Python | 回测：明确提及 |
+| [cuemacro/finmarketpy](https://github.com/cuemacro/finmarketpy) | 3830 | Python library for backtesting trading strategies & analyzing financial markets (formerly pythalesians) | 未明确（需查文档） | Python | 回测：明确提及 |
 | [fasiondog/hikyuu](https://github.com/fasiondog/hikyuu) | 3796 | An open-source, high-performance quantitative trading framework in C++/Python focused on strategy analysis and backtesting Trading model R&D · Ultra-fast engine · Efficient backtesting | 未明确（需查文档） | C++ | 回测：明确提及 |
-| [edtechre/pybroker](https://github.com/edtechre/pybroker) | 3730 | Algorithmic Trading in Python with Machine Learning | 虚拟货币 | Python | 回测：明确提及 |
-| [shidenggui/easyquant](https://github.com/shidenggui/easyquant) | 3701 | 股票量化框架，支持行情获取以及交易 | 未明确（需查文档） | Python | 回测：未明确，需查文档 |
-| [mhallsmoore/qstrader](https://github.com/mhallsmoore/qstrader) | 3492 | QuantStart.com - QSTrader backtesting simulation engine. | 未明确（需查文档） | Python | 回测：明确提及 |
+| [edtechre/pybroker](https://github.com/edtechre/pybroker) | 3732 | Algorithmic Trading in Python with Machine Learning | 虚拟货币 | Python | 回测：明确提及 |
+| [shidenggui/easyquant](https://github.com/shidenggui/easyquant) | 3702 | 股票量化框架，支持行情获取以及交易 | 未明确（需查文档） | Python | 回测：未明确，需查文档 |
+| [mhallsmoore/qstrader](https://github.com/mhallsmoore/qstrader) | 3493 | QuantStart.com - QSTrader backtesting simulation engine. | 未明确（需查文档） | Python | 回测：明确提及 |
 | [pmorissette/bt](https://github.com/pmorissette/bt) | 3046 | bt - flexible backtesting for Python | 未明确（需查文档） | Python | 回测：明确提及 |
 | [mpquant/MyTT](https://github.com/mpquant/MyTT) | 2896 | MyTT将通达信,同花顺,文华麦语言等指标公式,最简移植到Python中,核心库单个文件，仅百行代码,十几个核心函数，神奇的实现所有常见技术指标算法（不依赖talib库）的纯python实现和转换通达信MACD,RSI,BOLL,ATR,KDJ,CCI,PSY等公式,全部基于pandas函数计算方法封装，简洁且高性能，能非常方便的应用在股票指标公式,股市期货量化框架分析,自动程序化交易,数字货币量化等领域,它是您最精练的股市量化工具。Python library with most stock market indicators. | 虚拟货币、期货 | Python | 回测：未明确，需查文档 |
-| [skfolio/skfolio](https://github.com/skfolio/skfolio) | 2682 | Python library for portfolio optimization and risk models, built on scikit-learn | 因子 | Python | 回测：明确提及 |
-| [blankly-finance/blankly](https://github.com/blankly-finance/blankly) | 2484 | 🚀 💸  Easily build, backtest and deploy your algo in just a few lines of code. Trade stocks, cryptos, and forex across exchanges w/ one package. | 虚拟货币 | Python | 回测：明确提及 |
-| [barter-rs/barter-rs](https://github.com/barter-rs/barter-rs) | 2380 | Open-source Rust framework for building event-driven live-trading & backtesting systems | 虚拟货币 | Rust | 回测：明确提及 |
-| [coding-kitties/investing-algorithm-framework](https://github.com/coding-kitties/investing-algorithm-framework) | 2276 | Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots. | 虚拟货币 | Python | 回测：明确提及 |
-| [whittlem/pycryptobot](https://github.com/whittlem/pycryptobot) | 2060 | Python Crypto Bot (PyCryptoBot) | 虚拟货币 | Python | 回测：明确提及 |
+| [skfolio/skfolio](https://github.com/skfolio/skfolio) | 2686 | Python library for portfolio optimization and risk models, built on scikit-learn | 因子 | Python | 回测：明确提及 |
+| [blankly-finance/blankly](https://github.com/blankly-finance/blankly) | 2485 | 🚀 💸  Easily build, backtest and deploy your algo in just a few lines of code. Trade stocks, cryptos, and forex across exchanges w/ one package. | 虚拟货币 | Python | 回测：明确提及 |
+| [barter-rs/barter-rs](https://github.com/barter-rs/barter-rs) | 2383 | Open-source Rust framework for building event-driven live-trading & backtesting systems | 虚拟货币 | Rust | 回测：明确提及 |
+| [coding-kitties/investing-algorithm-framework](https://github.com/coding-kitties/investing-algorithm-framework) | 2278 | Framework for quantitative trading. Complete framework for development, backtesting, and deploying automated trading algorithms and trading bots. | 虚拟货币 | Python | 回测：明确提及 |
+| [whittlem/pycryptobot](https://github.com/whittlem/pycryptobot) | 2059 | Python Crypto Bot (PyCryptoBot) | 虚拟货币 | Python | 回测：明确提及 |
 | [tkfy920/qstock](https://github.com/tkfy920/qstock) | 1953 | qstock由“Python金融量化”公众号开发，试图打造成个人量化投研分析包，目前包括数据获取（data）、可视化(plot)、选股(stock)和量化回测（策略backtest）模块。 qstock将为用户提供简洁的数据接口和规整化后的金融市场数据。可视化模块为用户提供基于web的交互图形的简单接口；  选股模块提供了同花顺的选股数据和自定义选股，包括RPS、MM趋势、财务指标、资金流模型等；  回测模块为大家提供向量化（基于pandas）和基于事件驱动的基本框架和模型。 关注“Python金融量化“微信公众号，获取更多应用信息。   | 未明确（需查文档） | Python | 回测：明确提及 |
 | [cinar/indicator](https://github.com/cinar/indicator) | 1930 | High-performance technical analysis indicators and backtesting framework in Go. Zero dependencies. ✨ See how! 👀 | 未明确（需查文档） | Go | 回测：明确提及 |
 | [ScottfreeLLC/AlphaPy](https://github.com/ScottfreeLLC/AlphaPy) | 1791 | Python AutoML for Trading Systems and Sports Betting | 虚拟货币 | Python | 回测：明确提及 |
-| [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) | 1751 | Technical analysis library: indicators and candlestick patterns, batch and streaming, native in C, Rust, Java, C#... and more | 未明确（需查文档） | C | 回测：明确提及 |
-| [ivopetiz/algotrading](https://github.com/ivopetiz/algotrading) | 1721 | Algorithmic trading framework for cryptocurrencies. | 虚拟货币 | Python | 回测：明确提及 |
-| [khscience/OSkhQuant](https://github.com/khscience/OSkhQuant) | 1709 | 看海量化回测平台 khQuant 开源版 V2.2：免费开源的 A 股量化回测桌面软件。不用开户、不用装 QMT，BaoStock / Tushare 下载数据到本地 DuckDB，Python 写策略，一键出回测报告。 | A股 | Python | 回测：明确提及 |
-| [ScottZt/jin-ce-zhi-suan](https://github.com/ScottZt/jin-ce-zhi-suan) | 1473 | 【金策智算】➡️不靠情绪买卖、不追小道消息，专注用客观数据辅助决策。 我们仅提供本地化私有行情数据服务与历史回测工具，帮你把主观想法变成可验证的交易规则，用历史数据检验方法有效性，通过指标监控约束随意操作、控制回撤风险，让交易更有纪律、更落地。 本产品为纯量化工具，不荐股、不指导买卖、不预测行情、不承诺收益，所有决策由用户自主判断，只为你提供客观的数据支撑与AI辅助。作者【硅基流码】 | 未明确（需查文档） | HTML | 回测：明确提及 |
-| [evan-kolberg/prediction-market-backtesting](https://github.com/evan-kolberg/prediction-market-backtesting) | 1277 | An extension for Nautilus Trader | 未明确（需查文档） | Python | 回测：明确提及 |
-| [FinHackCN/finhack](https://github.com/FinHackCN/finhack) | 1263 | FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。 | 因子 | Python | 回测：明确提及 |
+| [TA-Lib/ta-lib](https://github.com/TA-Lib/ta-lib) | 1752 | Technical analysis library: indicators and candlestick patterns, batch and streaming, native in C, Rust, Java, C#... and more | 未明确（需查文档） | C | 回测：明确提及 |
+| [ivopetiz/algotrading](https://github.com/ivopetiz/algotrading) | 1722 | Algorithmic trading framework for cryptocurrencies. | 虚拟货币 | Python | 回测：明确提及 |
+| [khscience/OSkhQuant](https://github.com/khscience/OSkhQuant) | 1714 | 看海量化回测平台 khQuant 开源版 V2.2：免费开源的 A 股量化回测桌面软件。不用开户、不用装 QMT，BaoStock / Tushare 下载数据到本地 DuckDB，Python 写策略，一键出回测报告。 | A股 | Python | 回测：明确提及 |
+| [ScottZt/jin-ce-zhi-suan](https://github.com/ScottZt/jin-ce-zhi-suan) | 1472 | 【金策智算】➡️不靠情绪买卖、不追小道消息，专注用客观数据辅助决策。 我们仅提供本地化私有行情数据服务与历史回测工具，帮你把主观想法变成可验证的交易规则，用历史数据检验方法有效性，通过指标监控约束随意操作、控制回撤风险，让交易更有纪律、更落地。 本产品为纯量化工具，不荐股、不指导买卖、不预测行情、不承诺收益，所有决策由用户自主判断，只为你提供客观的数据支撑与AI辅助。作者【硅基流码】 | 未明确（需查文档） | HTML | 回测：明确提及 |
+| [evan-kolberg/prediction-market-backtesting](https://github.com/evan-kolberg/prediction-market-backtesting) | 1282 | An extension for Nautilus Trader | 未明确（需查文档） | Python | 回测：明确提及 |
+| [FinHackCN/finhack](https://github.com/FinHackCN/finhack) | 1265 | FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。 | 因子 | Python | 回测：明确提及 |
 | [facioquo/stock-indicators-dotnet](https://github.com/facioquo/stock-indicators-dotnet) | 1259 | Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical indicators and trading insights. You'll need this essential data in the investment tools that you're building for algorithmic trading, technical analysis, machine learning, or visual charting. | 虚拟货币 | C# | 回测：明确提及 |
-| [HammerGPT/Hyper-Alpha-Arena](https://github.com/HammerGPT/Hyper-Alpha-Arena) | 1211 | AI Trading platform for Hyperliquid & Binance Futures AI 自动交易平台，支持 Hyperliquid 和币安合约 | 虚拟货币、期货 | Python | 回测：未明确，需查文档 |
+| [HammerGPT/Hyper-Alpha-Arena](https://github.com/HammerGPT/Hyper-Alpha-Arena) | 1212 | AI Trading platform for Hyperliquid & Binance Futures AI 自动交易平台，支持 Hyperliquid 和币安合约 | 虚拟货币、期货 | Python | 回测：未明确，需查文档 |
 | [51bitquant/bitquant](https://github.com/51bitquant/bitquant) | 1167 | 51bitquant Python数字货币量化交易视频 CCXT框架 爬取交易所数据 比特币量化交易 交易机器人51bitquant tradingbot cryptocurrency quantitative trading btc trading | 虚拟货币 | Python | 回测：未明确，需查文档 |
 | [santoshlite/EigenLedger](https://github.com/santoshlite/EigenLedger) | 1086 | An Open Source Portfolio Backtesting Engine for Everyone \| 面向所有人的开源投资组合回测引擎 | 期货 | Python | 回测：明确提及 |
 | [TreborNamor/TradingView-Machine-Learning-GUI](https://github.com/TreborNamor/TradingView-Machine-Learning-GUI) | 1030 | HyperView is a terminal-first TradingView strategy lab for downloading market data, backtesting Python strategies with Pine-like behavior, and optimizing SL/TP parameters. | 未明确（需查文档） | Python | 回测：明确提及 |
-| [zandy700/supply-chain-shock-map](https://github.com/zandy700/supply-chain-shock-map) | 521 | Predicts how news-driven supply-chain shocks ripple across S&P 500 stocks, with an event-study backtest and a hash-chained public prediction ledger. Built on MIT open-source SEC supply-graph code. | 美股 | JavaScript | 回测：明确提及 |
 
 ## 工具
 
 | 项目 | ⭐ | 简介 | 市场/因子 | 语言 | 能力/用途 |
 |---|---:|---|---|---|---|
-| [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | 57374 | Free, open source crypto trading bot | 虚拟货币 | Python | 分析/策略工具 |
-| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 48287 | Kronos: A Foundation Model for the Language of Financial Markets | 未明确（需查文档） | Python | 分析/策略工具 |
-| [ccxt/ccxt](https://github.com/ccxt/ccxt) | 45027 | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust | 虚拟货币 | Python | 数据源 |
-| [akfamily/akshare](https://github.com/akfamily/akshare) | 23515 | AKShare is an elegant and simple financial data interface library for Python, built for human beings! 开源财经数据接口库 | A股、期货 | Python | 数据源 |
-| [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | 21737 | FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace. | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
-| [quantopian/zipline](https://github.com/quantopian/zipline) | 20274 | Zipline, a Pythonic Algorithmic Trading Library | 未明确（需查文档） | Python | 分析/策略工具 |
-| [bbfamily/abu](https://github.com/bbfamily/abu) | 19277 | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 | 虚拟货币、期货 | Python | 分析/策略工具 |
+| [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | 57405 | Free, open source crypto trading bot | 虚拟货币 | Python | 分析/策略工具 |
+| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 48310 | Kronos: A Foundation Model for the Language of Financial Markets | 未明确（需查文档） | Python | 分析/策略工具 |
+| [ccxt/ccxt](https://github.com/ccxt/ccxt) | 45039 | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust | 虚拟货币 | Python | 数据源 |
+| [akfamily/akshare](https://github.com/akfamily/akshare) | 23530 | AKShare is an elegant and simple financial data interface library for Python, built for human beings! 开源财经数据接口库 | A股、期货 | Python | 数据源 |
+| [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | 21742 | FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace. | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
+| [quantopian/zipline](https://github.com/quantopian/zipline) | 20277 | Zipline, a Pythonic Algorithmic Trading Library | 未明确（需查文档） | Python | 分析/策略工具 |
+| [bbfamily/abu](https://github.com/bbfamily/abu) | 19290 | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 | 虚拟货币、期货 | Python | 分析/策略工具 |
 | [xcanwin/KeepChatGPT](https://github.com/xcanwin/KeepChatGPT) | 14886 | 这是一款提高ChatGPT的数据安全能力和效率的插件。并且免费共享大量创新功能，如：自动刷新、保持活跃、数据安全、取消审计、克隆对话、言无不尽、净化页面、展示大屏、拦截跟踪、日新月异、明察秋毫等。让我们的AI体验无比安全、顺畅、丝滑、高效、简洁。 | 未明确（需查文档） | JavaScript | 数据源 |
-| [wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter) | 13191 | 一款在线的 微信公众号文章批量下载 工具，支持导出阅读量与评论数据，无需搭建任何环境，可通过 在线网站 使用，支持 docker 私有化部署和 Cloudflare 部署。  支持下载各种文件格式，其中 HTML 格式可100%还原文章排版与样式。 | 未明确（需查文档） | TypeScript | 数据源 |
-| [daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming) | 11172 | 业内为数不多致力于极致体验的超强全自研跨平台(windows/linux/android/iOS)流媒体内核，通过模块化自由组合，支持实时RTMP推流、RTSP推流、RTMP播放器、RTSP播放器、录像、多路流媒体转发、音视频导播、动态视频合成、音频混音、直播互动、内置轻量级RTSP服务等，比快更快，业界真正靠谱的超低延迟直播SDK(延迟低至100~200ms)。 | 未明确（需查文档） | Java | 分析/策略工具 |
-| [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki) | 10601 | PandaWiki 是一款 AI 大模型驱动的开源知识库搭建系统，帮助你快速构建智能化的 产品文档、技术文档、FAQ、博客系统，借助大模型的力量为你提供 AI 创作、AI 问答、AI 搜索等能力。 | 未明确（需查文档） | TypeScript | 分析/策略工具 |
-| [shidenggui/easytrader](https://github.com/shidenggui/easytrader) | 10284 | 提供同花顺客户端/miniqmt/雪球的股票量化交易，支持跟踪 joinquant /ricequant 模拟交易 和 实盘雪球组合 | 未明确（需查文档） | Python | 分析/策略工具 |
+| [wechat-article/wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter) | 13196 | 一款在线的 微信公众号文章批量下载 工具，支持导出阅读量与评论数据，无需搭建任何环境，可通过 在线网站 使用，支持 docker 私有化部署和 Cloudflare 部署。  支持下载各种文件格式，其中 HTML 格式可100%还原文章排版与样式。 | 未明确（需查文档） | TypeScript | 数据源 |
+| [daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming) | 11171 | 业内为数不多致力于极致体验的超强全自研跨平台(windows/linux/android/iOS)流媒体内核，通过模块化自由组合，支持实时RTMP推流、RTSP推流、RTMP播放器、RTSP播放器、录像、多路流媒体转发、音视频导播、动态视频合成、音频混音、直播互动、内置轻量级RTSP服务等，比快更快，业界真正靠谱的超低延迟直播SDK(延迟低至100~200ms)。 | 未明确（需查文档） | Java | 分析/策略工具 |
+| [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki) | 10608 | PandaWiki 是一款 AI 大模型驱动的开源知识库搭建系统，帮助你快速构建智能化的 产品文档、技术文档、FAQ、博客系统，借助大模型的力量为你提供 AI 创作、AI 问答、AI 搜索等能力。 | 未明确（需查文档） | TypeScript | 分析/策略工具 |
+| [shidenggui/easytrader](https://github.com/shidenggui/easytrader) | 10285 | 提供同花顺客户端/miniqmt/雪球的股票量化交易，支持跟踪 joinquant /ricequant 模拟交易 和 实盘雪球组合 | 未明确（需查文档） | Python | 分析/策略工具 |
 | [JessYanCoding/MVPArms](https://github.com/JessYanCoding/MVPArms) | 10219 | ⚔️ A common architecture for Android applications developing based on MVP, integrates many open source projects, to make your developing quicker and easier (一个整合了大量主流开源项目高度可配置化的 Android MVP 快速集成框架).  | 未明确（需查文档） | Java | 分析/策略工具 |
-| [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) | 9321 | Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。 | 未明确（需查文档） | Go | 分析/策略工具 |
-| [Rockyzsu/stock](https://github.com/Rockyzsu/stock) | 9161 | 30天掌握量化交易 (持续更新) | 未明确（需查文档） | Python | 分析/策略工具 |
-| [sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X) | 8922 | A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书 | A股 | Python | 分析/策略工具 |
-| [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | 8847 | An advanced trading bot written in Python | 美股、虚拟货币 | Python | 分析/策略工具 |
-| [ccxt/binance-trade-bot](https://github.com/ccxt/binance-trade-bot) | 8843 | Automated cryptocurrency trading bot | 虚拟货币 | Python | 分析/策略工具 |
-| [lihaoyun6/QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) | 8823 | A lightweight screen recorder based on ScreenCapture Kit for macOS / 基于 ScreenCapture Kit 的轻量化多功能 macOS 录屏工具 | 未明确（需查文档） | Swift | 分析/策略工具 |
-| [timercrack/trader](https://github.com/timercrack/trader) | 8483 | 期货自动交易 | 期货 | C | 分析/策略工具 |
-| [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) | 8399 | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验 | 未明确（需查文档） | Python | 数据源、创意 |
-| [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) | 8295 | 🦄🦄🦄AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流动，火山方舟，阿里云百炼等平台或模型。 | A股 | Go | 数据源 |
-| [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) | 7726 | 冰冷的钱就这样流进我温暖的口袋-游资（UZI）Skills — 让我们欢迎，股海贼王！66位投资大佬帮你看盘 · 22维数据 × 180条量化规则 × 17种机构分析方法 · A股/港股/美股  | A股 | Python | 数据源 |
-| [waditu/czsc](https://github.com/waditu/czsc) | 6654 | 缠中说禅技术分析工具；缠论；股票；期货；Quant；量化交易 | A股、期货 | Rust | 分析/策略工具 |
-| [wondertrader/wondertrader](https://github.com/wondertrader/wondertrader) | 6459 | WonderTrader——量化研发交易一站式框架 | 期货 | C++ | 分析/策略工具 |
-| [cmliu/WorkerVless2sub](https://github.com/cmliu/WorkerVless2sub) | 6341 | 自动化批量替换生成优选线路 VMess / VLESS / Trojan 节点的 优选订阅生成器 | 未明确（需查文档） | JavaScript | 分析/策略工具 |
-| [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6275 | Track stocks, crypto, and derivatives prices and positions in real time from your terminal | 虚拟货币、期货 | Go | 看板 |
-| [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | 6188 | Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
-| [fmzquant/strategies](https://github.com/fmzquant/strategies) | 6066 | quantitative trading with Javascript, Python, C++, PineScript, Blockly, MyLanguage(麦语言) | 未明确（需查文档） |  | 分析/策略工具 |
-| [WeiYe-Jing/datax-web](https://github.com/WeiYe-Jing/datax-web) | 6025 | DataX集成可视化页面，选择数据源即可一键生成数据同步任务，支持RDBMS、Hive、HBase、ClickHouse、MongoDB等数据源，批量创建RDBMS数据同步任务，集成开源调度系统，支持分布式、增量同步数据、实时查看运行日志、监控执行器资源、KILL运行进程、数据源信息加密等。 | 未明确（需查文档） | Java | 看板、数据源 |
-| [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies) | 5688 | Free trading strategies for Freqtrade bot | 虚拟货币 | Python | 分析/策略工具 |
+| [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage) | 9535 | Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。 | 未明确（需查文档） | Go | 分析/策略工具 |
+| [Rockyzsu/stock](https://github.com/Rockyzsu/stock) | 9169 | 30天掌握量化交易 (持续更新) | 未明确（需查文档） | Python | 分析/策略工具 |
+| [sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X) | 8936 | A股自动选股系统 — 多种技术形态自动扫描，收盘后自动运行并推送飞书 | A股 | Python | 分析/策略工具 |
+| [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | 8851 | An advanced trading bot written in Python | 美股、虚拟货币 | Python | 分析/策略工具 |
+| [ccxt/binance-trade-bot](https://github.com/ccxt/binance-trade-bot) | 8841 | Automated cryptocurrency trading bot | 虚拟货币 | Python | 分析/策略工具 |
+| [lihaoyun6/QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) | 8824 | A lightweight screen recorder based on ScreenCapture Kit for macOS / 基于 ScreenCapture Kit 的轻量化多功能 macOS 录屏工具 | 未明确（需查文档） | Swift | 分析/策略工具 |
+| [timercrack/trader](https://github.com/timercrack/trader) | 8485 | 期货自动交易 | 期货 | C | 分析/策略工具 |
+| [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) | 8465 | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验 | 未明确（需查文档） | Python | 数据源、创意 |
+| [ArvinLovegood/go-stock](https://github.com/ArvinLovegood/go-stock) | 8307 | 🦄🦄🦄AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流动，火山方舟，阿里云百炼等平台或模型。 | A股 | Go | 数据源 |
+| [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) | 7732 | 冰冷的钱就这样流进我温暖的口袋-游资（UZI）Skills — 让我们欢迎，股海贼王！66位投资大佬帮你看盘 · 22维数据 × 180条量化规则 × 17种机构分析方法 · A股/港股/美股  | A股 | Python | 数据源 |
+| [waditu/czsc](https://github.com/waditu/czsc) | 6661 | 缠中说禅技术分析工具；缠论；股票；期货；Quant；量化交易 | A股、期货 | Rust | 分析/策略工具 |
+| [wondertrader/wondertrader](https://github.com/wondertrader/wondertrader) | 6462 | WonderTrader——量化研发交易一站式框架 | 期货 | C++ | 分析/策略工具 |
+| [cmliu/WorkerVless2sub](https://github.com/cmliu/WorkerVless2sub) | 6343 | 自动化批量替换生成优选线路 VMess / VLESS / Trojan 节点的 优选订阅生成器 | 未明确（需查文档） | JavaScript | 分析/策略工具 |
+| [achannarasappa/ticker](https://github.com/achannarasappa/ticker) | 6276 | Track stocks, crypto, and derivatives prices and positions in real time from your terminal | 虚拟货币、期货 | Go | 看板 |
+| [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | 6190 | Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
+| [fmzquant/strategies](https://github.com/fmzquant/strategies) | 6070 | quantitative trading with Javascript, Python, C++, PineScript, Blockly, MyLanguage(麦语言) | 未明确（需查文档） |  | 分析/策略工具 |
+| [WeiYe-Jing/datax-web](https://github.com/WeiYe-Jing/datax-web) | 6024 | DataX集成可视化页面，选择数据源即可一键生成数据同步任务，支持RDBMS、Hive、HBase、ClickHouse、MongoDB等数据源，批量创建RDBMS数据同步任务，集成开源调度系统，支持分布式、增量同步数据、实时查看运行日志、监控执行器资源、KILL运行进程、数据源信息加密等。 | 未明确（需查文档） | Java | 看板、数据源 |
+| [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies) | 5689 | Free trading strategies for Freqtrade bot | 虚拟货币 | Python | 分析/策略工具 |
 | [CryptoSignal/Crypto-Signal](https://github.com/CryptoSignal/Crypto-Signal) | 5667 | Github.com/CryptoSignal - Trading & Technical Analysis Bot - 4,100+ stars, 1,100+ forks | 虚拟货币 | Python | 数据源 |
-| [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 5574 | Transparent and Efficient Financial Analysis | 因子 | Python | 数据源 |
-| [1nchaos/adata](https://github.com/1nchaos/adata) | 5439 | 免费开源A股量化交易数据库； 专注A股，专注量化，向阳而生； 开放、纯净、持续、为Ai(爱)发电。为个人量化交易而生，保卫3000点，珍惜底部机会......【股票数据，股票行情数据，股票量化数据，股票交易数据，k线行情数据，股票概念数据，股票数据接口，行情数据接口，量化交易数据】【多数据源融合，动态设置代理，保障数据高可用性】 | A股 | Python | 数据源 |
-| [shinnytech/tqsdk-python](https://github.com/shinnytech/tqsdk-python) | 5164 | 天勤量化开发包, 期货量化, 实时行情/历史数据/实盘交易 | 期货 | Python | 数据源 |
-| [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) | 5069 | 轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/混剪流水线。本项目的CapCut版本正于 https://github.com/GuanYixuan/pyCapCut 内开发 | 未明确（需查文档） | Python | 数据源 |
-| [shibing624/text2vec](https://github.com/shibing624/text2vec) | 4971 | text2vec, text to vector. 文本向量表征工具，把文本转化为向量矩阵，实现了Word2Vec、RankBM25、Sentence-BERT、CoSENT等文本表征、文本相似度计算模型，开箱即用。 | 未明确（需查文档） | Python | 分析/策略工具 |
-| [RomelTorres/alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | 4943 | A python wrapper for Alpha Vantage API for financial data. | 虚拟货币 | Python | 数据源 |
-| [MemeCalculate/moyin-creator](https://github.com/MemeCalculate/moyin-creator) | 4890 | AI 影视生产级工具 \| 支持 Seedance 2.0 \| 剧本到成片全流程批量化 \| AI-powered film production tool with Seedance 2.0 support | 未明确（需查文档） | TypeScript | 分析/策略工具 |
-| [skyming/iOS-Performance-Optimization](https://github.com/skyming/iOS-Performance-Optimization) | 4883 | 关于iOS 性能优化梳理、内存泄露、卡顿、网络、GPU、电量、 App 包体积瘦身、启动速度优化等、Instruments 高级技巧、常见的优化技能- Get — Edit | 未明确（需查文档） | Objective-C | 分析/策略工具 |
-| [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 4830 | 美股、期权与加密货币知识框架 | 虚拟货币、期货 |  | 分析/策略工具 |
-| [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | 4627 | Portfolio Optimization in Python | 因子 | C++ | 分析/策略工具 |
-| [quantopian/alphalens](https://github.com/quantopian/alphalens) | 4529 | Performance analysis of predictive (alpha) stock factors | 因子 | Jupyter Notebook | 分析/策略工具 |
-| [LLMQuant/quant-wiki](https://github.com/LLMQuant/quant-wiki) | 4477 | We are committed to the open-sourcing quantitative knowledge, aiming to bridge the information gap between the domestic and international quantitative finance industries. 我们致力于量化知识的开源与汉化，打破国内外量化金融行业信息差。 | 未明确（需查文档） |  | 分析/策略工具 |
-| [matplotlib/mplfinance](https://github.com/matplotlib/mplfinance) | 4475 | Financial Markets Data Visualization using Matplotlib | 未明确（需查文档） | Python | 看板、数据源 |
-| [donknap/dpanel](https://github.com/donknap/dpanel) | 4185 | 轻量化 docker 可视化管理面板。lightweight  panel for docker | 未明确（需查文档） | Go | 看板 |
-| [Hacker233/resume-design](https://github.com/Hacker233/resume-design) | 4132 | 猫步简历 – 一款开源免费的简历制作神器，支持导出超高清PDF、图片、源码级JSON数据、Markdown格式等，AI简历生成、AI润色、AI语种翻译等。提供海量在线制作模版、主题任意切换、高度定制化的简历模块。使用猫步简历，您可以制作出一份独特、优美、专业的求职简历。 | 未明确（需查文档） | Vue | 数据源 |
-| [Jon-Becker/prediction-market-analysis](https://github.com/Jon-Becker/prediction-market-analysis) | 3965 | A framework for collecting and analyzing prediction market data, including the largest publicly available dataset of Polymarket and Kalshi market and trade data. | 未明确（需查文档） | Python | 数据源 |
-| [gaboolic/rime-frost](https://github.com/gaboolic/rime-frost) | 3872 | 白霜拼音：蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。 | 未明确（需查文档） | Lua | 分析/策略工具 |
-| [ctubio/Krypto-trading-bot](https://github.com/ctubio/Krypto-trading-bot) | 3736 | Self-hosted crypto trading bot (automated high frequency market making) written in C++ | 虚拟货币 | C++ | 数据源 |
-| [Haehnchen/crypto-trading-bot](https://github.com/Haehnchen/crypto-trading-bot) | 3552 | Cryptocurrency trading bot in javascript for Bitfinex, Bitmex, Binance, Bybit ... (public edition) | 虚拟货币 | TypeScript | 分析/策略工具 |
-| [iterativv/NostalgiaForInfinity](https://github.com/iterativv/NostalgiaForInfinity) | 3549 | Trading strategy for the Freqtrade crypto bot | 虚拟货币 | Python | 分析/策略工具 |
+| [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | 5577 | Transparent and Efficient Financial Analysis | 因子 | Python | 数据源 |
+| [xuchonglang/investing-for-beginners](https://github.com/xuchonglang/investing-for-beginners) | 5502 | 美股、期权与加密货币知识框架 | 虚拟货币、期货 |  | 分析/策略工具 |
+| [1nchaos/adata](https://github.com/1nchaos/adata) | 5447 | 免费开源A股量化交易数据库； 专注A股，专注量化，向阳而生； 开放、纯净、持续、为Ai(爱)发电。为个人量化交易而生，保卫3000点，珍惜底部机会......【股票数据，股票行情数据，股票量化数据，股票交易数据，k线行情数据，股票概念数据，股票数据接口，行情数据接口，量化交易数据】【多数据源融合，动态设置代理，保障数据高可用性】 | A股 | Python | 数据源 |
+| [shinnytech/tqsdk-python](https://github.com/shinnytech/tqsdk-python) | 5165 | 天勤量化开发包, 期货量化, 实时行情/历史数据/实盘交易 | 期货 | Python | 数据源 |
+| [GuanYixuan/pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft) | 5082 | 轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/混剪流水线。本项目的CapCut版本正于 https://github.com/GuanYixuan/pyCapCut 内开发 | 未明确（需查文档） | Python | 数据源 |
+| [shibing624/text2vec](https://github.com/shibing624/text2vec) | 4970 | text2vec, text to vector. 文本向量表征工具，把文本转化为向量矩阵，实现了Word2Vec、RankBM25、Sentence-BERT、CoSENT等文本表征、文本相似度计算模型，开箱即用。 | 未明确（需查文档） | Python | 分析/策略工具 |
+| [RomelTorres/alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | 4944 | A python wrapper for Alpha Vantage API for financial data. | 虚拟货币 | Python | 数据源 |
+| [MemeCalculate/moyin-creator](https://github.com/MemeCalculate/moyin-creator) | 4893 | AI 影视生产级工具 \| 支持 Seedance 2.5\| 剧本到成片全流程批量化 \| AI-powered film production tool with Seedance 2.5 support | 未明确（需查文档） | TypeScript | 分析/策略工具 |
+| [skyming/iOS-Performance-Optimization](https://github.com/skyming/iOS-Performance-Optimization) | 4882 | 关于iOS 性能优化梳理、内存泄露、卡顿、网络、GPU、电量、 App 包体积瘦身、启动速度优化等、Instruments 高级技巧、常见的优化技能- Get — Edit | 未明确（需查文档） | Objective-C | 分析/策略工具 |
+| [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | 4631 | Portfolio Optimization in Python | 因子 | C++ | 分析/策略工具 |
+| [quantopian/alphalens](https://github.com/quantopian/alphalens) | 4530 | Performance analysis of predictive (alpha) stock factors | 因子 | Jupyter Notebook | 分析/策略工具 |
+| [LLMQuant/quant-wiki](https://github.com/LLMQuant/quant-wiki) | 4478 | We are committed to the open-sourcing quantitative knowledge, aiming to bridge the information gap between the domestic and international quantitative finance industries. 我们致力于量化知识的开源与汉化，打破国内外量化金融行业信息差。 | 未明确（需查文档） |  | 分析/策略工具 |
+| [matplotlib/mplfinance](https://github.com/matplotlib/mplfinance) | 4476 | Financial Markets Data Visualization using Matplotlib | 未明确（需查文档） | Python | 看板、数据源 |
+| [donknap/dpanel](https://github.com/donknap/dpanel) | 4187 | 轻量化 docker 可视化管理面板。lightweight  panel for docker | 未明确（需查文档） | Go | 看板 |
+| [Hacker233/resume-design](https://github.com/Hacker233/resume-design) | 4134 | 猫步简历 – 一款开源免费的简历制作神器，支持导出超高清PDF、图片、源码级JSON数据、Markdown格式等，AI简历生成、AI润色、AI语种翻译等。提供海量在线制作模版、主题任意切换、高度定制化的简历模块。使用猫步简历，您可以制作出一份独特、优美、专业的求职简历。 | 未明确（需查文档） | Vue | 数据源 |
+| [Jon-Becker/prediction-market-analysis](https://github.com/Jon-Becker/prediction-market-analysis) | 3967 | A framework for collecting and analyzing prediction market data, including the largest publicly available dataset of Polymarket and Kalshi market and trade data. | 未明确（需查文档） | Python | 数据源 |
+| [gaboolic/rime-frost](https://github.com/gaboolic/rime-frost) | 3879 | 白霜拼音：蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。 | 未明确（需查文档） | Lua | 分析/策略工具 |
+| [ctubio/Krypto-trading-bot](https://github.com/ctubio/Krypto-trading-bot) | 3735 | Self-hosted crypto trading bot (automated high frequency market making) written in C++ | 虚拟货币 | C++ | 数据源 |
+| [Haehnchen/crypto-trading-bot](https://github.com/Haehnchen/crypto-trading-bot) | 3551 | Cryptocurrency trading bot in javascript for Bitfinex, Bitmex, Binance, Bybit ... (public edition) | 虚拟货币 | TypeScript | 分析/策略工具 |
+| [iterativv/NostalgiaForInfinity](https://github.com/iterativv/NostalgiaForInfinity) | 3548 | Trading strategy for the Freqtrade crypto bot | 虚拟货币 | Python | 分析/策略工具 |
 | [thrasher-corp/gocryptotrader](https://github.com/thrasher-corp/gocryptotrader) | 3470 | A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang. | 虚拟货币 | Go | 分析/策略工具 |
-| [jones2000/HQChart](https://github.com/jones2000/HQChart) | 3431 | HQChart - H5, 微信小程序 沪深/港股/数字货币/期货/美股 K线图(kline),走势图,缩放,拖拽,十字光标,画图工具,截图,筹码图. 分析家语法,通达信语法,(麦语法),第3方数据替换接口 | A股、虚拟货币、期货 | JavaScript | 数据源 |
+| [jones2000/HQChart](https://github.com/jones2000/HQChart) | 3432 | HQChart - H5, 微信小程序 沪深/港股/数字货币/期货/美股 K线图(kline),走势图,缩放,拖拽,十字光标,画图工具,截图,筹码图. 分析家语法,通达信语法,(麦语法),第3方数据替换接口 | A股、虚拟货币、期货 | JavaScript | 数据源 |
 | [liyupi/sql-generator](https://github.com/liyupi/sql-generator) | 3412 | 结构化复杂 SQL 生成器（SQL Generator）是由程序员鱼皮开源的纯前端在线工具，支持用 JSON 模板以类似函数调用与嵌套传参的方式编写结构化语句并一键生成完整的复杂 SQL，也可作为通用重复代码生成器使用。项目面向大数据离线分析、Hive 与 Spark 数仓开发及日常 MySQL 查询场景，内置静态参数替换、参数透传、括号嵌套子查询解析与可视化调用树分析功能，有效降低上千行重复 SQL 的维护成本。技术栈基于 Vue 3、TypeScript、Vite、Ant Design Vue 与 Monaco Editor 构建，代码轻量清晰、重逻辑轻页面，适合前端开发者学习递归解析算法与代码编辑器集成，在线体验地址为 http://sql.yupi.icu | 未明确（需查文档） | Vue | 看板、数据源 |
-| [TradeMaster-NTU/TradeMaster](https://github.com/TradeMaster-NTU/TradeMaster) | 3142 | TradeMaster is an open-source platform for quantitative trading empowered by reinforcement learning :fire: :zap: :rainbow: | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
-| [bmoscon/cryptofeed](https://github.com/bmoscon/cryptofeed) | 3048 | Cryptocurrency Exchange Websocket Data Feed Handler | 虚拟货币 | Python | 数据源 |
-| [0xemmkty/QuantMuse](https://github.com/0xemmkty/QuantMuse) | 3044 | A comprehensive quantitative trading system with AI-powered analysis, real-time data processing, and advanced risk management | 未明确（需查文档） | Python | 数据源 |
-| [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | 3014 | 🚀 Antigravity 2.0 Chinese Localization Suite & Injector. 专为 2.0 新版 Electron 架构量身定制的零依赖中文汉化包。基于 ASAR 物理层动态包注入机制，完美汉化界面、系统菜单、任务栏托盘及设置面板，支持一键极速安装与无痕还原。 | 未明确（需查文档） | JavaScript | 分析/策略工具 |
+| [TradeMaster-NTU/TradeMaster](https://github.com/TradeMaster-NTU/TradeMaster) | 3143 | TradeMaster is an open-source platform for quantitative trading empowered by reinforcement learning :fire: :zap: :rainbow: | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
+| [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 3112 | Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板 | 未明确（需查文档） | JavaScript | 分析/策略工具 |
+| [qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | 3087 | 🚀 Antigravity 2.0 Chinese Localization Suite & Injector. 专为 2.0 新版 Electron 架构量身定制的零依赖中文汉化包。基于 ASAR 物理层动态包注入机制，完美汉化界面、系统菜单、任务栏托盘及设置面板，支持一键极速安装与无痕还原。 | 未明确（需查文档） | JavaScript | 分析/策略工具 |
+| [bmoscon/cryptofeed](https://github.com/bmoscon/cryptofeed) | 3050 | Cryptocurrency Exchange Websocket Data Feed Handler | 虚拟货币 | Python | 数据源 |
+| [0xemmkty/QuantMuse](https://github.com/0xemmkty/QuantMuse) | 3045 | A comprehensive quantitative trading system with AI-powered analysis, real-time data processing, and advanced risk management | 未明确（需查文档） | Python | 数据源 |
 | [hosseinmoein/DataFrame](https://github.com/hosseinmoein/DataFrame) | 2997 | C++ DataFrame for statistical, financial, and ML analysis in modern C++ | 未明确（需查文档） | C++ | 数据源 |
-| [openctp/openctp](https://github.com/openctp/openctp) | 2997 | openctp提供CTP股票期权、中泰证券XTP、华鑫证券奇点TORA、东方证券OST、东方财富证券EMT、盈透证券TWS、易盛TAP、量投QDP等各通道的CTPAPI兼容接口，CTP程序可以无缝对接各股票柜台。openctp也提供了一套基于TTS交易系统的模拟环境，同样提供了CTPAPI兼容接口，不仅支持国内期货与期权全品种，也支持A股股票、基金、债券以及股票期权模拟交易，可以替代Simnow，为CTP量化交易开发者提供7x24可用的模拟环境。 | A股、期货 | C++ | 分析/策略工具 |
-| [datawhalechina/whale-quant](https://github.com/datawhalechina/whale-quant) | 2971 | 本项目为量化开源课程，可以帮助人们快速掌握量化金融知识以及使用Python进行量化开发的能力。 | 未明确（需查文档） | Jupyter Notebook | 数据源 |
-| [binance/binance-connector-python](https://github.com/binance/binance-connector-python) | 2963 | Simple connector to Binance Public API | 虚拟货币 | Python | 数据源 |
+| [openctp/openctp](https://github.com/openctp/openctp) | 2996 | openctp提供CTP股票期权、中泰证券XTP、华鑫证券奇点TORA、东方证券OST、东方财富证券EMT、盈透证券TWS、易盛TAP、量投QDP等各通道的CTPAPI兼容接口，CTP程序可以无缝对接各股票柜台。openctp也提供了一套基于TTS交易系统的模拟环境，同样提供了CTPAPI兼容接口，不仅支持国内期货与期权全品种，也支持A股股票、基金、债券以及股票期权模拟交易，可以替代Simnow，为CTP量化交易开发者提供7x24可用的模拟环境。 | A股、期货 | C++ | 分析/策略工具 |
+| [datawhalechina/whale-quant](https://github.com/datawhalechina/whale-quant) | 2973 | 本项目为量化开源课程，可以帮助人们快速掌握量化金融知识以及使用Python进行量化开发的能力。 | 未明确（需查文档） | Jupyter Notebook | 数据源 |
+| [binance/binance-connector-python](https://github.com/binance/binance-connector-python) | 2965 | Simple connector to Binance Public API | 虚拟货币 | Python | 数据源 |
 | [Open-Trader/opentrader](https://github.com/Open-Trader/opentrader) | 2953 | 🤖 Open-source crypto trading bot \| 📈 DCA & GRID strategies \| ✨ UI \| ⭐ Star to support the project! | 虚拟货币 | TypeScript | 分析/策略工具 |
-| [FinMind/FinMind](https://github.com/FinMind/FinMind) | 2939 | Open Data, more than 50 financial data. 提供超過 50 個金融資料(台股為主)，每天更新 https://finmind.github.io/ | 未明确（需查文档） | HTML | 数据源 |
+| [FinMind/FinMind](https://github.com/FinMind/FinMind) | 2940 | Open Data, more than 50 financial data. 提供超過 50 個金融資料(台股為主)，每天更新 https://finmind.github.io/ | 未明确（需查文档） | HTML | 数据源 |
 | [nickmccullum/algorithmic-trading-python](https://github.com/nickmccullum/algorithmic-trading-python) | 2928 | The repository for freeCodeCamp's YouTube course, Algorithmic Trading in Python | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
 | [xiaojinzi123/Component](https://github.com/xiaojinzi123/Component) | 2916 | A powerful componentized framework.一个强大、100% 兼容、支持 AndroidX、支持 Kotlin并且灵活的组件化框架. 大家尽量用 纯 Kotlin 的 KComponent 呀!!! | 未明确（需查文档） | Java | 数据源 |
 | [codercup/unibest](https://github.com/codercup/unibest) | 2863 | unibest - 最好用的 uniapp 开发框架。unibest 是由 uniapp + Vue3 + Ts + Vite4 + UnoCss + UniUI 驱动的跨端快速启动模板，使用 VS Code 开发，具有代码提示、自动格式化、统一配置、代码片段等功能，同时内置了大量平时开发常用的基本组件，开箱即用，让你编写 uniapp 拥有 best 体验。 | 未明确（需查文档） | TypeScript | 分析/策略工具 |
 | [yasinkuyu/binance-trader](https://github.com/yasinkuyu/binance-trader) | 2763 | 💰 Cryptocurrency Trading Bot for Binance (Experimental) | 虚拟货币 | Python | 创意 |
-| [likaia/nginxpulse](https://github.com/likaia/nginxpulse) | 2718 | 轻量级 Nginx 访问日志分析与可视化面板，提供实时统计、PV 过滤、IP 归属地与客户端解析。 | 未明确（需查文档） | Go | 看板 |
-| [Ocyss/boss-helper](https://github.com/Ocyss/boss-helper) | 2622 | Boss直聘助手-优化UI去除广告,批量投递简历,高级筛选,GPT自动打招呼,多账号管理... | 未明确（需查文档） | TypeScript | 分析/策略工具 |
-| [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | 2575 | Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板 | 未明确（需查文档） | JavaScript | 分析/策略工具 |
-| [shirosaidev/stocksight](https://github.com/shirosaidev/stocksight) | 2563 | Stock market analyzer and predictor using Elasticsearch, Twitter, News headlines and Python natural language processing and sentiment analysis | 未明确（需查文档） | Python | 数据源 |
+| [likaia/nginxpulse](https://github.com/likaia/nginxpulse) | 2719 | 轻量级 Nginx 访问日志分析与可视化面板，提供实时统计、PV 过滤、IP 归属地与客户端解析。 | 未明确（需查文档） | Go | 看板 |
+| [Ocyss/boss-helper](https://github.com/Ocyss/boss-helper) | 2635 | Boss直聘助手-优化UI去除广告,批量投递简历,高级筛选,GPT自动打招呼,多账号管理... | 未明确（需查文档） | TypeScript | 分析/策略工具 |
+| [shirosaidev/stocksight](https://github.com/shirosaidev/stocksight) | 2565 | Stock market analyzer and predictor using Elasticsearch, Twitter, News headlines and Python natural language processing and sentiment analysis | 未明确（需查文档） | Python | 数据源 |
 | [xtuhcy/gecco](https://github.com/xtuhcy/gecco) | 2508 | Easy to use lightweight web crawler（易用的轻量化网络爬虫） | 未明确（需查文档） | Java | 数据源 |
-| [mlt131220/Astral3D](https://github.com/mlt131220/Astral3D) | 2500 | 基于Vue3 + THREE.JS 免费开源的三维引擎及配套编辑器，包含BIM轻量化、CAD解析预览、粒子系统、插件系统等功能。               A free and open-source 3D engine based on Vue3 + THREE.JS and its accompanying editor, featuring functions such as BIM lightweighting, CAD parsing preview, particle system, and plugin system. | 未明确（需查文档） | JavaScript | 分析/策略工具 |
+| [mlt131220/Astral3D](https://github.com/mlt131220/Astral3D) | 2501 | 基于Vue3 + THREE.JS 免费开源的三维引擎及配套编辑器，包含BIM轻量化、CAD解析预览、粒子系统、插件系统等功能。               A free and open-source 3D engine based on Vue3 + THREE.JS and its accompanying editor, featuring functions such as BIM lightweighting, CAD parsing preview, particle system, and plugin system. | 未明确（需查文档） | JavaScript | 分析/策略工具 |
 | [warp-id/solana-trading-bot](https://github.com/warp-id/solana-trading-bot) | 2351 | Solana Trading Bot - Beta | 虚拟货币 | TypeScript | 分析/策略工具 |
-| [feige996/unibest](https://github.com/feige996/unibest) | 2332 | 【这是新仓库，codercup那个进不去不维护了。】unibest - 最好用的 uniapp 开发框架。unibest 是由 uniapp + Vue3 + Ts + Vite5 + UnoCss + WotUI 驱动的跨端快速启动模板，使用 VS Code 开发，具有代码提示、自动格式化、统一配置、代码片段等功能，同时内置了大量平时开发常用的基本组件，开箱即用，让你编写 uniapp 拥有 best 体验。 | 未明确（需查文档） | Vue | 分析/策略工具 |
+| [feige996/unibest](https://github.com/feige996/unibest) | 2333 | 【这是新仓库，codercup那个进不去不维护了。】unibest - 最好用的 uniapp 开发框架。unibest 是由 uniapp + Vue3 + Ts + Vite5 + UnoCss + WotUI 驱动的跨端快速启动模板，使用 VS Code 开发，具有代码提示、自动格式化、统一配置、代码片段等功能，同时内置了大量平时开发常用的基本组件，开箱即用，让你编写 uniapp 拥有 best 体验。 | 未明确（需查文档） | Vue | 分析/策略工具 |
 | [tvjsx/trading-vue-js](https://github.com/tvjsx/trading-vue-js) | 2312 | 💹  Hackable charting lib for traders. You can draw literally ANYTHING on top of candlestick charts. [Not Maintained] | 虚拟货币 | JavaScript | 看板 |
 | [Moonofweisheng/wot-design-uni](https://github.com/Moonofweisheng/wot-design-uni) | 2299 | 一个基于Vue3+TS开发的uni-app组件库，提供70+高质量组件，支持暗黑模式、国际化和自定义主题。 | 未明确（需查文档） | TypeScript | 分析/策略工具 |
+| [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT) | 2294 | Financial Sentiment Analysis with BERT | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
 | [mizhexiaoxiao/vue-fastapi-admin](https://github.com/mizhexiaoxiao/vue-fastapi-admin) | 2292 | ⭐️ 基于 FastAPI+Vue3+Naive UI 的现代化轻量管理平台 A modern and lightweight management platform based on FastAPI, Vue3, and Naive UI. | 未明确（需查文档） | Vue | 分析/策略工具 |
-| [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT) | 2291 | Financial Sentiment Analysis with BERT | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
-| [joshyattridge/smart-money-concepts](https://github.com/joshyattridge/smart-money-concepts) | 2279 | Discover our Python package designed for algorithmic trading. It brings ICT's smart money concepts to Python, offering a range of indicators for your algorithmic trading strategies. | 虚拟货币 | Python | 分析/策略工具 |
-| [jiawanlong/Cesium-Examples](https://github.com/jiawanlong/Cesium-Examples) | 2235 | CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达扫描、水波纹、动态扩散点、电子围栏、粒子效果、物理引擎、克里金、海流、大数据可视化、坐标转换、相机、飞行漫游、瓦片加载、xyz、tms、wms、wmts、天地图、高德、百度、wkt、shp、geojson、pbf、地形、entity、模型、海量数据、Primitive、gif、聚合、czml、字体图标、运动、3Dtiles、模型偏移、等等。。 | 未明确（需查文档） | JavaScript | 看板、数据源 |
+| [joshyattridge/smart-money-concepts](https://github.com/joshyattridge/smart-money-concepts) | 2281 | Discover our Python package designed for algorithmic trading. It brings ICT's smart money concepts to Python, offering a range of indicators for your algorithmic trading strategies. | 虚拟货币 | Python | 分析/策略工具 |
+| [jiawanlong/Cesium-Examples](https://github.com/jiawanlong/Cesium-Examples) | 2236 | CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达扫描、水波纹、动态扩散点、电子围栏、粒子效果、物理引擎、克里金、海流、大数据可视化、坐标转换、相机、飞行漫游、瓦片加载、xyz、tms、wms、wmts、天地图、高德、百度、wkt、shp、geojson、pbf、地形、entity、模型、海量数据、Primitive、gif、聚合、czml、字体图标、运动、3Dtiles、模型偏移、等等。。 | 未明确（需查文档） | JavaScript | 看板、数据源 |
 | [dou-jiang/codex-console](https://github.com/dou-jiang/codex-console) | 2207 | codex-console 是一个集成化控制台项目，支持任务管理、批量处理、数据导出、自动上传、日志查看与打包支持。 | 未明确（需查文档） | Python | 数据源 |
-| [enarjord/passivbot](https://github.com/enarjord/passivbot) | 2195 | Trading bot running on Bybit, Bitget, OKX, GateIO, Binance, Kucoin, WEEX and Hyperliquid | 虚拟货币、期货 | Python | 分析/策略工具 |
-| [continew-org/continew-admin](https://github.com/continew-org/continew-admin) | 2181 | 🔥Almost 最佳规范🔥 AI 编程纪元，从 ContiNew & AI Native Coding 开始优雅编码。高质量多租户中后台管理系统框架：前端 React 19 & shadcn/ui & Tailwind CSS，后端 Spring Boot 4 & ContiNew Starter，开箱即用，持续提供舒适的开发体验。 | 未明确（需查文档） | Java | 看板 |
-| [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | 2179 | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位偏移（IP送中）及风控分过高的痛点，并配合 Telegram 实现全球多节点“低功耗、拟真、无人值守”的自动化资产养护。 | 未明确（需查文档） | Shell | 分析/策略工具 |
+| [enarjord/passivbot](https://github.com/enarjord/passivbot) | 2196 | Trading bot running on Bybit, Bitget, OKX, GateIO, Binance, Kucoin, WEEX and Hyperliquid | 虚拟货币、期货 | Python | 分析/策略工具 |
+| [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | 2183 | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位偏移（IP送中）及风控分过高的痛点，并配合 Telegram 实现全球多节点“低功耗、拟真、无人值守”的自动化资产养护。 | 未明确（需查文档） | Shell | 分析/策略工具 |
+| [continew-org/continew-admin](https://github.com/continew-org/continew-admin) | 2182 | 🔥Almost 最佳规范🔥 AI 编程纪元，从 ContiNew & AI Native Coding 开始优雅编码。高质量多租户中后台管理系统框架：前端 React 19 & shadcn/ui & Tailwind CSS，后端 Spring Boot 4 & ContiNew Starter，开箱即用，持续提供舒适的开发体验。 | 未明确（需查文档） | Java | 看板 |
 | [phodal/ledge](https://github.com/phodal/ledge) | 2171 | Ledge —— DevOps knowledge learning platform. DevOps、研发效能知识和工具平台，是我们基于在 ThoughtWorks 进行的一系列 DevOps 实践、敏捷实践、软件开发与测试、精益实践提炼出来的知识体系。它包含了各种最佳实践、操作手册、原则与模式、度量、工具，用于帮助您的企业在数字化时代更好地前进，还有 DevOps 转型。 | 未明确（需查文档） | TypeScript | 分析/策略工具 |
 | [jmfernandes/robin_stocks](https://github.com/jmfernandes/robin_stocks) | 2131 | This is a library to use with Robinhood Financial App. It currently supports trading crypto-currencies, options, and stocks. In addition, it can be used to get real time ticker information, assess the performance of your portfolio, and can also get tax documents, total dividends paid, and more. More info at | 虚拟货币 | Python | 数据源 |
-| [frankiejun/serv00-play](https://github.com/frankiejun/serv00-play) | 2113 | serv00/hostuno 上的一些应用，包括argo+vmess/vmess+ws/hy2/socks5/mtproto/alist/哪吒探针\|面板 等, 自动化部署、批量保号、进程防杀、消息推送 | 未明确（需查文档） | Shell | 分析/策略工具 |
+| [frankiejun/serv00-play](https://github.com/frankiejun/serv00-play) | 2114 | serv00/hostuno 上的一些应用，包括argo+vmess/vmess+ws/hy2/socks5/mtproto/alist/哪吒探针\|面板 等, 自动化部署、批量保号、进程防杀、消息推送 | 未明确（需查文档） | Shell | 分析/策略工具 |
 | [liyupi/sql-father-backend-public](https://github.com/liyupi/sql-father-backend-public) | 2101 | SQL Father（SQL 之父）模拟数据与建表 SQL 生成平台的开源 Java 后端服务，由程序员鱼皮打造，支持可视化建表、智能导入、SQL 语句解析与 Excel 导入等多种输入方式，一键生成建表 DDL、批量插入 SQL、随机与正则模拟数据、JSON 数据以及 Java 和前端代码，并提供词库、表结构与字段信息的社区共享与管理后台。后端基于 Spring Boot、MyBatis-Plus、MySQL 与 Spring AOP 构建，融合统一 Table Schema 抽象、Druid SQL 解析、FreeMarker 模板引擎、Datafaker、EasyExcel 及策略、工厂、建造者与门面等多种设计模式，支持 Docker 部署，适合开发测试提效与实战学习。 | 未明确（需查文档） | Java | 看板、数据源 |
 | [LastAncientOne/Stock_Analysis_For_Quant](https://github.com/LastAncientOne/Stock_Analysis_For_Quant) | 2095 | Various Types of Stock Analysis in Excel, Matlab, Power BI, Python, R, and Tableau | 未明确（需查文档） | Jupyter Notebook | 数据源 |
-| [chen-zeong/DTV](https://github.com/chen-zeong/DTV) | 2085 | 抖音、b站、斗鱼、虎牙跨平台轻量化桌面客户端 | 未明确（需查文档） | TypeScript | 分析/策略工具 |
-| [zhangxiangliang/stock-api](https://github.com/zhangxiangliang/stock-api) | 2012 | 查询 A 股、美股、港股与场内基金行情，并通过 Node.js、浏览器、CLI 或 MCP 快速接入。 | 未明确（需查文档） | TypeScript | 数据源 |
+| [chen-zeong/DTV](https://github.com/chen-zeong/DTV) | 2086 | 抖音、b站、斗鱼、虎牙跨平台轻量化桌面客户端 | 未明确（需查文档） | TypeScript | 分析/策略工具 |
+| [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 2066 | Context & usage dashboard for Google Antigravity 2.x. Monitor real-time context windows, model quotas, generation speed, desktop & CLI token history, and estimated API costs—with per-model context limits. Google Antigravity 2.x 上下文与用量看板，支持模型额度、生成速度、桌面/CLI 用量统计、按模型设上下文、客户端汉化及免 TUN 本地代理。 | 未明确（需查文档） | JavaScript | 看板、数据源 |
+| [zhangxiangliang/stock-api](https://github.com/zhangxiangliang/stock-api) | 2014 | 查询 A 股、美股、港股与场内基金行情，并通过 Node.js、浏览器、CLI 或 MCP 快速接入。 | 未明确（需查文档） | TypeScript | 数据源 |
+| [simonlin1212/global-stock-data](https://github.com/simonlin1212/global-stock-data) | 1956 | 美股与全球市场数据工具包（给 AI 编程助手用）：官方源优先、零鉴权、标注合规级别 \| US & global market data for AI coding assistants — zero-auth, official sources. CBOE options + 0DTE, VIX term structure, FINRA short data, SEC Form 4/13F, central-bank rates & FX, Taiwan exchanges, EIA energy, BLS US macro & jobless claims. 17 layers, 50+ endpoints, 18 sources, each compliance-tiered. | 未明确（需查文档） |  | 数据源 |
 | [SleepingBag945/dddd](https://github.com/SleepingBag945/dddd) | 1951 | dddd是一款使用简单的批量信息收集,供应链漏洞探测工具，旨在优化红队工作流，减少伤肝的机械性操作。支持从Hunter、Fofa批量拉取目标 | 未明确（需查文档） | Go | 分析/策略工具 |
-| [simonlin1212/global-stock-data](https://github.com/simonlin1212/global-stock-data) | 1950 | 美股与全球市场数据工具包（给 AI 编程助手用）：官方源优先、零鉴权、标注合规级别 \| US & global market data for AI coding assistants — zero-auth, official sources. CBOE options + 0DTE, VIX term structure, FINRA short data, SEC Form 4/13F, central-bank rates & FX, Taiwan exchanges, EIA energy, BLS US macro & jobless claims. 17 layers, 50+ endpoints, 18 sources, each compliance-tiered. | 未明确（需查文档） |  | 数据源 |
-| [elviscjn-cjn/antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) | 1920 | Context & usage dashboard for Google Antigravity 2.x. Monitor real-time context windows, model quotas, generation speed, desktop & CLI token history, and estimated API costs—with per-model context limits. Google Antigravity 2.x 上下文与用量看板，支持模型额度、生成速度、桌面/CLI 用量统计、按模型设上下文、客户端汉化及免 TUN 本地代理。 | 未明确（需查文档） | JavaScript | 看板、数据源 |
-| [fabston/TradingView-Webhook-Bot](https://github.com/fabston/TradingView-Webhook-Bot) | 1920 | 📊 Send TradingView alerts to Telegram, Discord, Slack, Twitter and Email.  | 虚拟货币 | Python | 分析/策略工具 |
-| [abc123info/BlueTeamTools](https://github.com/abc123info/BlueTeamTools) | 1912 | 蓝队分析研判工具箱，功能包括内存马反编译分析、各种代码格式化、网空资产测绘功能、溯源辅助、解密冰蝎流量、解密哥斯拉流量、解密Shiro/CAS/Log4j2的攻击payload、IP/端口连接分析、各种编码/解码功能、蓝队分析常用网址、java反序列化数据包分析、Java类名搜索、Fofa搜索、Hunter搜索等。 | 未明确（需查文档） |  | 数据源 |
+| [fabston/TradingView-Webhook-Bot](https://github.com/fabston/TradingView-Webhook-Bot) | 1922 | 📊 Send TradingView alerts to Telegram, Discord, Slack, Twitter and Email.  | 虚拟货币 | Python | 分析/策略工具 |
+| [abc123info/BlueTeamTools](https://github.com/abc123info/BlueTeamTools) | 1913 | 蓝队分析研判工具箱，功能包括内存马反编译分析、各种代码格式化、网空资产测绘功能、溯源辅助、解密冰蝎流量、解密哥斯拉流量、解密Shiro/CAS/Log4j2的攻击payload、IP/端口连接分析、各种编码/解码功能、蓝队分析常用网址、java反序列化数据包分析、Java类名搜索、Fofa搜索、Hunter搜索等。 | 未明确（需查文档） |  | 数据源 |
 | [asavinov/intelligent-trading-bot](https://github.com/asavinov/intelligent-trading-bot) | 1908 | Intelligent Trading Bot: Automatically generating signals and trading based on machine learning and feature engineering | 虚拟货币 | Python | 分析/策略工具 |
 | [quant-science/sunday-quant-scientist](https://github.com/quant-science/sunday-quant-scientist) | 1887 | A Free Newsletter for Quantitative and Algorithmic Trading, Portfolio Analysis, and Investing | 未明确（需查文档） | HTML | 分析/策略工具 |
-| [guchengwuyue/yshop-oa-crm](https://github.com/guchengwuyue/yshop-oa-crm) | 1883 | YSHOP意象AI-CRM，打通企业微信，多租户+SCRM一体，帮销售全流程管好客户，AI驱动精细化客户管理，从线索到成交全链路覆盖，直接拉动销售业绩。搭配意象AI-OA，审批、人事、财务、项目全模块打通，业务办公一站搞定，专为销售团队量身打造，告别零散台账，让客户服务每个环节都可控可追溯 | 未明确（需查文档） | Java | 分析/策略工具 |
+| [guchengwuyue/yshop-oa-crm](https://github.com/guchengwuyue/yshop-oa-crm) | 1884 | YSHOP意象AI-CRM，打通企业微信，多租户+SCRM一体，帮销售全流程管好客户，AI驱动精细化客户管理，从线索到成交全链路覆盖，直接拉动销售业绩。搭配意象AI-OA，审批、人事、财务、项目全模块打通，业务办公一站搞定，专为销售团队量身打造，告别零散台账，让客户服务每个环节都可控可追溯 | 未明确（需查文档） | Java | 分析/策略工具 |
 | [alvarobartt/investpy](https://github.com/alvarobartt/investpy) | 1868 | Financial Data Extraction from Investing.com with Python | 未明确（需查文档） | Python | 数据源 |
 | [avhz/RustQuant](https://github.com/avhz/RustQuant) | 1849 | Rust library for quantitative finance. | 未明确（需查文档） | Rust | 分析/策略工具 |
-| [hanliang97/MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 1813 | 视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli | 未明确（需查文档） | JavaScript | 分析/策略工具 |
-| [ib-api-reloaded/ib_async](https://github.com/ib-api-reloaded/ib_async) | 1805 | Python sync/async framework for Interactive Brokers API (replaces ib_insync) | 未明确（需查文档） | Python | 数据源 |
+| [hanliang97/MatrixMedia](https://github.com/hanliang97/MatrixMedia) | 1827 | 视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli | 未明确（需查文档） | JavaScript | 分析/策略工具 |
+| [ib-api-reloaded/ib_async](https://github.com/ib-api-reloaded/ib_async) | 1806 | Python sync/async framework for Interactive Brokers API (replaces ib_insync) | 未明确（需查文档） | Python | 数据源 |
 | [thinkgem/jeesite5](https://github.com/thinkgem/jeesite5) | 1802 | 👍Java 快速开发平台，不仅仅是开发框架，它是一个轻量级、企业级低代码解决方案，支持国产化💖国密💖AI助手💖基于 Spring Boot 在线代码生成。包括：组织角色用户、菜单按钮授权、数据权限、内容管理、工作流等。快速增减模块；微内核；安全选项丰富，密码策略；在线预览文件；消息推送；第三方登录；在线任务调度；支持集群、多租户、多数据源、读写分离、微服务。😘动态看temp分支 | 未明确（需查文档） | JavaScript | 数据源 |
-| [austin-starks/NextTrade](https://github.com/austin-starks/NextTrade) | 1776 | (Predecessor to NexusTrade) A no-code algorithmic trading system | 未明确（需查文档） | TypeScript | 分析/策略工具 |
-| [ZeroDeng01/sublinkPro](https://github.com/ZeroDeng01/sublinkPro) | 1773 | ✨ 现代化代理订阅管理平台 \| 智能分类 · 专业测速 · 链式中转 · 流量监控 · TG管理 · JS扩展 \| Go+React 全新UI 🌍 Modern Proxy Subscription Manager \| Smart Tags · Speed Test · Relays · Monitor · TG Bot · JS Scripts | 未明确（需查文档） | Go | 分析/策略工具 |
-| [intel/auto-round](https://github.com/intel/auto-round) | 1709 | PTQ-Level Efficiency, QAT-Level Accuracy \| 训练后量化的效率，量化感知训练的精度 | 未明确（需查文档） | Python | 分析/策略工具 |
-| [cryptocj520/crypto-trading-open](https://github.com/cryptocj520/crypto-trading-open) | 1699 | crypto-trading-open | 虚拟货币 | Python | 分析/策略工具 |
-| [c9s/bbgo](https://github.com/c9s/bbgo) | 1682 | The modern cryptocurrency trading bot framework written in Go. | 虚拟货币 | Go | 分析/策略工具 |
+| [austin-starks/NextTrade](https://github.com/austin-starks/NextTrade) | 1777 | (Predecessor to NexusTrade) A no-code algorithmic trading system | 未明确（需查文档） | TypeScript | 分析/策略工具 |
+| [ZeroDeng01/sublinkPro](https://github.com/ZeroDeng01/sublinkPro) | 1775 | ✨ 现代化代理订阅管理平台 \| 智能分类 · 专业测速 · 链式中转 · 流量监控 · TG管理 · JS扩展 \| Go+React 全新UI 🌍 Modern Proxy Subscription Manager \| Smart Tags · Speed Test · Relays · Monitor · TG Bot · JS Scripts | 未明确（需查文档） | Go | 分析/策略工具 |
+| [intel/auto-round](https://github.com/intel/auto-round) | 1712 | PTQ-Level Efficiency, QAT-Level Accuracy \| 训练后量化的效率，量化感知训练的精度 | 未明确（需查文档） | Python | 分析/策略工具 |
+| [cryptocj520/crypto-trading-open](https://github.com/cryptocj520/crypto-trading-open) | 1703 | crypto-trading-open | 虚拟货币 | Python | 分析/策略工具 |
+| [c9s/bbgo](https://github.com/c9s/bbgo) | 1683 | The modern cryptocurrency trading bot framework written in Go. | 虚拟货币 | Go | 分析/策略工具 |
 | [ccxt/node-binance-api](https://github.com/ccxt/node-binance-api) | 1670 | Node Binance API is an asynchronous node.js library for the Binance API designed to be easy to use. | 虚拟货币 | TypeScript | 数据源 |
-| [samwafgo/SamWaf](https://github.com/samwafgo/SamWaf) | 1665 | SamWaf开源轻量级网站防火墙，完全私有化部署 SamWaf is a lightweight, open-source web application firewall for small companies, studios, and personal websites. It supports fully private deployment, encrypts data stored locally, is easy to start, and supports Linux and Windows 64-bit. | 未明确（需查文档） | Go | 数据源 |
+| [samwafgo/SamWaf](https://github.com/samwafgo/SamWaf) | 1669 | SamWaf开源轻量级网站防火墙，完全私有化部署 SamWaf is a lightweight, open-source web application firewall for small companies, studios, and personal websites. It supports fully private deployment, encrypts data stored locally, is easy to start, and supports Linux and Windows 64-bit. | 未明确（需查文档） | Go | 数据源 |
 | [jd-opensource/drip-table](https://github.com/jd-opensource/drip-table) | 1660 | A tiny and powerful enterprise-class solution for building lowcode tables. 轻量、强大的企业级表格可视化搭建解决方案。 | 未明确（需查文档） | TypeScript | 看板 |
 | [PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original](https://github.com/PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original) | 1651 | Machine Learning for Algorithmic Trading, Second Edition - published by Packt | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
 | [rodrigo-brito/ninjabot](https://github.com/rodrigo-brito/ninjabot) | 1636 | A fast trading bot platform for cryptocurrency in Go (Binance) | 虚拟货币 | Go | 分析/策略工具 |
-| [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | 1614 | The Official Python SDK for Alpaca API | 美股、虚拟货币 | Python | 数据源 |
-| [FinanceData/FinanceDataReader](https://github.com/FinanceData/FinanceDataReader) | 1581 | Financial data reader | 虚拟货币 | Python | 数据源 |
-| [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP) | 1496 | Democratizing Internet-scale financial data. | 未明确（需查文档） | Jupyter Notebook | 数据源 |
+| [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | 1616 | The Official Python SDK for Alpaca API | 美股、虚拟货币 | Python | 数据源 |
+| [FinanceData/FinanceDataReader](https://github.com/FinanceData/FinanceDataReader) | 1582 | Financial data reader | 虚拟货币 | Python | 数据源 |
+| [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP) | 1497 | Democratizing Internet-scale financial data. | 未明确（需查文档） | Jupyter Notebook | 数据源 |
 | [pegasusTrader/PandoraTrader](https://github.com/pegasusTrader/PandoraTrader) | 1493 | 高频量化交易平台 C++ Trade Platform for quant developer 【浮生着甚苦奔忙，量化之路阻且长。 行行代码凝心血，十年辛苦不寻常】 | 未明确（需查文档） | C++ | 分析/策略工具 |
 | [Nriver/Episode-ReName](https://github.com/Nriver/Episode-ReName) | 1491 | 电视剧/番剧自动化重命名工具, 一键批量改名. 可配合QBittorrent下载后自动重命名, 方便Emby自动刮削. 支持Windows, Linux, MacOS, Docker 和 群晖套件环境运行 | 未明确（需查文档） | Python | 数据源 |
 | [JoinQuant/jqdatasdk](https://github.com/JoinQuant/jqdatasdk) | 1442 | 简单易用的量化金融数据包(easy utility for getting financial market data of China) | 未明确（需查文档） | Python | 数据源 |
 | [thinh-vu/vnstock](https://github.com/thinh-vu/vnstock) | 1426 | A beginner-friendly yet powerful Python toolkit for financial analysis and automation — built to make modern investing accessible to everyone | 未明确（需查文档） |  | 看板、数据源 |
 | [arrobalytics/django-ledger](https://github.com/arrobalytics/django-ledger) | 1399 | Django Ledger is a double entry accounting system and financial analysis engine built on the Django Web Framework. | 未明确（需查文档） | Python | 分析/策略工具 |
-| [shner-elmo/TradingView-Screener](https://github.com/shner-elmo/TradingView-Screener) | 1378 | A package that lets you create TradingView screeners in Python | 虚拟货币 | Python | 看板、数据源 |
+| [shner-elmo/TradingView-Screener](https://github.com/shner-elmo/TradingView-Screener) | 1380 | A package that lets you create TradingView screeners in Python | 虚拟货币 | Python | 看板、数据源 |
 | [sensorsdata/sa-sdk-android](https://github.com/sensorsdata/sa-sdk-android) | 1375 | 神策数据官方 Android 埋点 SDK，是一款轻量级用于 Android 端的数据采集埋点 SDK，包含代码埋点、全埋点、点击图和可视化全埋点功能。全埋点通过配合神策官方 Android 埋点插件来实现，神策数据官方 Android 埋点插件使用字节码插桩（ASM）的技术实现 Android 端的全埋点（无埋点、无码埋点、无痕埋点、自动埋点）。 | 未明确（需查文档） | Java | 看板、数据源 |
+| [Kami958/WhoShitsonMyC](https://github.com/Kami958/WhoShitsonMyC) | 1334 | 磁盘空间变化对比轻量小工具；A lightweight disk space change comparison tool.  | 未明确（需查文档） | Python | 分析/策略工具 |
 | [berndruecker/flowing-retail](https://github.com/berndruecker/flowing-retail) | 1331 | Sample application demonstrating an order fulfillment system decomposed into multiple independant components (e.g. microservices). Showing concrete implementation alternatives using e.g. Java, Spring Boot, Apache Kafka, Camunda, Zeebe, ... | 未明确（需查文档） | Java | 分析/策略工具 |
-| [cvxgrp/cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | 1328 | Portfolio optimization and back-testing. | 未明确（需查文档） | Python | 分析/策略工具 |
+| [cvxgrp/cvxportfolio](https://github.com/cvxgrp/cvxportfolio) | 1329 | Portfolio optimization and back-testing. | 未明确（需查文档） | Python | 分析/策略工具 |
 | [dromara/orion-visor](https://github.com/dromara/orion-visor) | 1327 | 一款高颜值、现代化的自动化运维及轻量堡垒机，提供全面的服务器智能运维解决方案。支持资产管理分组、多协议访问(SSH、SFTP、RDP、VNC)、实时系统监控与智能告警、文件上传下载、在线编辑、命令批量执行、多主机文件分发和计划任务配置(通过 cron 表达式)等功能，确保高效安全的运维体验。适用于 Linux 和 Windows 系统的运维管理。 | 未明确（需查文档） | Java | 看板 |
-| [Kami958/WhoShitsonMyC](https://github.com/Kami958/WhoShitsonMyC) | 1323 | 磁盘空间变化对比轻量小工具；A lightweight disk space change comparison tool.  | 未明确（需查文档） | Python | 分析/策略工具 |
-| [alibaba/GaiaX](https://github.com/alibaba/GaiaX) | 1282 | 动态模板引擎是一套轻量化、跨平台、高性能的纯原生移动端卡片渲染动态化解决方案 | 未明确（需查文档） | C | 分析/策略工具 |
+| [alibaba/GaiaX](https://github.com/alibaba/GaiaX) | 1281 | 动态模板引擎是一套轻量化、跨平台、高性能的纯原生移动端卡片渲染动态化解决方案 | 未明确（需查文档） | C | 分析/策略工具 |
 | [appspa/app-space](https://github.com/appspa/app-space) | 1274 | 应用内网发布分发测试部署管理平台版本管理类似蒲公英蒲公英 类似fir.im fir App publish IOS超级签名免签 开源\| https://app-space.up.railway.app \|APP增量热更新\| 支持iOS、Android、flutter、 react-native更新摇一摇提Bug SDK 提供自动化部署jenkins fastlane 丰富组件库 安卓苹果发布发版publish 管理发发布适用于企业手机应用内测服务应用内测托管的平台开源 | 未明确（需查文档） | C | 分析/策略工具 |
 | [PacktPublishing/Python-for-Algorithmic-Trading-Cookbook](https://github.com/PacktPublishing/Python-for-Algorithmic-Trading-Cookbook) | 1259 | Python for Algorithmic Trading Cookbook, published by Packt | 未明确（需查文档） | Jupyter Notebook | 分析/策略工具 |
-| [sinall/StrategyEase-Python-SDK](https://github.com/sinall/StrategyEase-Python-SDK) | 1241 | 策略易（StrategyEase）Python SDK，策略自动化交易 API 及量化平台。 | 未明确（需查文档） | Python | 数据源 |
-| [binance/binance-futures-connector-python](https://github.com/binance/binance-futures-connector-python) | 1237 | Simple python connector to Binance Futures API | 虚拟货币、期货 | Python | 数据源 |
-| [visualHFT/VisualHFT](https://github.com/visualHFT/VisualHFT) | 1227 | VisualHFT Terminal: open-source observability and decision terminal for electronic trading desks. Live Level 2 order books, microstructure analytics, and quantitative execution monitoring. | 未明确（需查文档） | C# | 看板、数据源 |
+| [sinall/StrategyEase-Python-SDK](https://github.com/sinall/StrategyEase-Python-SDK) | 1242 | 策略易（StrategyEase）Python SDK，策略自动化交易 API 及量化平台。 | 未明确（需查文档） | Python | 数据源 |
+| [binance/binance-futures-connector-python](https://github.com/binance/binance-futures-connector-python) | 1238 | Simple python connector to Binance Futures API | 虚拟货币、期货 | Python | 数据源 |
+| [visualHFT/VisualHFT](https://github.com/visualHFT/VisualHFT) | 1228 | VisualHFT Terminal: open-source observability and decision terminal for electronic trading desks. Live Level 2 order books, microstructure analytics, and quantitative execution monitoring. | 未明确（需查文档） | C# | 看板、数据源 |
+| [bwjoke/BTC-Trading-Since-2020](https://github.com/bwjoke/BTC-Trading-Since-2020) | 1225 | Public BTC trading context since 2020. | 虚拟货币 |  | 数据源 |
 | [herve76/node-binance-trader](https://github.com/herve76/node-binance-trader) | 1225 | 💰 Cryptocurrency Trading Strategy & Portfolio Management Development Framework for Binance. 🤖 | 虚拟货币 | TypeScript | 分析/策略工具 |
-| [bwjoke/BTC-Trading-Since-2020](https://github.com/bwjoke/BTC-Trading-Since-2020) | 1224 | Public BTC trading context since 2020. | 虚拟货币 |  | 数据源 |
 | [qu-niao/LimApiTest](https://github.com/qu-niao/LimApiTest) | 1218 | 由全网6W+粉丝、华为及阿里云测试专家认证博主开发及蚂蚁金服高级测开担任顾问推出的轻量级接口测试平台。Lim是Less is More(少即是多)的缩写，正如它的名字我们希望在开展接口测试时能够“四两拨千斤”！让用户操作更少但开展建设的效率更高。因此我们做了许多交互细节上的优化和创新以及一些大胆的设计。快来试试吧！ | 未明确（需查文档） | TypeScript | 数据源 |
 | [jankrepl/deepdow](https://github.com/jankrepl/deepdow) | 1203 | Portfolio optimization with deep learning. | 未明确（需查文档） | Python | 分析/策略工具 |
 | [kkyon/botflow](https://github.com/kkyon/botflow) | 1196 | Python Fast Dataflow programming  framework for Data pipeline work( Web Crawler,Machine Learning,Quantitative Trading.etc) | 未明确（需查文档） | Python | 数据源 |
 | [JKorf/Binance.Net](https://github.com/JKorf/Binance.Net) | 1175 | C#/.NET client library for the Binance.com cryptocurrency exchange REST and WebSocket APIs, supporting Spot and Futures trading and market data with strongly typed models. | 虚拟货币、期货 | C# | 数据源 |
 | [DR-lin-eng/stock-scanner](https://github.com/DR-lin-eng/stock-scanner) | 1159 | 开源A股量化分析（并且配合llm模型，进行高级分析） | A股 | Python | 分析/策略工具 |
-| [ztx888/HaloWebUI](https://github.com/ztx888/HaloWebUI) | 1148 | 基于官方OpenWebUI，汉化界面提高中文使用体验，增加了模型计费和用量统计 | 未明确（需查文档） | Python | 分析/策略工具 |
-| [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1128 | Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs | 美股、虚拟货币 | Python | 数据源 |
-| [yijixiuxin/chanlun-pro](https://github.com/yijixiuxin/chanlun-pro) | 1113 | 基于缠中说禅所讲缠论理论，以便量化分析市场行情的工具 | 未明确（需查文档） | Python | 数据源 |
+| [ztx888/HaloWebUI](https://github.com/ztx888/HaloWebUI) | 1147 | 基于官方OpenWebUI，汉化界面提高中文使用体验，增加了模型计费和用量统计 | 未明确（需查文档） | Python | 分析/策略工具 |
+| [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | 1132 | Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs | 美股、虚拟货币 | Python | 数据源 |
+| [yijixiuxin/chanlun-pro](https://github.com/yijixiuxin/chanlun-pro) | 1115 | 基于缠中说禅所讲缠论理论，以便量化分析市场行情的工具 | 未明确（需查文档） | Python | 数据源 |
 | [PyPatel/Options-Trading-Strategies-in-Python](https://github.com/PyPatel/Options-Trading-Strategies-in-Python) | 1111 | Developing Options Trading Strategies using Technical Indicators and Quantitative Methods | 未明确（需查文档） | Python | 分析/策略工具 |
 | [Finnhub-Stock-API/finnhub-python](https://github.com/Finnhub-Stock-API/finnhub-python) | 1101 | Finnhub Python API Client. Finnhub API provides institutional-grade financial data to investors, fintech startups and investment firms. We support real-time stock price, global fundamentals, global ETFs holdings and alternative data. https://finnhub.io/docs/api | 未明确（需查文档） | Python | 数据源 |
 | [phoenix-zhou/goshop](https://github.com/phoenix-zhou/goshop) | 1089 | 本项目是一个基于 ​​Golang Gin 框架​​ 开发的 ​​B2C 电商平台​​，采用 ​​MVC（Model-View-Controller）架构​​ 进行模块化设计，能够扩展为实现前后端分离，支持后台商品管理、用户系统、订单交易、支付集成、数据分析等功能,系统地展示了现代Web应用的全貌。该项目描绘了一个功能完整、技术选型现代的​​全栈电商项目​​。它从前端交互到后端管理，从业务逻辑到技术架构，从开发到运维，都做了全面的考量。使用Go语言作为后端，预示着项目对高并发性能有较高的要求。同时支持RESTful，也体现了技术上的前瞻性和灵活性。 | 未明确（需查文档） | CSS | 数据源 |
 | [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) | 1080 | A fully-searchable and accessible archive of court data including growing repositories of opinions, oral arguments, judges, judicial financial records, and federal filings. | 未明确（需查文档） | Python | 数据源 |
 | [ijry/lyadmin](https://github.com/ijry/lyadmin) | 1058 | lyadmin是一套轻量级通用后台，采用ThinkPHP+Bootstrap3制作，内置系统设置、上传管理、权限管理、模块管理、插件管理等功能，独有的Builder页面自动生成技术节省50%开发成本，先进的模块化开发的支持让开发成本一降再降，致力于为个人和中小型企业打造全方位的PHP企业级开发解决方案。另外提供整套企业开发解决方案，集PC、手机、微信、App、小程序五端于一体，更有用户中心模块、门户模块、钱包支付中心模块、商城模块、OAuth2统一登陆、内部Git模块、Docker模块可供选择。  | 未明确（需查文档） | JavaScript | 分析/策略工具 |
-| [RuoJi6/audit-skills](https://github.com/RuoJi6/audit-skills) | 1057 | 专注于代码审计skill，最小化轻量化skill，只负责安全边界。 | 未明确（需查文档） | Python | 分析/策略工具 |
+| [RuoJi6/audit-skills](https://github.com/RuoJi6/audit-skills) | 1058 | 专注于代码审计skill，最小化轻量化skill，只负责安全边界。 | 未明确（需查文档） | Python | 分析/策略工具 |
 | [ctpbee/ctpbee](https://github.com/ctpbee/ctpbee) | 1025 | 简单易用的期货实盘ctp交易框架  | 期货 | Python | 分析/策略工具 |
 | [uniswap-python/uniswap-python](https://github.com/uniswap-python/uniswap-python) | 1017 | 🦄 The unofficial Python client for the Uniswap exchange. | 虚拟货币 | Python | 数据源 |
-| [bennycode/trading-signals](https://github.com/bennycode/trading-signals) | 1011 | Technical indicators to run technical analysis with JavaScript & TypeScript. 📈 | 虚拟货币 | TypeScript | 分析/策略工具 |
+| [bennycode/trading-signals](https://github.com/bennycode/trading-signals) | 1012 | Technical indicators to run technical analysis with JavaScript & TypeScript. 📈 | 虚拟货币 | TypeScript | 分析/策略工具 |
 | [0xfdf/toraniko](https://github.com/0xfdf/toraniko) | 1005 | A multi-factor equity risk model for quantitative trading. | 因子 | Python | 分析/策略工具 |
 | [G-Joker/WeaponApp](https://github.com/G-Joker/WeaponApp) | 1000 | 一个尽量做到极致的集大成App，努力做到最好(开发阶段)——MVVM+Retrofit+RxJava+Small 插件化+单元测试+MD | 未明确（需查文档） | Java | 数据源 |
-| [CM-idea/SnowAir](https://github.com/CM-idea/SnowAir) | 844 | SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。 | 未明确（需查文档） | C++ | 分析/策略工具 |
-| [nkjDSLcvanv/antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | 710 | Google Antigravity 桌面端增强插件：Codex 昼夜双主题、自定义本机字体、5h/7d 模型额度显示、原生设置页与一键热更新、2000+ 中文汉化、四态状态灯与实时用量监控（含分屏 / 旁路提问 / SSH 远端）、可选 Tab 下一句预测。不改安装包，按需安装。 | 未明确（需查文档） | JavaScript | 分析/策略工具 |
-| [zadescoxp/calibrain-harness](https://github.com/zadescoxp/calibrain-harness) | 586 | Calibrain Harness: a forward-testing harness for trading crypto perpetuals with fast classification models.  | 虚拟货币 | Python | 分析/策略工具 |
+| [CM-idea/SnowAir](https://github.com/CM-idea/SnowAir) | 876 | SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。 | 未明确（需查文档） | C++ | 分析/策略工具 |
+| [nkjDSLcvanv/antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | 730 | Google Antigravity 桌面端增强插件：Codex 昼夜双主题、自定义本机字体、5h/7d 模型额度显示、原生设置页与一键热更新、2000+ 中文汉化、四态状态灯与实时用量监控（含分屏 / 旁路提问 / SSH 远端）、可选 Tab 下一句预测。不改安装包，按需安装。 | 未明确（需查文档） | JavaScript | 分析/策略工具 |
+| [zadescoxp/calibrain-harness](https://github.com/zadescoxp/calibrain-harness) | 588 | Calibrain Harness: a forward-testing harness for trading crypto perpetuals with fast classification models.  | 虚拟货币 | Python | 分析/策略工具 |
 | [JustinGongjj/chan-structure-workstation](https://github.com/JustinGongjj/chan-structure-workstation) | 528 | Deterministic, dependency-free Chan-theory (缠论) structure engine + multi-market trading workstation (A-shares / HK / US / crypto) with teaching chart annotations and a mobile PWA. | A股、虚拟货币 | JavaScript | 分析/策略工具 |
 
 ## 游戏
@@ -586,18 +584,18 @@
 
 | 项目 | ⭐ | 简介 | 市场/因子 | 语言 | 能力/用途 |
 |---|---:|---|---|---|---|
-| [UFund-Me/Qbot](https://github.com/UFund-Me/Qbot) | 18882 | [🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot   ✨ :news: qbot-mini: https://github.com/Charmve/iQuant | 虚拟货币 | Jupyter Notebook | 论文研究 |
-| [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | 9976 | The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one. | 虚拟货币 | Python | 论文研究 |
-| [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | 6994 | Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies on Binance, Hyperliquid and 15+ exchanges, with a simple interface. | 虚拟货币 | Python | 论文研究 |
-| [hugo2046/QuantsPlaybook](https://github.com/hugo2046/QuantsPlaybook) | 6946 | 量化研究-券商金工研报复现 | 未明确（需查文档） | Jupyter Notebook | 论文研究 |
-| [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) | 5827 | Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system, data-mining, backtesting, paper trading, and multi-server crypto bot deployments. | 虚拟货币 | JavaScript | 论文研究 |
-| [cybergeekgyan/Quant-Developers-Resources](https://github.com/cybergeekgyan/Quant-Developers-Resources) | 4205 | Resources to Prepare for Quant Developers/ Quantitative Researcher/ Quantitative Trader/ Quant Analyst/ Software Engineers in Quant Trading Firms, HFTs and Hedge Funds | 未明确（需查文档） | Python | 论文研究 |
-| [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading) | 3982 | FinRL-X: An AI-Native Modular Infrastructure for Quantitative Trading | 未明确（需查文档） | Python | 论文研究 |
+| [UFund-Me/Qbot](https://github.com/UFund-Me/Qbot) | 18885 | [🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot   ✨ :news: qbot-mini: https://github.com/Charmve/iQuant | 虚拟货币 | Jupyter Notebook | 论文研究 |
+| [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | 9989 | The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one. | 虚拟货币 | Python | 论文研究 |
+| [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | 6998 | Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies on Binance, Hyperliquid and 15+ exchanges, with a simple interface. | 虚拟货币 | Python | 论文研究 |
+| [hugo2046/QuantsPlaybook](https://github.com/hugo2046/QuantsPlaybook) | 6952 | 量化研究-券商金工研报复现 | 未明确（需查文档） | Jupyter Notebook | 论文研究 |
+| [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) | 5830 | Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system, data-mining, backtesting, paper trading, and multi-server crypto bot deployments. | 虚拟货币 | JavaScript | 论文研究 |
+| [cybergeekgyan/Quant-Developers-Resources](https://github.com/cybergeekgyan/Quant-Developers-Resources) | 4214 | Resources to Prepare for Quant Developers/ Quantitative Researcher/ Quantitative Trader/ Quant Analyst/ Software Engineers in Quant Trading Firms, HFTs and Hedge Funds | 未明确（需查文档） | Python | 论文研究 |
+| [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading) | 3985 | FinRL-X: An AI-Native Modular Infrastructure for Quantitative Trading | 未明确（需查文档） | Python | 论文研究 |
 | [mpquant/Ashare](https://github.com/mpquant/Ashare) | 3954 | 股票行情实时数据接口-A股,完全免费的沪深证券股票数据-中国股市,python最简封装的API接口,包含日线,历史K线,分时线,分钟线,全部实时采集，系统包括新浪腾讯双数据核心采集获取，自动故障切换，STOCK数据格式成DataFrame格式,可用来查询研究量化分析，股票程序自动化交易系统.为量化研究者在数据获取方面极大地减轻工作量，更加专注于策略和模型的研究与实现。 | A股 | Python | 论文研究 |
-| [hello245m/free-stockdb](https://github.com/hello245m/free-stockdb) | 3214 | 面向 A 股日K、分钟K与ETF分钟数据的本地量化引擎，集成增量同步、本地缓存、复权、批量查询、回测与指标计算。 | A股 | HTML | 论文研究 |
+| [hello245m/free-stockdb](https://github.com/hello245m/free-stockdb) | 3217 | 面向 A 股日K、分钟K与ETF分钟数据的本地量化引擎，集成增量同步、本地缓存、复权、批量查询、回测与指标计算。 | A股 | HTML | 论文研究 |
 | [weslynn/AlphaTree-graphic-deep-neural-network](https://github.com/weslynn/AlphaTree-graphic-deep-neural-network) | 3028 | AI Roadmap:机器学习(Machine Learning)、深度学习(Deep Learning)、对抗神经网络(GAN），图神经网络（GNN），NLP，大数据相关的发展路书(roadmap), 并附海量源码（python，pytorch）带大家消化基本知识点，突破面试，完成从新手到合格工程师的跨越，其中深度学习相关论文附有tensorflow caffe官方源码，应用部分含推荐算法和知识图谱 | 未明确（需查文档） |  | 论文研究 |
-| [akfamily/akquant](https://github.com/akfamily/akquant) | 2650 | AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架 | A股 | Python | 论文研究 |
-| [goldspanlabs/optopsy](https://github.com/goldspanlabs/optopsy) | 1529 | A nimble options research and backtesting library for Python | 未明确（需查文档） | Python | 论文研究 |
-| [ICT-FinD-Lab/alphagen](https://github.com/ICT-FinD-Lab/alphagen) | 1305 | Generating sets of formulaic alpha (predictive) stock factors via reinforcement learning. | 因子 | Python | 论文研究 |
+| [akfamily/akquant](https://github.com/akfamily/akquant) | 2656 | AKQuant is a high-performance quantitative research and trading framework built on Rust and Python! 开源量化回测框架 | A股 | Python | 论文研究 |
+| [goldspanlabs/optopsy](https://github.com/goldspanlabs/optopsy) | 1530 | A nimble options research and backtesting library for Python | 未明确（需查文档） | Python | 论文研究 |
+| [ICT-FinD-Lab/alphagen](https://github.com/ICT-FinD-Lab/alphagen) | 1306 | Generating sets of formulaic alpha (predictive) stock factors via reinforcement learning. | 因子 | Python | 论文研究 |
 | [mars-tw/anti-gambling-trader-tw](https://github.com/mars-tw/anti-gambling-trader-tw) | 1188 | 免費開源的投資反詐、交易統計與自動化交易程式工具：預設 PaperBroker，提供 14 種券商／交易所選項；交易紀錄分析在本機執行。 | 虚拟货币 | Python | 论文研究 |
 | [hustcer/star](https://github.com/hustcer/star) | 1062 | A STock Analysis and Research tool for terminal(cli) users. 技术控和命令行爱好者的 A 股辅助分析工具。 | 未明确（需查文档） | JavaScript | 论文研究 |
