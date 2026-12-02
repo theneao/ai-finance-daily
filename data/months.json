@@ -7921,27 +7921,6 @@
         "url": "https://github.com/eliasswu/AlphaPurify",
         "verified_at": "2026-11-12"
       },
-      "elviscjn-cjn/antigravity-context-viewer": {
-        "archived": false,
-        "created_at": "2025-10-20",
-        "description": "Google Antigravity 2.x 的上下文与用量看板. 查看模型额度和生成速度及桌面端与 CLI Token 用量. 支持按模型设置上下文和客户端汉化及免 TUN 本地代理.",
-        "disabled": false,
-        "discovery": "historical",
-        "first_seen": "2026-11-21",
-        "forks": 57,
-        "full_name": "elviscjn-cjn/antigravity-context-viewer",
-        "id": 1079825753,
-        "language": "JavaScript",
-        "license": "MIT",
-        "pushed_at": "2026-11-20",
-        "score": 15.87,
-        "star_baseline_12m": null,
-        "star_baseline_6m": null,
-        "stars": 521,
-        "topics": [],
-        "url": "https://github.com/elviscjn-cjn/antigravity-context-viewer",
-        "verified_at": "2026-11-21"
-      },
       "ericpetrovengh0/polymarket-trading-arbitrage-bot-win11": {
         "archived": false,
         "created_at": "2026-11-22",
@@ -10818,6 +10797,40 @@
           "wealth-lab-8-windows"
         ],
         "url": "https://github.com/SYNCBLUEBEST/wealth-lab-8-pro"
+      },
+      "TreborNamor/strategy-workbench-ml": {
+        "archived": false,
+        "created_at": "2021-01-27",
+        "description": "HyperView is an offline command-line toolkit for backtesting Python strategies and optimizing parameters with local candle CSVs.",
+        "disabled": false,
+        "discovery": "historical",
+        "first_seen": "2026-12-03",
+        "forks": 273,
+        "full_name": "TreborNamor/strategy-workbench-ml",
+        "id": 333328520,
+        "language": "Python",
+        "license": "MIT",
+        "pushed_at": "2026-12-02",
+        "score": 17.05,
+        "star_baseline_12m": null,
+        "star_baseline_6m": null,
+        "stars": 1031,
+        "topics": [
+          "algorithmic-trading",
+          "backtesting",
+          "cli",
+          "hyperparameter-optimization",
+          "hyperparameter-tuning",
+          "market-data",
+          "optuna",
+          "python",
+          "quantitative-finance",
+          "ta-lib",
+          "trading-strategy",
+          "websocket"
+        ],
+        "url": "https://github.com/TreborNamor/strategy-workbench-ml",
+        "verified_at": "2026-12-02"
       },
       "atilaahmettaner/tradingmcp": {
         "archived": false,
