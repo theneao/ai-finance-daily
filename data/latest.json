@@ -1,43 +1,88 @@
 {
   "collection_warnings": [],
-  "papers": [],
+  "papers": [
+    {
+      "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
+      "authors": [
+        "Joshua Rosaler",
+        "Keiko Kimura",
+        "Hanyi Chen",
+        "Guanchao Feng",
+        "Dan Mbanga"
+      ],
+      "categories": [
+        "q-fin.CP",
+        "cs.LG",
+        "q-fin.PM",
+        "q-fin.RM",
+        "stat.AP"
+      ],
+      "code_match": null,
+      "code_url": null,
+      "comment": "",
+      "first_seen": "2026-12-04",
+      "id": "2612.04137",
+      "paper_url": "https://arxiv.org/abs/2612.04137",
+      "pdf_url": "https://arxiv.org/pdf/2612.04137",
+      "published": "2026-12-02",
+      "title": "Reinforcement Learning of Active Weights for Portfolio Optimization",
+      "updated": "2026-12-02"
+    },
+    {
+      "abstract": "Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic volatility modelling remains less explored. We propose VolSDEFactor, a framework that integrates symbolic factor discovery with stochastic volatility forecasting. A grammar masked policy uses a shared structure aware Transformer to generate formulas conditioned on partial expressions, retained factors, and their fitted decoder coefficients. The discovered factors parameterize a local Ornstein-Uhlenbeck process whose analytic conditional moments yield forward volatility forecasts. The policy learns from improvements in cross-sectional forecasting performance after refitting trial factor pools. Empirically, VolSDEFactor achieves the highest mean IC and ICIR and the lowest QLIKE across four Chinese equity universes compared with ten baselines, while using 97% fewer formula discovery attempts and a 60% smaller factor pool capacity compared with recent symbolic alpha discovery baselines.",
+      "authors": [
+        "Sayan Dhan",
+        "Selvaraju Natarajan"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-fin.CP"
+      ],
+      "code_match": null,
+      "code_url": null,
+      "comment": "",
+      "first_seen": "2026-12-04",
+      "id": "2612.03947",
+      "paper_url": "https://arxiv.org/abs/2612.03947",
+      "pdf_url": "https://arxiv.org/pdf/2612.03947",
+      "published": "2026-12-02",
+      "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting",
+      "updated": "2026-12-02"
+    }
+  ],
   "repositories": [
     {
       "archived": false,
-      "created_at": "2021-01-27",
-      "description": "HyperView is an offline command-line toolkit for backtesting Python strategies and optimizing parameters with local candle CSVs.",
+      "created_at": "2016-08-18",
+      "description": "QTPyLib, Pythonic Algorithmic Trading ",
       "disabled": false,
       "discovery": "historical",
-      "first_seen": "2026-12-03",
-      "forks": 273,
-      "full_name": "TreborNamor/strategy-workbench-ml",
-      "id": 333328520,
+      "first_seen": "2026-12-04",
+      "forks": 516,
+      "full_name": "ranaroussi/qtpylib",
+      "id": 66001846,
       "language": "Python",
-      "license": "MIT",
-      "pushed_at": "2026-12-02",
-      "score": 17.05,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-03",
+      "score": 18.42,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 1031,
+      "stars": 2270,
       "topics": [
+        "algo-trading",
         "algorithmic-trading",
-        "backtesting",
-        "cli",
-        "hyperparameter-optimization",
-        "hyperparameter-tuning",
-        "market-data",
-        "optuna",
-        "python",
-        "quantitative-finance",
-        "ta-lib",
-        "trading-strategy",
-        "websocket"
+        "algotrading",
+        "backtester",
+        "interactive-brokers",
+        "interactivebrokers",
+        "quantitative-finance"
       ],
-      "url": "https://github.com/TreborNamor/strategy-workbench-ml",
-      "verified_at": "2026-12-02"
+      "url": "https://github.com/ranaroussi/qtpylib",
+      "verified_at": "2026-12-04"
     }
   ],
-  "run_date": "2026-12-03",
+  "run_date": "2026-12-04",
   "topic_papers": {},
   "topic_repositories": {}
 }
