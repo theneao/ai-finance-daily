@@ -2,87 +2,71 @@
   "collection_warnings": [],
   "papers": [
     {
-      "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
+      "abstract": "Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.",
       "authors": [
-        "Joshua Rosaler",
-        "Keiko Kimura",
-        "Hanyi Chen",
-        "Guanchao Feng",
-        "Dan Mbanga"
+        "Yiyao Yang"
       ],
       "categories": [
-        "q-fin.CP",
-        "cs.LG",
-        "q-fin.PM",
-        "q-fin.RM",
-        "stat.AP"
+        "stat.AP",
+        "q-fin.TR"
       ],
       "code_match": null,
       "code_url": null,
       "comment": "",
-      "first_seen": "2026-12-04",
-      "id": "2612.04137",
-      "paper_url": "https://arxiv.org/abs/2612.04137",
-      "pdf_url": "https://arxiv.org/pdf/2612.04137",
-      "published": "2026-12-02",
-      "title": "Reinforcement Learning of Active Weights for Portfolio Optimization",
-      "updated": "2026-12-02"
-    },
-    {
-      "abstract": "Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic volatility modelling remains less explored. We propose VolSDEFactor, a framework that integrates symbolic factor discovery with stochastic volatility forecasting. A grammar masked policy uses a shared structure aware Transformer to generate formulas conditioned on partial expressions, retained factors, and their fitted decoder coefficients. The discovered factors parameterize a local Ornstein-Uhlenbeck process whose analytic conditional moments yield forward volatility forecasts. The policy learns from improvements in cross-sectional forecasting performance after refitting trial factor pools. Empirically, VolSDEFactor achieves the highest mean IC and ICIR and the lowest QLIKE across four Chinese equity universes compared with ten baselines, while using 97% fewer formula discovery attempts and a 60% smaller factor pool capacity compared with recent symbolic alpha discovery baselines.",
-      "authors": [
-        "Sayan Dhan",
-        "Selvaraju Natarajan"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "q-fin.CP"
-      ],
-      "code_match": null,
-      "code_url": null,
-      "comment": "",
-      "first_seen": "2026-12-04",
-      "id": "2612.03947",
-      "paper_url": "https://arxiv.org/abs/2612.03947",
-      "pdf_url": "https://arxiv.org/pdf/2612.03947",
-      "published": "2026-12-02",
-      "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting",
-      "updated": "2026-12-02"
+      "first_seen": "2026-12-05",
+      "id": "2612.05866",
+      "paper_url": "https://arxiv.org/abs/2612.05866",
+      "pdf_url": "https://arxiv.org/pdf/2612.05866",
+      "published": "2026-12-03",
+      "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+      "updated": "2026-12-03"
     }
   ],
   "repositories": [
     {
       "archived": false,
-      "created_at": "2016-08-18",
-      "description": "QTPyLib, Pythonic Algorithmic Trading ",
+      "created_at": "2026-11-12",
+      "description": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
       "disabled": false,
       "discovery": "historical",
-      "first_seen": "2026-12-04",
-      "forks": 516,
-      "full_name": "ranaroussi/qtpylib",
-      "id": 66001846,
+      "first_seen": "2026-12-05",
+      "forks": 51,
+      "full_name": "jackson-cmd/zeus-options-terminal",
+      "id": 1454958518,
       "language": "Python",
-      "license": "Apache-2.0",
-      "pushed_at": "2026-12-03",
-      "score": 18.42,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-04",
+      "score": 15.68,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 2270,
+      "stars": 513,
       "topics": [
-        "algo-trading",
-        "algorithmic-trading",
-        "algotrading",
-        "backtester",
-        "interactive-brokers",
-        "interactivebrokers",
-        "quantitative-finance"
+        "alpaca",
+        "benzinga",
+        "fastapi",
+        "financial-news",
+        "finviz",
+        "greeks",
+        "implied-volatility",
+        "mcp-server",
+        "options",
+        "options-trading",
+        "paper-trading",
+        "portfolio-tracker",
+        "python",
+        "risk-management",
+        "self-hosted",
+        "stock-screener",
+        "tastytrade",
+        "trading",
+        "trading-journal",
+        "trading-terminal"
       ],
-      "url": "https://github.com/ranaroussi/qtpylib",
-      "verified_at": "2026-12-04"
+      "url": "https://github.com/jackson-cmd/zeus-options-terminal",
+      "verified_at": "2026-12-05"
     }
   ],
-  "run_date": "2026-12-04",
+  "run_date": "2026-12-05",
   "topic_papers": {},
   "topic_repositories": {}
 }
