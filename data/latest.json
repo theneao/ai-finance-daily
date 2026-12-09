@@ -1,46 +1,30 @@
 {
-  "collection_warnings": [
-    "arXiv 论文源采集失败（HTTPError）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
-  ],
+  "collection_warnings": [],
   "papers": [],
   "repositories": [
     {
       "archived": false,
-      "created_at": "2026-12-07",
-      "description": "Hyperliquid L1 Perps Vault & Whale Copy-Trader Automated Crypto Trading Bot, Sniper & Copytrade Suite (v2.5.4 Windows 10/11 x64) — Full Pro Crack, Zero-Latency RPC & CLI 2026.",
+      "created_at": "2026-11-14",
+      "description": "macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适配（钥匙串多账号冷切/Finder 右键定位/代码块一键运行/自定义图标与代理）、双源自动升级、模型额度与实时 Token 监控、全量汉化（零改动官方 Antigravity.app）",
       "disabled": false,
-      "discovery": "new",
-      "first_seen": "2026-12-08",
-      "forks": 34,
-      "full_name": "seleniumdbt/hyperliquid-trading-bot",
-      "id": 1486672586,
-      "language": "Rust",
-      "license": "MIT",
-      "pushed_at": "2026-12-08",
-      "score": 14.32,
+      "discovery": "historical",
+      "first_seen": "2026-12-09",
+      "forks": 75,
+      "full_name": "cli117/antigravity-hakimi",
+      "id": 1458010524,
+      "language": "JavaScript",
+      "license": null,
+      "pushed_at": "2026-12-09",
+      "score": 16.38,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 213,
-      "topics": [
-        "hyperliquid-perps",
-        "hyperliquid-perps-2026",
-        "hyperliquid-perps-download",
-        "hyperliquid-perps-esp",
-        "hyperliquid-perps-free",
-        "hyperliquid-perps-mod",
-        "hyperliquid-perps-mod-menu",
-        "hyperliquid-perps-overlay",
-        "hyperliquid-perps-pc",
-        "hyperliquid-perps-portable",
-        "hyperliquid-perps-pro",
-        "hyperliquid-perps-script",
-        "hyperliquid-perps-trainer",
-        "hyperliquid-perps-windows-11"
-      ],
-      "url": "https://github.com/seleniumdbt/hyperliquid-trading-bot"
+      "stars": 700,
+      "topics": [],
+      "url": "https://github.com/cli117/antigravity-hakimi",
+      "verified_at": "2026-12-09"
     }
   ],
-  "run_date": "2026-12-08",
+  "run_date": "2026-12-09",
   "topic_papers": {},
   "topic_repositories": {}
 }
