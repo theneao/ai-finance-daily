@@ -1,10 +1,10 @@
 {
   "collection_warnings": [
-    "arXiv 论文源采集失败（ReadTimeout）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
+    "arXiv 论文源采集失败（HTTPError）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
   ],
   "papers": [],
   "repositories": [],
-  "run_date": "2026-12-10",
+  "run_date": "2026-12-11",
   "topic_papers": {},
   "topic_repositories": {}
 }
