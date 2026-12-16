@@ -1,5 +1,7 @@
 {
-  "collection_warnings": [],
+  "collection_warnings": [
+    "arXiv 论文源采集失败（HTTPError）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
+  ],
   "papers": [],
   "repositories": [
     {
@@ -9,7 +11,7 @@
       "disabled": false,
       "discovery": "new",
       "first_seen": "2026-12-16",
-      "forks": 200,
+      "forks": 199,
       "full_name": "11charts/11charts-app",
       "id": 1494133523,
       "language": null,
@@ -18,7 +20,7 @@
       "score": 14.76,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 333,
+      "stars": 332,
       "topics": [
         "binance",
         "binance-api",
@@ -55,8 +57,8 @@
       "id": 1491738306,
       "language": "HTML",
       "license": null,
-      "pushed_at": "2026-12-10",
-      "score": 13.57,
+      "pushed_at": "2026-12-15",
+      "score": 14.4,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
       "stars": 223,
