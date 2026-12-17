@@ -28,7 +28,7 @@
         "quantitative-trading"
       ],
       "url": "https://github.com/0xemmkty/QuantMuse",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "0xfdf/toraniko": {
       "archived": false,
@@ -54,7 +54,50 @@
       "stars": 1009,
       "topics": [],
       "url": "https://github.com/0xfdf/toraniko",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
+    },
+    "11charts/11charts-app": {
+      "archived": false,
+      "created_at": "2026-12-12",
+      "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "disabled": false,
+      "discovery": "historical",
+      "forks": 200,
+      "full_name": "11charts/11charts-app",
+      "id": 1494133523,
+      "language": null,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-13",
+      "score": 16.19,
+      "star_baseline_12m": {
+        "date": "2026-12-16",
+        "stars": 332
+      },
+      "stars": 834,
+      "topics": [
+        "binance",
+        "binance-api",
+        "bybit-api",
+        "cme",
+        "daytrading",
+        "footprint-charts",
+        "futures",
+        "futures-long-short",
+        "futures-market",
+        "hyperliquid",
+        "mmt",
+        "mnq",
+        "orderflow",
+        "orderflow-auction",
+        "orderflow-imbalance",
+        "orderflow-project",
+        "orderflowticks",
+        "smartmoney",
+        "smartmoneyconcepts",
+        "trading"
+      ],
+      "url": "https://github.com/11charts/11charts-app",
+      "verified_at": "2026-12-17"
     },
     "1nchaos/adata": {
       "archived": false,
@@ -77,7 +120,7 @@
         "date": "2026-11-11",
         "stars": 5386
       },
-      "stars": 5493,
+      "stars": 5496,
       "topics": [
         "3000",
         "a",
@@ -92,7 +135,7 @@
         "stock-market-data"
       ],
       "url": "https://github.com/1nchaos/adata",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "51bitquant/bitquant": {
       "archived": false,
@@ -135,7 +178,7 @@
         "vnpy"
       ],
       "url": "https://github.com/51bitquant/bitquant",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "AI4Finance-Foundation/FinGPT": {
       "archived": false,
@@ -149,7 +192,7 @@
       "language": "Jupyter Notebook",
       "license": "MIT",
       "pushed_at": "2026-12-15",
-      "score": 22.36,
+      "score": 22.19,
       "star_baseline_12m": {
         "date": "2026-11-22",
         "stars": 21672
@@ -158,7 +201,7 @@
         "date": "2026-11-22",
         "stars": 21672
       },
-      "stars": 21817,
+      "stars": 21818,
       "topics": [
         "chatgpt",
         "finance",
@@ -175,7 +218,7 @@
         "technical-analysis"
       ],
       "url": "https://github.com/AI4Finance-Foundation/FinGPT",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "AI4Finance-Foundation/FinNLP": {
       "archived": false,
@@ -201,7 +244,7 @@
       "stars": 1498,
       "topics": [],
       "url": "https://github.com/AI4Finance-Foundation/FinNLP",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "AI4Finance-Foundation/FinRL-Trading": {
       "archived": false,
@@ -209,7 +252,7 @@
       "description": "FinRL-X: An AI-Native Modular Infrastructure for Quantitative Trading",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1157,
+      "forks": 1158,
       "full_name": "AI4Finance-Foundation/FinRL-Trading",
       "id": 282652875,
       "language": "Python",
@@ -224,7 +267,7 @@
         "date": "2026-09-18",
         "stars": 3710
       },
-      "stars": 4034,
+      "stars": 4037,
       "topics": [
         "a2c-algorithm",
         "automated-stock-trading",
@@ -242,7 +285,7 @@
         "stock-trading-strategy"
       ],
       "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "AI4Finance-Foundation/FinRobot": {
       "archived": false,
@@ -256,7 +299,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-15",
-      "score": 20.74,
+      "score": 20.57,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 8409
@@ -265,7 +308,7 @@
         "date": "2026-11-11",
         "stars": 8409
       },
-      "stars": 8587,
+      "stars": 8589,
       "topics": [
         "aiagent",
         "chatgpt",
@@ -277,7 +320,7 @@
         "robo-advisor"
       ],
       "url": "https://github.com/AI4Finance-Foundation/FinRobot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "AlphaGBM/skills": {
       "archived": false,
@@ -285,13 +328,13 @@
       "description": "Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 378,
+      "forks": 380,
       "full_name": "AlphaGBM/skills",
       "id": 1202559832,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-14",
-      "score": 18.81,
+      "score": 18.65,
       "star_baseline_12m": {
         "date": "2026-11-27",
         "stars": 3184
@@ -300,7 +343,7 @@
         "date": "2026-11-27",
         "stars": 3184
       },
-      "stars": 3433,
+      "stars": 3442,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -314,7 +357,7 @@
         "stock-analysis"
       ],
       "url": "https://github.com/AlphaGBM/skills",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ArvinLovegood/go-stock": {
       "archived": false,
@@ -327,7 +370,7 @@
       "id": 904534974,
       "language": "Go",
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "score": 20.7,
       "star_baseline_12m": {
         "date": "2026-11-11",
@@ -337,7 +380,7 @@
         "date": "2026-11-11",
         "stars": 8117
       },
-      "stars": 8429,
+      "stars": 8432,
       "topics": [
         "ai-tools",
         "deepseek",
@@ -350,7 +393,7 @@
         "wails"
       ],
       "url": "https://github.com/ArvinLovegood/go-stock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "BYTEX-TRADE/bytex": {
       "archived": false,
@@ -358,13 +401,13 @@
       "description": "Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchanged in backtest, paper and live trading, deterministic, with fixed-point money and adapters for Binance, Bybit, OKX, Kraken, Bitget, Gate, KuCoin and Hyperliquid.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 130,
+      "forks": 153,
       "full_name": "BYTEX-TRADE/bytex",
       "id": 1401628944,
       "language": "C#",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-12",
-      "score": 15.87,
+      "score": 15.78,
       "star_baseline_12m": {
         "date": "2026-10-03",
         "stars": 20
@@ -373,7 +416,7 @@
         "date": "2026-10-03",
         "stars": 20
       },
-      "stars": 696,
+      "stars": 725,
       "topics": [
         "algorithmic-trading",
         "algotrading",
@@ -397,7 +440,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/BYTEX-TRADE/bytex",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Barca0412/Introduction-to-Quantitative-Finance": {
       "archived": false,
@@ -410,7 +453,7 @@
       "id": 674484441,
       "language": "Python",
       "license": "MIT",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 18.14,
       "star_baseline_12m": {
         "date": "2026-10-27",
@@ -435,7 +478,7 @@
         "trading"
       ],
       "url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "CM-idea/SnowAir": {
       "archived": false,
@@ -443,13 +486,13 @@
       "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 122,
+      "forks": 124,
       "full_name": "CM-idea/SnowAir",
       "id": 1347574896,
       "language": "C++",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-14",
-      "score": 17.38,
+      "score": 17.23,
       "star_baseline_12m": {
         "date": "2026-11-19",
         "stars": 575
@@ -458,7 +501,7 @@
         "date": "2026-11-19",
         "stars": 575
       },
-      "stars": 1509,
+      "stars": 1522,
       "topics": [
         "annotation",
         "canvas",
@@ -480,7 +523,7 @@
         "windows"
       ],
       "url": "https://github.com/CM-idea/SnowAir",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "CryptoSignal/Crypto-Signal": {
       "archived": false,
@@ -503,7 +546,7 @@
         "date": "2026-11-11",
         "stars": 5659
       },
-      "stars": 5674,
+      "stars": 5673,
       "topics": [
         "abenezer-mamo",
         "algorithmic-trading",
@@ -527,7 +570,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/CryptoSignal/Crypto-Signal",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "DR-lin-eng/stock-scanner": {
       "archived": false,
@@ -535,7 +578,7 @@
       "description": "开源A股量化分析（并且配合llm模型，进行高级分析）",
       "disabled": false,
       "discovery": "historical",
-      "forks": 442,
+      "forks": 441,
       "full_name": "DR-lin-eng/stock-scanner",
       "id": 940058896,
       "language": "Python",
@@ -550,10 +593,10 @@
         "date": "2026-11-11",
         "stars": 1158
       },
-      "stars": 1182,
+      "stars": 1183,
       "topics": [],
       "url": "https://github.com/DR-lin-eng/stock-scanner",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "DemonDamon/FinnewsHunter": {
       "archived": false,
@@ -586,7 +629,7 @@
         "sentiment-analysis"
       ],
       "url": "https://github.com/DemonDamon/FinnewsHunter",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Drakkar-Software/OctoBot": {
       "archived": false,
@@ -594,13 +637,13 @@
       "description": "Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies on Binance, Hyperliquid and 15+ exchanges, with a simple interface.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1345,
+      "forks": 1347,
       "full_name": "Drakkar-Software/OctoBot",
       "id": 122682362,
       "language": "Python",
       "license": "GPL-3.0",
       "pushed_at": "2026-12-15",
-      "score": 20.39,
+      "score": 20.23,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 6866
@@ -609,7 +652,7 @@
         "date": "2026-10-27",
         "stars": 6866
       },
-      "stars": 7052,
+      "stars": 7054,
       "topics": [
         "ai-trading",
         "backtest",
@@ -627,7 +670,7 @@
         "tradingview-pinescript-signal-alert-bot"
       ],
       "url": "https://github.com/Drakkar-Software/OctoBot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "FinHackCN/finhack": {
       "archived": false,
@@ -635,13 +678,13 @@
       "description": "FinHack®，一个易于拓展的量化金融框架，它在当前版本中集成了数据采集、因子计算、因子挖掘、因子分析、机器学习、策略编写、量化回测、实盘接入等全流程的量化投研工作。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 233,
+      "forks": 234,
       "full_name": "FinHackCN/finhack",
       "id": 568591662,
       "language": "Python",
-      "license": "NOASSERTION",
-      "pushed_at": "2026-12-15",
-      "score": 17.25,
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-17",
+      "score": 17.42,
       "star_baseline_12m": {
         "date": "2026-10-22",
         "stars": 1248
@@ -650,7 +693,7 @@
         "date": "2026-10-22",
         "stars": 1248
       },
-      "stars": 1273,
+      "stars": 1275,
       "topics": [
         "investment",
         "quant",
@@ -659,7 +702,7 @@
         "trading"
       ],
       "url": "https://github.com/FinHackCN/finhack",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "FinMind/FinMind": {
       "archived": false,
@@ -672,11 +715,11 @@
       "id": 161977394,
       "language": "HTML",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-15",
-      "score": 18.73,
+      "pushed_at": "2026-12-16",
+      "score": 18.9,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 2977,
+      "stars": 2978,
       "topics": [
         "api",
         "crude-oil",
@@ -692,7 +735,7 @@
         "stock-prices"
       ],
       "url": "https://github.com/FinMind/FinMind",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "FinanceData/FinanceDataReader": {
       "archived": false,
@@ -700,7 +743,7 @@
       "description": "Financial data reader",
       "disabled": false,
       "discovery": "historical",
-      "forks": 414,
+      "forks": 416,
       "full_name": "FinanceData/FinanceDataReader",
       "id": 130222943,
       "language": "Python",
@@ -727,7 +770,7 @@
         "symbol"
       ],
       "url": "https://github.com/FinanceData/FinanceDataReader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Finnhub-Stock-API/finnhub-python": {
       "archived": false,
@@ -757,7 +800,7 @@
         "stock"
       ],
       "url": "https://github.com/Finnhub-Stock-API/finnhub-python",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "GuanYixuan/pyJianYingDraft": {
       "archived": false,
@@ -765,7 +808,7 @@
       "description": "轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/混剪流水线。本项目的CapCut版本正于 https://github.com/GuanYixuan/pyCapCut 内开发",
       "disabled": false,
       "discovery": "historical",
-      "forks": 766,
+      "forks": 767,
       "full_name": "GuanYixuan/pyJianYingDraft",
       "id": 830063170,
       "language": "Python",
@@ -780,7 +823,7 @@
         "date": "2026-11-11",
         "stars": 4869
       },
-      "stars": 5295,
+      "stars": 5303,
       "topics": [
         "api",
         "automation",
@@ -790,7 +833,7 @@
         "video-production"
       ],
       "url": "https://github.com/GuanYixuan/pyJianYingDraft",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "HKUDS/AI-Trader": {
       "archived": false,
@@ -798,13 +841,13 @@
       "description": "\"AI-Trader: 100% Fully-Automated Agent-Native Trading\"  ",
       "disabled": false,
       "discovery": "historical",
-      "forks": 3535,
+      "forks": 3536,
       "full_name": "HKUDS/AI-Trader",
       "id": 1081891045,
       "language": "Python",
       "license": null,
       "pushed_at": "2026-12-16",
-      "score": 22.49,
+      "score": 22.33,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 23226
@@ -813,10 +856,10 @@
         "date": "2026-11-11",
         "stars": 23226
       },
-      "stars": 23631,
+      "stars": 23638,
       "topics": [],
       "url": "https://github.com/HKUDS/AI-Trader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "HKUDS/Vibe-Trading": {
       "archived": false,
@@ -824,13 +867,13 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "disabled": false,
       "discovery": "historical",
-      "forks": 6509,
+      "forks": 6511,
       "full_name": "HKUDS/Vibe-Trading",
       "id": 1198306812,
       "language": "Python",
       "license": "MIT",
-      "pushed_at": "2026-12-16",
-      "score": 23.41,
+      "pushed_at": "2026-12-17",
+      "score": 23.42,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 36795
@@ -839,7 +882,7 @@
         "date": "2026-10-27",
         "stars": 36795
       },
-      "stars": 40112,
+      "stars": 40157,
       "topics": [
         "ai-agent",
         "algorithmic-trading",
@@ -853,7 +896,7 @@
         "trading"
       ],
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Hacker233/resume-design": {
       "archived": false,
@@ -861,7 +904,7 @@
       "description": "猫步简历 – 一款开源免费的简历制作神器，支持导出超高清PDF、图片、源码级JSON数据、Markdown格式等，AI简历生成、AI润色、AI语种翻译等。提供海量在线制作模版、主题任意切换、高度定制化的简历模块。使用猫步简历，您可以制作出一份独特、优美、专业的求职简历。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 297,
+      "forks": 298,
       "full_name": "Hacker233/resume-design",
       "id": 490696709,
       "language": "Vue",
@@ -876,10 +919,10 @@
         "date": "2026-11-11",
         "stars": 4112
       },
-      "stars": 4149,
+      "stars": 4150,
       "topics": [],
       "url": "https://github.com/Hacker233/resume-design",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Haehnchen/crypto-trading-bot": {
       "archived": false,
@@ -887,7 +930,7 @@
       "description": "Cryptocurrency trading bot in javascript for Bitfinex, Bitmex, Binance, Bybit ... (public edition)",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1015,
+      "forks": 1014,
       "full_name": "Haehnchen/crypto-trading-bot",
       "id": 150290884,
       "language": "TypeScript",
@@ -925,7 +968,7 @@
         "websocket"
       ],
       "url": "https://github.com/Haehnchen/crypto-trading-bot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "HammerGPT/Hyper-Alpha-Arena": {
       "archived": false,
@@ -939,7 +982,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-03",
-      "score": 12.34,
+      "score": 12.35,
       "star_baseline_12m": {
         "date": "2026-11-04",
         "stars": 1198
@@ -948,7 +991,7 @@
         "date": "2026-11-04",
         "stars": 1198
       },
-      "stars": 1217,
+      "stars": 1219,
       "topics": [
         "ai-trading",
         "automated-trading",
@@ -959,7 +1002,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/HammerGPT/Hyper-Alpha-Arena",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Hithink-Tech-Org/Financial-API": {
       "archived": false,
@@ -967,13 +1010,13 @@
       "description": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 566,
+      "forks": 605,
       "full_name": "Hithink-Tech-Org/Financial-API",
       "id": 1263497845,
       "language": "HTML",
       "license": "MIT",
       "pushed_at": "2026-12-14",
-      "score": 20.02,
+      "score": 19.94,
       "star_baseline_12m": {
         "date": "2026-11-12",
         "stars": 4127
@@ -982,7 +1025,7 @@
         "date": "2026-11-12",
         "stars": 4127
       },
-      "stars": 6244,
+      "stars": 6588,
       "topics": [
         "a-share",
         "ai-agent",
@@ -996,7 +1039,7 @@
         "rest-api"
       ],
       "url": "https://github.com/Hithink-Tech-Org/Financial-API",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ICT-FinD-Lab/alphagen": {
       "archived": false,
@@ -1019,14 +1062,14 @@
         "date": "2026-11-11",
         "stars": 1295
       },
-      "stars": 1318,
+      "stars": 1319,
       "topics": [
         "quantitative-trading",
         "reinforcement-learning",
         "symbolic-regression"
       ],
       "url": "https://github.com/ICT-FinD-Lab/alphagen",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "JKorf/Binance.Net": {
       "archived": false,
@@ -1039,7 +1082,7 @@
       "id": 107303134,
       "language": "C#",
       "license": "MIT",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "score": 17.28,
       "star_baseline_12m": {
         "date": "2026-10-27",
@@ -1069,7 +1112,7 @@
         "tradeapi"
       ],
       "url": "https://github.com/JKorf/Binance.Net",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Jakeschincariol/day-trader-skill": {
       "archived": false,
@@ -1077,13 +1120,13 @@
       "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 2966,
+      "forks": 2979,
       "full_name": "Jakeschincariol/day-trader-skill",
       "id": 1427126014,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-10-20",
-      "score": 16.35,
+      "score": 16.36,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 6822
@@ -1092,7 +1135,7 @@
         "date": "2026-11-11",
         "stars": 6822
       },
-      "stars": 12255,
+      "stars": 12330,
       "topics": [
         "backtesting",
         "claude",
@@ -1101,7 +1144,7 @@
         "stock-market"
       ],
       "url": "https://github.com/Jakeschincariol/day-trader-skill",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "JerBouma/FinanceToolkit": {
       "archived": false,
@@ -1109,13 +1152,13 @@
       "description": "Transparent and Efficient Financial Analysis",
       "disabled": false,
       "discovery": "historical",
-      "forks": 665,
+      "forks": 666,
       "full_name": "JerBouma/FinanceToolkit",
       "id": 180137089,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-14",
-      "score": 19.84,
+      "score": 19.67,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 5469
@@ -1124,7 +1167,7 @@
         "date": "2026-10-27",
         "stars": 5469
       },
-      "stars": 5633,
+      "stars": 5635,
       "topics": [
         "algorithmic-trading",
         "equities",
@@ -1148,7 +1191,7 @@
         "valuation"
       ],
       "url": "https://github.com/JerBouma/FinanceToolkit",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "JessYanCoding/MVPArms": {
       "archived": false,
@@ -1195,7 +1238,7 @@
         "wiki-documentation"
       ],
       "url": "https://github.com/JessYanCoding/MVPArms",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "JoinQuant/jqdatasdk": {
       "archived": false,
@@ -1233,7 +1276,7 @@
         "stock-market-data"
       ],
       "url": "https://github.com/JoinQuant/jqdatasdk",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Jon-Becker/prediction-market-analysis": {
       "archived": false,
@@ -1241,13 +1284,13 @@
       "description": "A framework for collecting and analyzing prediction market data, including the largest publicly available dataset of Polymarket and Kalshi market and trade data.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 553,
+      "forks": 554,
       "full_name": "Jon-Becker/prediction-market-analysis",
       "id": 1102015506,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-10",
-      "score": 18.58,
+      "score": 18.41,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 3938
@@ -1256,7 +1299,7 @@
         "date": "2026-11-11",
         "stars": 3938
       },
-      "stars": 4010,
+      "stars": 4013,
       "topics": [
         "data",
         "data-science",
@@ -1267,7 +1310,7 @@
         "statistics"
       ],
       "url": "https://github.com/Jon-Becker/prediction-market-analysis",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "JustinGongjj/chan-structure-workstation": {
       "archived": false,
@@ -1281,7 +1324,7 @@
       "language": "JavaScript",
       "license": "NOASSERTION",
       "pushed_at": "2026-11-19",
-      "score": 11.39,
+      "score": 11.22,
       "star_baseline_12m": {
         "date": "2026-11-17",
         "stars": 344
@@ -1293,7 +1336,7 @@
       "stars": 527,
       "topics": [],
       "url": "https://github.com/JustinGongjj/chan-structure-workstation",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Kami958/WhoShitsonMyC": {
       "archived": false,
@@ -1301,13 +1344,13 @@
       "description": "磁盘空间变化对比轻量工具 | A lightweight disk space change comparison tool. ",
       "disabled": false,
       "discovery": "historical",
-      "forks": 58,
+      "forks": 59,
       "full_name": "Kami958/WhoShitsonMyC",
       "id": 1297568442,
       "language": "Python",
       "license": "GPL-3.0",
       "pushed_at": "2026-12-12",
-      "score": 17.3,
+      "score": 17.15,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1133
@@ -1316,10 +1359,10 @@
         "date": "2026-11-11",
         "stars": 1133
       },
-      "stars": 1581,
+      "stars": 1600,
       "topics": [],
       "url": "https://github.com/Kami958/WhoShitsonMyC",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "LLMQuant/quant-mind": {
       "archived": false,
@@ -1342,7 +1385,7 @@
         "date": "2026-11-11",
         "stars": 3131
       },
-      "stars": 3302,
+      "stars": 3305,
       "topics": [
         "agent",
         "context-engineering",
@@ -1356,7 +1399,7 @@
         "workflow"
       ],
       "url": "https://github.com/LLMQuant/quant-mind",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "LLMQuant/quant-wiki": {
       "archived": false,
@@ -1364,7 +1407,7 @@
       "description": "We are committed to the open-sourcing quantitative knowledge, aiming to bridge the information gap between the domestic and international quantitative finance industries. 我们致力于量化知识的开源与汉化，打破国内外量化金融行业信息差。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 358,
+      "forks": 357,
       "full_name": "LLMQuant/quant-wiki",
       "id": 909701196,
       "language": null,
@@ -1379,14 +1422,14 @@
         "date": "2026-11-11",
         "stars": 4444
       },
-      "stars": 4516,
+      "stars": 4519,
       "topics": [
         "quantitative-finance",
         "quantitative-trading",
         "wiki"
       ],
       "url": "https://github.com/LLMQuant/quant-wiki",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "LastAncientOne/Stock_Analysis_For_Quant": {
       "archived": false,
@@ -1432,7 +1475,7 @@
         "vba"
       ],
       "url": "https://github.com/LastAncientOne/Stock_Analysis_For_Quant",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Lee-xeo/Claude-Cage": {
       "archived": false,
@@ -1440,13 +1483,13 @@
       "description": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1362,
+      "forks": 1369,
       "full_name": "Lee-xeo/Claude-Cage",
       "id": 1440971520,
       "language": "Go",
       "license": "MIT",
-      "pushed_at": "2026-12-16",
-      "score": 21.29,
+      "pushed_at": "2026-12-17",
+      "score": 21.3,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2107
@@ -1455,10 +1498,10 @@
         "date": "2026-11-11",
         "stars": 2107
       },
-      "stars": 11801,
+      "stars": 11862,
       "topics": [],
       "url": "https://github.com/Lee-xeo/Claude-Cage",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Leo4815162342/dukascopy-node": {
       "archived": false,
@@ -1472,7 +1515,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "pushed_at": "2026-12-02",
-      "score": 14.89,
+      "score": 14.72,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 963
@@ -1505,7 +1548,7 @@
         "trading"
       ],
       "url": "https://github.com/Leo4815162342/dukascopy-node",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Lumiwealth/lumibot": {
       "archived": false,
@@ -1552,7 +1595,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/Lumiwealth/lumibot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Mathieu2301/TickWire": {
       "archived": false,
@@ -1566,7 +1609,7 @@
       "language": "TypeScript",
       "license": "ISC",
       "pushed_at": "2026-12-05",
-      "score": 18.49,
+      "score": 18.33,
       "star_baseline_12m": {
         "date": "2026-12-02",
         "stars": 5987
@@ -1575,7 +1618,7 @@
         "date": "2026-12-02",
         "stars": 5987
       },
-      "stars": 6166,
+      "stars": 6165,
       "topics": [
         "backtesting",
         "crypto",
@@ -1585,7 +1628,7 @@
         "typescript"
       ],
       "url": "https://github.com/Mathieu2301/TickWire",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "MemeCalculate/moyin-creator": {
       "archived": false,
@@ -1608,10 +1651,10 @@
         "date": "2026-11-11",
         "stars": 4837
       },
-      "stars": 4928,
+      "stars": 4931,
       "topics": [],
       "url": "https://github.com/MemeCalculate/moyin-creator",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Micro-sheep/efinance": {
       "archived": false,
@@ -1644,7 +1687,7 @@
         "stock"
       ],
       "url": "https://github.com/Micro-sheep/efinance",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Moonofweisheng/wot-design-uni": {
       "archived": false,
@@ -1679,7 +1722,7 @@
         "wot-design-uni"
       ],
       "url": "https://github.com/Moonofweisheng/wot-design-uni",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Nixtla/nixtla": {
       "archived": false,
@@ -1692,11 +1735,11 @@
       "id": 409653223,
       "language": "Jupyter Notebook",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-14",
-      "score": 19.27,
+      "pushed_at": "2026-12-16",
+      "score": 19.44,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 4062,
+      "stars": 4063,
       "topics": [
         "agent",
         "agentic-ai",
@@ -1715,7 +1758,7 @@
         "timegpt"
       ],
       "url": "https://github.com/Nixtla/nixtla",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "NoFxAiOS/nofx": {
       "archived": false,
@@ -1723,7 +1766,7 @@
       "description": "Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 3065,
+      "forks": 3066,
       "full_name": "NoFxAiOS/nofx",
       "id": 1084802670,
       "language": "Go",
@@ -1738,7 +1781,7 @@
         "date": "2026-10-27",
         "stars": 13159
       },
-      "stars": 13429,
+      "stars": 13434,
       "topics": [
         "agentictrading",
         "ai",
@@ -1759,7 +1802,7 @@
         "x402-agent"
       ],
       "url": "https://github.com/NoFxAiOS/nofx",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Nriver/Episode-ReName": {
       "archived": false,
@@ -1782,7 +1825,7 @@
         "date": "2026-11-11",
         "stars": 1493
       },
-      "stars": 1487,
+      "stars": 1485,
       "topics": [
         "automation",
         "command-line",
@@ -1800,7 +1843,7 @@
         "windows"
       ],
       "url": "https://github.com/Nriver/Episode-ReName",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Ocyss/boss-helper": {
       "archived": false,
@@ -1808,7 +1851,7 @@
       "description": "Boss直聘助手-优化UI去除广告,批量投递简历,高级筛选,GPT自动打招呼,多账号管理...",
       "disabled": false,
       "discovery": "historical",
-      "forks": 269,
+      "forks": 270,
       "full_name": "Ocyss/boss-helper",
       "id": 763058873,
       "language": "TypeScript",
@@ -1823,10 +1866,10 @@
         "date": "2026-11-11",
         "stars": 2524
       },
-      "stars": 2742,
+      "stars": 2743,
       "topics": [],
       "url": "https://github.com/Ocyss/boss-helper",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Open-Trader/opentrader": {
       "archived": false,
@@ -1849,7 +1892,7 @@
         "date": "2026-11-11",
         "stars": 2926
       },
-      "stars": 2983,
+      "stars": 2985,
       "topics": [
         "algotrading",
         "bot",
@@ -1865,7 +1908,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/Open-Trader/opentrader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "OpenByteInc/QuantDinger": {
       "archived": false,
@@ -1873,12 +1916,12 @@
       "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 2945,
+      "forks": 2948,
       "full_name": "OpenByteInc/QuantDinger",
       "id": 1124295269,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "score": 21.64,
       "star_baseline_12m": {
         "date": "2026-10-27",
@@ -1888,7 +1931,7 @@
         "date": "2026-10-27",
         "stars": 13146
       },
-      "stars": 14436,
+      "stars": 14458,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -1912,7 +1955,7 @@
         "technical-analysis"
       ],
       "url": "https://github.com/OpenByteInc/QuantDinger",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original": {
       "archived": false,
@@ -1938,7 +1981,7 @@
       "stars": 1655,
       "topics": [],
       "url": "https://github.com/PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "PacktPublishing/Python-for-Algorithmic-Trading-Cookbook": {
       "archived": false,
@@ -1946,7 +1989,7 @@
       "description": "Python for Algorithmic Trading Cookbook, published by Packt",
       "disabled": false,
       "discovery": "historical",
-      "forks": 362,
+      "forks": 363,
       "full_name": "PacktPublishing/Python-for-Algorithmic-Trading-Cookbook",
       "id": 649907135,
       "language": "Jupyter Notebook",
@@ -1964,7 +2007,7 @@
       "stars": 1264,
       "topics": [],
       "url": "https://github.com/PacktPublishing/Python-for-Algorithmic-Trading-Cookbook",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ProsusAI/finBERT": {
       "archived": false,
@@ -1972,7 +2015,7 @@
       "description": "Financial Sentiment Analysis with BERT",
       "disabled": false,
       "discovery": "historical",
-      "forks": 552,
+      "forks": 551,
       "full_name": "ProsusAI/finBERT",
       "id": 218500041,
       "language": "Jupyter Notebook",
@@ -1990,7 +2033,7 @@
       "stars": 2307,
       "topics": [],
       "url": "https://github.com/ProsusAI/finBERT",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "PyPatel/Options-Trading-Strategies-in-Python": {
       "archived": false,
@@ -2013,7 +2056,7 @@
         "date": "2026-11-11",
         "stars": 1102
       },
-      "stars": 1115,
+      "stars": 1116,
       "topics": [
         "indicators",
         "machine-learning",
@@ -2030,7 +2073,7 @@
         "technical-indicators"
       ],
       "url": "https://github.com/PyPatel/Options-Trading-Strategies-in-Python",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "PyPortfolio/PyPortfolioOpt": {
       "archived": false,
@@ -2053,7 +2096,7 @@
         "date": "2026-11-11",
         "stars": 6160
       },
-      "stars": 6235,
+      "stars": 6237,
       "topics": [
         "algorithmic-trading",
         "covariance",
@@ -2069,7 +2112,7 @@
         "quantitative-finance"
       ],
       "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "QuantConnect/Lean": {
       "archived": false,
@@ -2077,12 +2120,12 @@
       "description": "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)",
       "disabled": false,
       "discovery": "historical",
-      "forks": 5528,
+      "forks": 5531,
       "full_name": "QuantConnect/Lean",
       "id": 27251463,
       "language": "C#",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "score": 22.45,
       "star_baseline_12m": {
         "date": "2026-11-11",
@@ -2092,7 +2135,7 @@
         "date": "2026-11-11",
         "stars": 22481
       },
-      "stars": 23051,
+      "stars": 23059,
       "topics": [
         "algorithm",
         "algorithmic-trading-engine",
@@ -2111,7 +2154,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/QuantConnect/Lean",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "QuantaAlpha/QuantaAlpha": {
       "archived": false,
@@ -2119,7 +2162,7 @@
       "description": "QuantaAlpha transforms how you discover quantitative alpha factors by combining LLM intelligence with evolutionary strategies. Just describe your research direction, and watch as factors are automatically mined, evolved, and validated through self-evolving trajectories.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 323,
+      "forks": 325,
       "full_name": "QuantaAlpha/QuantaAlpha",
       "id": 1143925975,
       "language": "Python",
@@ -2128,7 +2171,7 @@
       "score": 12.95,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 1729,
+      "stars": 1730,
       "topics": [
         "code",
         "codeagent",
@@ -2137,7 +2180,7 @@
         "self-evolving"
       ],
       "url": "https://github.com/QuantaAlpha/QuantaAlpha",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Rockyzsu/stock": {
       "archived": false,
@@ -2160,14 +2203,14 @@
         "date": "2026-11-11",
         "stars": 9023
       },
-      "stars": 9239,
+      "stars": 9240,
       "topics": [
         "python",
         "quant",
         "stock"
       ],
       "url": "https://github.com/Rockyzsu/stock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "RomelTorres/alpha_vantage": {
       "archived": false,
@@ -2205,7 +2248,7 @@
         "stock"
       ],
       "url": "https://github.com/RomelTorres/alpha_vantage",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "RuoJi6/audit-skills": {
       "archived": false,
@@ -2228,10 +2271,10 @@
         "date": "2026-11-11",
         "stars": 1043
       },
-      "stars": 1062,
+      "stars": 1063,
       "topics": [],
       "url": "https://github.com/RuoJi6/audit-skills",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "SAOS-3624/dsh-see-now": {
       "archived": false,
@@ -2245,7 +2288,7 @@
       "language": "JavaScript",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-15",
-      "score": 16.59,
+      "score": 16.6,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 582
@@ -2254,7 +2297,7 @@
         "date": "2026-11-11",
         "stars": 582
       },
-      "stars": 866,
+      "stars": 872,
       "topics": [
         "ai-agent",
         "dsh",
@@ -2267,7 +2310,7 @@
         "vision"
       ],
       "url": "https://github.com/SAOS-3624/dsh-see-now",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ScottZt/jin-ce-zhi-suan": {
       "archived": false,
@@ -2293,7 +2336,7 @@
       "stars": 1468,
       "topics": [],
       "url": "https://github.com/ScottZt/jin-ce-zhi-suan",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ScottfreeLLC/AlphaPy": {
       "archived": false,
@@ -2340,7 +2383,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/ScottfreeLLC/AlphaPy",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "SleepingBag945/dddd": {
       "archived": false,
@@ -2366,7 +2409,7 @@
       "stars": 1950,
       "topics": [],
       "url": "https://github.com/SleepingBag945/dddd",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "StockSharp/StockSharp": {
       "archived": false,
@@ -2374,16 +2417,16 @@
       "description": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
       "disabled": false,
       "discovery": "historical",
-      "forks": 2332,
+      "forks": 2333,
       "full_name": "StockSharp/StockSharp",
       "id": 27703983,
       "language": "C#",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "score": 21.21,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 11263,
+      "stars": 11266,
       "topics": [
         "algorithmic-trading",
         "algorithmic-trading-engine",
@@ -2407,7 +2450,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/StockSharp/StockSharp",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Superalgos/Superalgos": {
       "archived": false,
@@ -2420,11 +2463,11 @@
       "id": 201978761,
       "language": "JavaScript",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-12",
-      "score": 19.4,
+      "pushed_at": "2026-12-16",
+      "score": 20.07,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 5852,
+      "stars": 5853,
       "topics": [
         "algorithmic-trading",
         "algotrading",
@@ -2448,7 +2491,7 @@
         "trading-systems"
       ],
       "url": "https://github.com/Superalgos/Superalgos",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "TA-Lib/ta-lib": {
       "archived": false,
@@ -2456,13 +2499,13 @@
       "description": "Technical analysis library: indicators and candlestick patterns, batch and streaming, native in C, Rust, Java, C#... and more",
       "disabled": false,
       "discovery": "historical",
-      "forks": 323,
+      "forks": 324,
       "full_name": "TA-Lib/ta-lib",
       "id": 66132152,
       "language": "C",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-15",
-      "score": 17.83,
+      "pushed_at": "2026-12-16",
+      "score": 18.0,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
       "stars": 1775,
@@ -2485,7 +2528,7 @@
         "technical-analysis"
       ],
       "url": "https://github.com/TA-Lib/ta-lib",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "TNT-Likely/PanWatch": {
       "archived": false,
@@ -2508,7 +2551,7 @@
         "date": "2026-11-11",
         "stars": 2445
       },
-      "stars": 2688,
+      "stars": 2690,
       "topics": [
         "a-share",
         "agent",
@@ -2532,7 +2575,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/TNT-Likely/PanWatch",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "TauricResearch/Trading-R1": {
       "archived": false,
@@ -2546,7 +2589,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-25",
-      "score": 13.18,
+      "score": 13.19,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 639
@@ -2555,7 +2598,7 @@
         "date": "2026-11-11",
         "stars": 639
       },
-      "stars": 833,
+      "stars": 834,
       "topics": [
         "agent",
         "finance",
@@ -2563,7 +2606,7 @@
         "llm"
       ],
       "url": "https://github.com/TauricResearch/Trading-R1",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "TauricResearch/TradingAgents": {
       "archived": false,
@@ -2571,13 +2614,13 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "disabled": false,
       "discovery": "historical",
-      "forks": 24168,
+      "forks": 24153,
       "full_name": "TauricResearch/TradingAgents",
       "id": 909213664,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-15",
-      "score": 25.41,
+      "score": 25.24,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 121964
@@ -2586,7 +2629,7 @@
         "date": "2026-11-11",
         "stars": 121964
       },
-      "stars": 126464,
+      "stars": 126527,
       "topics": [
         "agent",
         "finance",
@@ -2596,7 +2639,7 @@
         "trading"
       ],
       "url": "https://github.com/TauricResearch/TradingAgents",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "The-Swarm-Corporation/AutoHedge": {
       "archived": false,
@@ -2619,7 +2662,7 @@
         "date": "2026-11-11",
         "stars": 6676
       },
-      "stars": 6812,
+      "stars": 6814,
       "topics": [
         "ai",
         "blackrock",
@@ -2634,7 +2677,7 @@
         "trading"
       ],
       "url": "https://github.com/The-Swarm-Corporation/AutoHedge",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "TradeMaster-NTU/TradeMaster": {
       "archived": false,
@@ -2657,7 +2700,7 @@
         "date": "2026-11-11",
         "stars": 3126
       },
-      "stars": 3155,
+      "stars": 3157,
       "topics": [
         "finance",
         "fintech",
@@ -2672,7 +2715,7 @@
         "trading-platform"
       ],
       "url": "https://github.com/TradeMaster-NTU/TradeMaster",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "TraderAlice/OpenAlice": {
       "archived": false,
@@ -2695,10 +2738,10 @@
         "date": "2026-10-27",
         "stars": 7378
       },
-      "stars": 7553,
+      "stars": 7552,
       "topics": [],
       "url": "https://github.com/TraderAlice/OpenAlice",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "TreborNamor/strategy-workbench-ml": {
       "archived": false,
@@ -2712,7 +2755,7 @@
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-02",
-      "score": 14.89,
+      "score": 14.72,
       "star_baseline_12m": {
         "date": "2026-12-03",
         "stars": 1031
@@ -2737,7 +2780,7 @@
         "websocket"
       ],
       "url": "https://github.com/TreborNamor/strategy-workbench-ml",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "UFund-Me/Qbot": {
       "archived": false,
@@ -2760,7 +2803,7 @@
         "date": "2026-11-11",
         "stars": 18799
       },
-      "stars": 18931,
+      "stars": 18933,
       "topics": [
         "backtest",
         "bitcoin",
@@ -2781,7 +2824,7 @@
         "trademarks"
       ],
       "url": "https://github.com/UFund-Me/Qbot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ValueCell-ai/valuecell": {
       "archived": false,
@@ -2804,7 +2847,7 @@
         "date": "2026-11-11",
         "stars": 11054
       },
-      "stars": 11077,
+      "stars": 11079,
       "topics": [
         "agentic-ai",
         "agents",
@@ -2820,7 +2863,7 @@
         "stock-market"
       ],
       "url": "https://github.com/ValueCell-ai/valuecell",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "WeThinkIn/AIGC-Interview-Book": {
       "archived": false,
@@ -2828,13 +2871,13 @@
       "description": "【三年面试五年模拟】AIGC/LLM/AI Agent算法工程师面试资源平台。涵盖AIGC、LLM大模型、AI Agent、具身智能、传统深度学习、计算机视觉、自然语言处理、自动驾驶、机器学习、强化学习、大数据挖掘、世界模型、元宇宙、AGI等AI行业面试笔试干货经验与核心跨周期知识。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 509,
+      "forks": 511,
       "full_name": "WeThinkIn/AIGC-Interview-Book",
       "id": 704959035,
       "language": "Python",
       "license": "GPL-3.0",
       "pushed_at": "2026-12-14",
-      "score": 19.77,
+      "score": 19.61,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 5211
@@ -2843,7 +2886,7 @@
         "date": "2026-11-11",
         "stars": 5211
       },
-      "stars": 5431,
+      "stars": 5438,
       "topics": [
         "ai-agent",
         "aigc",
@@ -2861,7 +2904,7 @@
         "transformer"
       ],
       "url": "https://github.com/WeThinkIn/AIGC-Interview-Book",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "WeiYe-Jing/datax-web": {
       "archived": false,
@@ -2887,7 +2930,7 @@
       "stars": 6019,
       "topics": [],
       "url": "https://github.com/WeiYe-Jing/datax-web",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "WhiteBr1ck/agy-powertools": {
       "archived": false,
@@ -2895,13 +2938,13 @@
       "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
       "disabled": false,
       "discovery": "historical",
-      "forks": 371,
+      "forks": 376,
       "full_name": "WhiteBr1ck/agy-powertools",
       "id": 1460598165,
       "language": "JavaScript",
       "license": "MIT",
       "pushed_at": "2026-12-16",
-      "score": 20.29,
+      "score": 20.31,
       "star_baseline_12m": {
         "date": "2026-11-25",
         "stars": 563
@@ -2910,7 +2953,7 @@
         "date": "2026-11-25",
         "stars": 563
       },
-      "stars": 6663,
+      "stars": 6718,
       "topics": [
         "antigravity",
         "antigravity-plugin",
@@ -2919,7 +2962,7 @@
         "ui-enhancement"
       ],
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "XDTrees/dsh-xdpool": {
       "archived": false,
@@ -2932,8 +2975,8 @@
       "id": 1356951582,
       "language": "TypeScript",
       "license": "MIT",
-      "pushed_at": "2026-12-14",
-      "score": 16.27,
+      "pushed_at": "2026-12-17",
+      "score": 16.45,
       "star_baseline_12m": {
         "date": "2026-11-13",
         "stars": 503
@@ -2942,7 +2985,7 @@
         "date": "2026-11-13",
         "stars": 503
       },
-      "stars": 721,
+      "stars": 726,
       "topics": [
         "codebuddy",
         "deepseek-harness",
@@ -2955,7 +2998,7 @@
         "xdpool"
       ],
       "url": "https://github.com/XDTrees/dsh-xdpool",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "Yvictor/TradingGym": {
       "archived": false,
@@ -2978,7 +3021,7 @@
         "date": "2026-11-11",
         "stars": 1930
       },
-      "stars": 1935,
+      "stars": 1937,
       "topics": [
         "backtest",
         "backtesting-trading-strategies",
@@ -2992,7 +3035,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/Yvictor/TradingGym",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ZeroDeng01/sublinkPro": {
       "archived": false,
@@ -3000,12 +3043,12 @@
       "description": "✨ 现代化代理订阅管理平台 | 智能分类 · 专业测速 · 链式中转 · 流量监控 · TG管理 · JS扩展 | Go+React 全新UI 🌍 Modern Proxy Subscription Manager | Smart Tags · Speed Test · Relays · Monitor · TG Bot · JS Scripts",
       "disabled": false,
       "discovery": "historical",
-      "forks": 267,
+      "forks": 271,
       "full_name": "ZeroDeng01/sublinkPro",
       "id": 1084686330,
       "language": "Go",
       "license": "MIT",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 18.14,
       "star_baseline_12m": {
         "date": "2026-11-11",
@@ -3015,10 +3058,10 @@
         "date": "2026-11-11",
         "stars": 1749
       },
-      "stars": 1925,
+      "stars": 1932,
       "topics": [],
       "url": "https://github.com/ZeroDeng01/sublinkPro",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ZhuLinsen/alphasift": {
       "archived": false,
@@ -3041,7 +3084,7 @@
         "date": "2026-11-22",
         "stars": 503
       },
-      "stars": 769,
+      "stars": 771,
       "topics": [
         "a-shares",
         "agent-skill",
@@ -3065,7 +3108,7 @@
         "yfinance"
       ],
       "url": "https://github.com/ZhuLinsen/alphasift",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ZhuLinsen/daily_stock_analysis": {
       "archived": false,
@@ -3073,13 +3116,13 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 60056,
+      "forks": 60069,
       "full_name": "ZhuLinsen/daily_stock_analysis",
       "id": 1131513930,
       "language": "Python",
       "license": "MIT",
-      "pushed_at": "2026-12-13",
-      "score": 24.22,
+      "pushed_at": "2026-12-17",
+      "score": 24.56,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 69704
@@ -3088,7 +3131,7 @@
         "date": "2026-11-11",
         "stars": 69704
       },
-      "stars": 77406,
+      "stars": 77455,
       "topics": [
         "a-stock",
         "ai-agent",
@@ -3099,7 +3142,7 @@
         "quantitative-trading"
       ],
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "abc123info/BlueTeamTools": {
       "archived": false,
@@ -3125,7 +3168,7 @@
       "stars": 1921,
       "topics": [],
       "url": "https://github.com/abc123info/BlueTeamTools",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "achannarasappa/ticker": {
       "archived": false,
@@ -3169,7 +3212,7 @@
         "tui"
       ],
       "url": "https://github.com/achannarasappa/ticker",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "agiprolabs/claude-trading-skills": {
       "archived": false,
@@ -3192,10 +3235,10 @@
         "date": "2026-09-02",
         "stars": 333
       },
-      "stars": 648,
+      "stars": 649,
       "topics": [],
       "url": "https://github.com/agiprolabs/claude-trading-skills",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "akfamily/akquant": {
       "archived": false,
@@ -3209,7 +3252,7 @@
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-16",
-      "score": 18.73,
+      "score": 18.74,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 2466
@@ -3218,7 +3261,7 @@
         "date": "2026-10-27",
         "stars": 2466
       },
-      "stars": 2711,
+      "stars": 2714,
       "topics": [
         "akshare",
         "backtest",
@@ -3226,7 +3269,7 @@
         "quant"
       ],
       "url": "https://github.com/akfamily/akquant",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "akfamily/akshare": {
       "archived": false,
@@ -3234,7 +3277,7 @@
       "description": "AKShare is an elegant and simple financial data interface library for Python, built for human beings! 开源财经数据接口库",
       "disabled": false,
       "discovery": "historical",
-      "forks": 3620,
+      "forks": 3621,
       "full_name": "akfamily/akshare",
       "id": 212037775,
       "language": "Python",
@@ -3249,7 +3292,7 @@
         "date": "2026-11-11",
         "stars": 23292
       },
-      "stars": 23743,
+      "stars": 23750,
       "topics": [
         "academic",
         "akshare",
@@ -3273,7 +3316,7 @@
         "stock"
       ],
       "url": "https://github.com/akfamily/akshare",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "akfamily/aktools": {
       "archived": false,
@@ -3286,7 +3329,7 @@
       "id": 228558704,
       "language": "Python",
       "license": "MIT",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "score": 17.82,
       "star_baseline_12m": {
         "date": "2026-10-30",
@@ -3296,7 +3339,7 @@
         "date": "2026-10-30",
         "stars": 1503
       },
-      "stars": 1604,
+      "stars": 1605,
       "topics": [
         "ai-agent",
         "akshare",
@@ -3313,7 +3356,7 @@
         "stock-market"
       ],
       "url": "https://github.com/akfamily/aktools",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "alibaba/GaiaX": {
       "archived": false,
@@ -3350,7 +3393,7 @@
         "swift"
       ],
       "url": "https://github.com/alibaba/GaiaX",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "alirezarezvani/claude-skills": {
       "archived": false,
@@ -3358,13 +3401,13 @@
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 4275,
+      "forks": 4265,
       "full_name": "alirezarezvani/claude-skills",
       "id": 1079084637,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-05",
-      "score": 21.15,
+      "score": 20.99,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 29625
@@ -3373,7 +3416,7 @@
         "date": "2026-11-11",
         "stars": 29625
       },
-      "stars": 31339,
+      "stars": 31361,
       "topics": [
         "agent-plugins",
         "agent-skills",
@@ -3397,7 +3440,7 @@
         "prompt-engineering"
       ],
       "url": "https://github.com/alirezarezvani/claude-skills",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "alpacahq/alpaca-mcp-server": {
       "archived": false,
@@ -3405,13 +3448,13 @@
       "description": "Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs",
       "disabled": false,
       "discovery": "historical",
-      "forks": 391,
+      "forks": 390,
       "full_name": "alpacahq/alpaca-mcp-server",
       "id": 995562554,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-11-24",
-      "score": 13.79,
+      "score": 13.63,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1075
@@ -3420,7 +3463,7 @@
         "date": "2026-11-11",
         "stars": 1075
       },
-      "stars": 1181,
+      "stars": 1184,
       "topics": [
         "ai-trading",
         "algorithmic-trading",
@@ -3434,7 +3477,7 @@
         "trading-api"
       ],
       "url": "https://github.com/alpacahq/alpaca-mcp-server",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "alpacahq/alpaca-py": {
       "archived": false,
@@ -3448,7 +3491,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-16",
-      "score": 17.85,
+      "score": 17.86,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1592
@@ -3457,7 +3500,7 @@
         "date": "2026-11-11",
         "stars": 1592
       },
-      "stars": 1634,
+      "stars": 1635,
       "topics": [
         "algorithmic-trading",
         "algotrading",
@@ -3476,7 +3519,7 @@
         "trading"
       ],
       "url": "https://github.com/alpacahq/alpaca-py",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "alvarobartt/investpy": {
       "archived": false,
@@ -3510,7 +3553,7 @@
         "investing-python"
       ],
       "url": "https://github.com/alvarobartt/investpy",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "appspa/app-space": {
       "archived": false,
@@ -3549,7 +3592,7 @@
         "sdk"
       ],
       "url": "https://github.com/appspa/app-space",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "arrobalytics/django-ledger": {
       "archived": false,
@@ -3563,7 +3606,7 @@
       "language": "Python",
       "license": "GPL-3.0",
       "pushed_at": "2026-12-07",
-      "score": 16.25,
+      "score": 16.09,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 1393
@@ -3591,7 +3634,7 @@
         "quickbooks"
       ],
       "url": "https://github.com/arrobalytics/django-ledger",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "asavinov/intelligent-trading-bot": {
       "archived": false,
@@ -3605,7 +3648,7 @@
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-06",
-      "score": 16.63,
+      "score": 16.46,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1897
@@ -3614,7 +3657,7 @@
         "date": "2026-11-11",
         "stars": 1897
       },
-      "stars": 1915,
+      "stars": 1916,
       "topics": [
         "algorithmic-trading",
         "artificial-intelligence",
@@ -3628,7 +3671,7 @@
         "trading-bots"
       ],
       "url": "https://github.com/asavinov/intelligent-trading-bot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "atilaahmettaner/tradingmcp": {
       "archived": false,
@@ -3642,7 +3685,7 @@
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-06",
-      "score": 18.43,
+      "score": 18.27,
       "star_baseline_12m": {
         "date": "2026-12-02",
         "stars": 5360
@@ -3651,7 +3694,7 @@
         "date": "2026-12-02",
         "stars": 5360
       },
-      "stars": 5414,
+      "stars": 5415,
       "topics": [
         "claude-desktop",
         "cryptocurrency",
@@ -3666,7 +3709,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/atilaahmettaner/tradingmcp",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "austin-starks/NextTrade": {
       "archived": false,
@@ -3704,7 +3747,7 @@
         "ui"
       ],
       "url": "https://github.com/austin-starks/NextTrade",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "avhz/RustQuant": {
       "archived": false,
@@ -3712,7 +3755,7 @@
       "description": "Rust library for quantitative finance.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 221,
+      "forks": 222,
       "full_name": "avhz/RustQuant",
       "id": 531026987,
       "language": "Rust",
@@ -3727,7 +3770,7 @@
         "date": "2026-10-04",
         "stars": 1822
       },
-      "stars": 1858,
+      "stars": 1859,
       "topics": [
         "finance",
         "machine-learning",
@@ -3744,7 +3787,7 @@
         "trading"
       ],
       "url": "https://github.com/avhz/RustQuant",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "barter-rs/barter-rs": {
       "archived": false,
@@ -3761,7 +3804,7 @@
       "score": 13.52,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 2401,
+      "stars": 2403,
       "topics": [
         "algo-trading",
         "algorithmic-trading",
@@ -3785,7 +3828,7 @@
         "trading-systems"
       ],
       "url": "https://github.com/barter-rs/barter-rs",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "bbfamily/abu": {
       "archived": false,
@@ -3808,7 +3851,7 @@
         "date": "2026-11-11",
         "stars": 19164
       },
-      "stars": 19408,
+      "stars": 19411,
       "topics": [
         "algorithmic-trading",
         "bitcoin",
@@ -3823,7 +3866,7 @@
         "trading"
       ],
       "url": "https://github.com/bbfamily/abu",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "beizhu-1209/AIHelms": {
       "archived": false,
@@ -3870,7 +3913,7 @@
         "vue3"
       ],
       "url": "https://github.com/beizhu-1209/AIHelms",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "bennycode/trading-signals": {
       "archived": false,
@@ -3917,7 +3960,7 @@
         "typescript"
       ],
       "url": "https://github.com/bennycode/trading-signals",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "berndruecker/flowing-retail": {
       "archived": false,
@@ -3925,7 +3968,7 @@
       "description": "Sample application demonstrating an order fulfillment system decomposed into multiple independant components (e.g. microservices). Showing concrete implementation alternatives using e.g. Java, Spring Boot, Apache Kafka, Camunda, Zeebe, ...",
       "disabled": false,
       "discovery": "historical",
-      "forks": 470,
+      "forks": 469,
       "full_name": "berndruecker/flowing-retail",
       "id": 103392636,
       "language": "Java",
@@ -3943,7 +3986,7 @@
       "stars": 1330,
       "topics": [],
       "url": "https://github.com/berndruecker/flowing-retail",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "bex-co/beancount-io": {
       "archived": false,
@@ -3951,13 +3994,13 @@
       "description": "💰 Double-entry bookkeeping made easy — plain-text accounting for humans and AI agents. Polished iOS & Android app built with React Native + Expo.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 107,
+      "forks": 108,
       "full_name": "bex-co/beancount-io",
       "id": 300529232,
       "language": "TypeScript",
       "license": "MIT",
       "pushed_at": "2026-12-16",
-      "score": 17.64,
+      "score": 17.63,
       "star_baseline_12m": {
         "date": "2026-11-17",
         "stars": 653
@@ -3966,7 +4009,7 @@
         "date": "2026-11-17",
         "stars": 653
       },
-      "stars": 1441,
+      "stars": 1440,
       "topics": [
         "accounting",
         "android",
@@ -3987,7 +4030,7 @@
         "typescript"
       ],
       "url": "https://github.com/bex-co/beancount-io",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "binance/binance-connector-python": {
       "archived": false,
@@ -4022,7 +4065,7 @@
         "trading"
       ],
       "url": "https://github.com/binance/binance-connector-python",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "binance/binance-futures-connector-python": {
       "archived": false,
@@ -4058,7 +4101,7 @@
         "trading"
       ],
       "url": "https://github.com/binance/binance-futures-connector-python",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "blankly-finance/blankly": {
       "archived": false,
@@ -4081,7 +4124,7 @@
         "date": "2026-11-11",
         "stars": 2487
       },
-      "stars": 2488,
+      "stars": 2489,
       "topics": [
         "algotrading",
         "binance",
@@ -4102,7 +4145,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/blankly-finance/blankly",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "bmoscon/cryptofeed": {
       "archived": false,
@@ -4110,13 +4153,13 @@
       "description": "Cryptocurrency Exchange Websocket Data Feed Handler",
       "disabled": false,
       "discovery": "historical",
-      "forks": 819,
+      "forks": 820,
       "full_name": "bmoscon/cryptofeed",
       "id": 114459569,
       "language": "Python",
       "license": "NOASSERTION",
       "pushed_at": "2026-12-14",
-      "score": 18.8,
+      "score": 18.63,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 3020
@@ -4125,7 +4168,7 @@
         "date": "2026-11-11",
         "stars": 3020
       },
-      "stars": 3098,
+      "stars": 3102,
       "topics": [
         "asyncio",
         "binance",
@@ -4148,7 +4191,7 @@
         "websockets"
       ],
       "url": "https://github.com/bmoscon/cryptofeed",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "bojieli/ai-infra-book": {
       "archived": false,
@@ -4156,13 +4199,13 @@
       "description": "《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验",
       "disabled": false,
       "discovery": "historical",
-      "forks": 750,
+      "forks": 751,
       "full_name": "bojieli/ai-infra-book",
       "id": 1342935078,
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-04",
-      "score": 18.95,
+      "score": 18.79,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 7482
@@ -4171,7 +4214,7 @@
         "date": "2026-11-11",
         "stars": 7482
       },
-      "stars": 8841,
+      "stars": 8863,
       "topics": [
         "accelerator",
         "ai-infra",
@@ -4190,7 +4233,7 @@
         "performance-engineering"
       ],
       "url": "https://github.com/bojieli/ai-infra-book",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "bwjoke/BTC-Trading-Since-2020": {
       "archived": false,
@@ -4198,7 +4241,7 @@
       "description": "Public BTC trading context since 2020.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 363,
+      "forks": 365,
       "full_name": "bwjoke/BTC-Trading-Since-2020",
       "id": 1213797717,
       "language": null,
@@ -4213,7 +4256,7 @@
         "date": "2026-11-11",
         "stars": 1225
       },
-      "stars": 1229,
+      "stars": 1230,
       "topics": [
         "bitcoin",
         "bitmex",
@@ -4223,7 +4266,7 @@
         "trading"
       ],
       "url": "https://github.com/bwjoke/BTC-Trading-Since-2020",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "c9s/bbgo": {
       "archived": false,
@@ -4256,7 +4299,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/c9s/bbgo",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ccxt/binance-trade-bot": {
       "archived": false,
@@ -4279,10 +4322,10 @@
         "date": "2026-11-11",
         "stars": 8819
       },
-      "stars": 8849,
+      "stars": 8848,
       "topics": [],
       "url": "https://github.com/ccxt/binance-trade-bot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ccxt/ccxt": {
       "archived": false,
@@ -4290,7 +4333,7 @@
       "description": "A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust",
       "disabled": false,
       "discovery": "historical",
-      "forks": 9054,
+      "forks": 9057,
       "full_name": "ccxt/ccxt",
       "id": 91253698,
       "language": "Python",
@@ -4299,7 +4342,7 @@
       "score": 23.62,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 45235,
+      "stars": 45247,
       "topics": [
         "altcoin",
         "api",
@@ -4322,7 +4365,7 @@
         "trading"
       ],
       "url": "https://github.com/ccxt/ccxt",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ccxt/node-binance-api": {
       "archived": false,
@@ -4330,7 +4373,7 @@
       "description": "Node Binance API is an asynchronous node.js library for the Binance API designed to be easy to use.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 755,
+      "forks": 754,
       "full_name": "ccxt/node-binance-api",
       "id": 105945813,
       "language": "TypeScript",
@@ -4345,7 +4388,7 @@
         "date": "2026-11-11",
         "stars": 1673
       },
-      "stars": 1671,
+      "stars": 1670,
       "topics": [
         "algorithmic-trading",
         "binance",
@@ -4359,7 +4402,7 @@
         "typescript"
       ],
       "url": "https://github.com/ccxt/node-binance-api",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "chaitin/PandaWiki": {
       "archived": false,
@@ -4382,7 +4425,7 @@
         "date": "2026-11-11",
         "stars": 10496
       },
-      "stars": 10677,
+      "stars": 10675,
       "topics": [
         "ai",
         "docs",
@@ -4395,7 +4438,7 @@
         "wiki"
       ],
       "url": "https://github.com/chaitin/PandaWiki",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "chen-zeong/DTV": {
       "archived": false,
@@ -4403,13 +4446,13 @@
       "description": "抖音、b站、斗鱼、虎牙跨平台轻量化桌面客户端",
       "disabled": false,
       "discovery": "historical",
-      "forks": 102,
+      "forks": 103,
       "full_name": "chen-zeong/DTV",
       "id": 1024932004,
       "language": "TypeScript",
       "license": null,
       "pushed_at": "2026-11-26",
-      "score": 15.14,
+      "score": 14.97,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2044
@@ -4418,7 +4461,7 @@
         "date": "2026-11-11",
         "stars": 2044
       },
-      "stars": 2123,
+      "stars": 2122,
       "topics": [
         "bilibili",
         "bilibili-live",
@@ -4431,7 +4474,7 @@
         "xgplayer"
       ],
       "url": "https://github.com/chen-zeong/DTV",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "chenzifan1995/gnn-credit-fraud-networks": {
       "archived": false,
@@ -4457,7 +4500,7 @@
       "stars": 1004,
       "topics": [],
       "url": "https://github.com/chenzifan1995/gnn-credit-fraud-networks",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "chrisleekr/binance-trading-bot": {
       "archived": false,
@@ -4465,13 +4508,13 @@
       "description": "Automated Binance trading bot with pluggable strategies, historical backtesting, a live dashboard, and connect an AI agent over MCP",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1168,
+      "forks": 1169,
       "full_name": "chrisleekr/binance-trading-bot",
       "id": 286488508,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-15",
-      "score": 20.01,
+      "pushed_at": "2026-12-17",
+      "score": 20.0,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 5592
@@ -4480,7 +4523,7 @@
         "date": "2026-10-27",
         "stars": 5592
       },
-      "stars": 5639,
+      "stars": 5638,
       "topics": [
         "binance",
         "binance-api",
@@ -4496,7 +4539,7 @@
         "traidingview"
       ],
       "url": "https://github.com/chrisleekr/binance-trading-bot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "cinar/indicator": {
       "archived": false,
@@ -4510,7 +4553,7 @@
       "language": "Go",
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-15",
-      "score": 18.0,
+      "score": 17.83,
       "star_baseline_12m": {
         "date": "2026-11-09",
         "stars": 1917
@@ -4535,7 +4578,7 @@
         "technical-analysis-library"
       ],
       "url": "https://github.com/cinar/indicator",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "cli117/antigravity-hakimi": {
       "archived": false,
@@ -4543,13 +4586,13 @@
       "description": "macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适配（钥匙串多账号冷切/Finder 右键定位/代码块一键运行/自定义图标与代理）、双源自动升级、模型额度与实时 Token 监控、全量汉化（零改动官方 Antigravity.app）",
       "disabled": false,
       "discovery": "historical",
-      "forks": 105,
+      "forks": 106,
       "full_name": "cli117/antigravity-hakimi",
       "id": 1458010524,
       "language": "JavaScript",
       "license": null,
       "pushed_at": "2026-12-16",
-      "score": 16.84,
+      "score": 16.86,
       "star_baseline_12m": {
         "date": "2026-12-09",
         "stars": 700
@@ -4558,10 +4601,10 @@
         "date": "2026-12-09",
         "stars": 700
       },
-      "stars": 913,
+      "stars": 919,
       "topics": [],
       "url": "https://github.com/cli117/antigravity-hakimi",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "cmliu/WorkerVless2sub": {
       "archived": false,
@@ -4569,7 +4612,7 @@
       "description": "自动化批量替换生成优选线路 VMess / VLESS / Trojan 节点的 优选订阅生成器",
       "disabled": false,
       "discovery": "historical",
-      "forks": 7623,
+      "forks": 7622,
       "full_name": "cmliu/WorkerVless2sub",
       "id": 735564629,
       "language": "JavaScript",
@@ -4584,10 +4627,10 @@
         "date": "2026-11-11",
         "stars": 6317
       },
-      "stars": 6376,
+      "stars": 6377,
       "topics": [],
       "url": "https://github.com/cmliu/WorkerVless2sub",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "codercup/unibest": {
       "archived": false,
@@ -4619,7 +4662,7 @@
         "vue3"
       ],
       "url": "https://github.com/codercup/unibest",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "coding-kitties/investing-algorithm-framework": {
       "archived": false,
@@ -4633,7 +4676,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-15",
-      "score": 18.45,
+      "score": 18.28,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 2195
@@ -4660,7 +4703,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/coding-kitties/investing-algorithm-framework",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "continew-org/continew-admin": {
       "archived": false,
@@ -4673,8 +4716,8 @@
       "id": 575913453,
       "language": "Java",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-15",
-      "score": 18.36,
+      "pushed_at": "2026-12-17",
+      "score": 18.37,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2163
@@ -4683,7 +4726,7 @@
         "date": "2026-11-11",
         "stars": 2163
       },
-      "stars": 2193,
+      "stars": 2195,
       "topics": [
         "admin-dashboard",
         "admin-template",
@@ -4702,7 +4745,7 @@
         "vite"
       ],
       "url": "https://github.com/continew-org/continew-admin",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "cryptocj520/crypto-trading-open": {
       "archived": false,
@@ -4710,7 +4753,7 @@
       "description": "crypto-trading-open",
       "disabled": false,
       "discovery": "historical",
-      "forks": 871,
+      "forks": 869,
       "full_name": "cryptocj520/crypto-trading-open",
       "id": 1094205948,
       "language": "Python",
@@ -4728,7 +4771,7 @@
       "stars": 1709,
       "topics": [],
       "url": "https://github.com/cryptocj520/crypto-trading-open",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ctpbee/ctpbee": {
       "archived": false,
@@ -4745,7 +4788,7 @@
       "score": 14.05,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 1027,
+      "stars": 1028,
       "topics": [
         "ctp",
         "ctpbee",
@@ -4753,7 +4796,7 @@
         "quant"
       ],
       "url": "https://github.com/ctpbee/ctpbee",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ctubio/Krypto-trading-bot": {
       "archived": false,
@@ -4800,7 +4843,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/ctubio/Krypto-trading-bot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "cuemacro/finmarketpy": {
       "archived": false,
@@ -4823,14 +4866,14 @@
         "date": "2026-11-11",
         "stars": 3825
       },
-      "stars": 3831,
+      "stars": 3832,
       "topics": [
         "backtesting-trading-strategies",
         "python",
         "trading-strategies"
       ],
       "url": "https://github.com/cuemacro/finmarketpy",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "cvxgrp/cvxportfolio": {
       "archived": false,
@@ -4866,7 +4909,7 @@
         "time-series"
       ],
       "url": "https://github.com/cvxgrp/cvxportfolio",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "cybergeekgyan/Quant-Developers-Resources": {
       "archived": false,
@@ -4889,7 +4932,7 @@
         "date": "2026-09-19",
         "stars": 3942
       },
-      "stars": 4280,
+      "stars": 4284,
       "topics": [
         "algorithmic-trading",
         "hedgefund",
@@ -4901,7 +4944,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/cybergeekgyan/Quant-Developers-Resources",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "daniulive/SmarterStreaming": {
       "archived": false,
@@ -4947,7 +4990,7 @@
         "windows-rtmp"
       ],
       "url": "https://github.com/daniulive/SmarterStreaming",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "datawhalechina/whale-quant": {
       "archived": false,
@@ -4961,7 +5004,7 @@
       "language": "Jupyter Notebook",
       "license": null,
       "pushed_at": "2026-11-22",
-      "score": 14.91,
+      "score": 14.75,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2933
@@ -4970,10 +5013,10 @@
         "date": "2026-11-11",
         "stars": 2933
       },
-      "stars": 3005,
+      "stars": 3006,
       "topics": [],
       "url": "https://github.com/datawhalechina/whale-quant",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "dcajasn/Riskfolio-Lib": {
       "archived": false,
@@ -4981,7 +5024,7 @@
       "description": "Portfolio Optimization in Python",
       "disabled": false,
       "discovery": "historical",
-      "forks": 751,
+      "forks": 752,
       "full_name": "dcajasn/Riskfolio-Lib",
       "id": 244460835,
       "language": "C++",
@@ -4996,7 +5039,7 @@
         "date": "2026-11-11",
         "stars": 4602
       },
-      "stars": 4665,
+      "stars": 4667,
       "topics": [
         "asset-allocation",
         "convex-optimization",
@@ -5020,7 +5063,7 @@
         "trading"
       ],
       "url": "https://github.com/dcajasn/Riskfolio-Lib",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "donknap/dpanel": {
       "archived": false,
@@ -5043,7 +5086,7 @@
         "date": "2026-11-11",
         "stars": 4168
       },
-      "stars": 4207,
+      "stars": 4208,
       "topics": [
         "1panel",
         "1panel-appstore",
@@ -5064,7 +5107,7 @@
         "react"
       ],
       "url": "https://github.com/donknap/dpanel",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "dou-jiang/codex-console": {
       "archived": false,
@@ -5072,13 +5115,13 @@
       "description": "codex-console 是一个集成化控制台项目，支持任务管理、批量处理、数据导出、自动上传、日志查看与打包支持。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 953,
+      "forks": 951,
       "full_name": "dou-jiang/codex-console",
       "id": 1188049269,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-08-06",
-      "score": 13.37,
+      "score": 13.38,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2214
@@ -5087,10 +5130,10 @@
         "date": "2026-11-11",
         "stars": 2214
       },
-      "stars": 2205,
+      "stars": 2206,
       "topics": [],
       "url": "https://github.com/dou-jiang/codex-console",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "dromara/orion-visor": {
       "archived": false,
@@ -5135,7 +5178,7 @@
         "xterm"
       ],
       "url": "https://github.com/dromara/orion-visor",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "dylanpersonguy/OpenCharts": {
       "archived": false,
@@ -5149,7 +5192,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "pushed_at": "2026-12-13",
-      "score": 15.33,
+      "score": 15.17,
       "star_baseline_12m": {
         "date": "2026-11-20",
         "stars": 306
@@ -5158,7 +5201,7 @@
         "date": "2026-11-20",
         "stars": 306
       },
-      "stars": 510,
+      "stars": 511,
       "topics": [
         "algorithmic-trading",
         "candlestick-chart",
@@ -5182,7 +5225,7 @@
         "websocket"
       ],
       "url": "https://github.com/dylanpersonguy/OpenCharts",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "edtechre/pybroker": {
       "archived": false,
@@ -5196,7 +5239,7 @@
       "language": "Python",
       "license": "NOASSERTION",
       "pushed_at": "2026-12-14",
-      "score": 19.12,
+      "score": 18.96,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 3662
@@ -5205,7 +5248,7 @@
         "date": "2026-10-27",
         "stars": 3662
       },
-      "stars": 3737,
+      "stars": 3739,
       "topics": [
         "ai",
         "algorithmic-trading",
@@ -5226,7 +5269,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/edtechre/pybroker",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "enarjord/passivbot": {
       "archived": false,
@@ -5239,7 +5282,7 @@
       "id": 320566331,
       "language": "Python",
       "license": "Unlicense",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-17",
       "score": 18.38,
       "star_baseline_12m": {
         "date": "2026-10-27",
@@ -5249,7 +5292,7 @@
         "date": "2026-10-27",
         "stars": 2147
       },
-      "stars": 2211,
+      "stars": 2212,
       "topics": [
         "algorithmic-trading",
         "binance",
@@ -5263,7 +5306,7 @@
         "trading"
       ],
       "url": "https://github.com/enarjord/passivbot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "enzoampil/fastquant": {
       "archived": false,
@@ -5277,7 +5320,7 @@
       "language": "Jupyter Notebook",
       "license": "MIT",
       "pushed_at": "2026-12-12",
-      "score": 17.49,
+      "score": 17.32,
       "star_baseline_12m": {
         "date": "2026-12-13",
         "stars": 1766
@@ -5299,7 +5342,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/enzoampil/fastquant",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "evan-kolberg/prediction-market-backtesting": {
       "archived": false,
@@ -5322,7 +5365,7 @@
         "date": "2026-11-11",
         "stars": 1267
       },
-      "stars": 1316,
+      "stars": 1317,
       "topics": [
         "algotrading",
         "backtesting",
@@ -5332,7 +5375,7 @@
         "polymarket"
       ],
       "url": "https://github.com/evan-kolberg/prediction-market-backtesting",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "fabston/TradingView-Webhook-Bot": {
       "archived": false,
@@ -5340,13 +5383,13 @@
       "description": "📊 Send TradingView alerts to Telegram, Discord, Slack, Twitter and Email. ",
       "disabled": false,
       "discovery": "historical",
-      "forks": 514,
+      "forks": 511,
       "full_name": "fabston/TradingView-Webhook-Bot",
       "id": 257615431,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-01",
-      "score": 15.81,
+      "score": 15.64,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1901
@@ -5355,7 +5398,7 @@
         "date": "2026-11-11",
         "stars": 1901
       },
-      "stars": 1929,
+      "stars": 1930,
       "topics": [
         "bitcoin",
         "bot",
@@ -5375,7 +5418,7 @@
         "webhooks-json"
       ],
       "url": "https://github.com/fabston/TradingView-Webhook-Bot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "facioquo/stock-indicators-dotnet": {
       "archived": false,
@@ -5398,7 +5441,7 @@
         "date": "2026-10-27",
         "stars": 1249
       },
-      "stars": 1265,
+      "stars": 1266,
       "topics": [
         "algorithmic-trading",
         "backtesting",
@@ -5419,7 +5462,7 @@
         "technical-indicators"
       ],
       "url": "https://github.com/facioquo/stock-indicators-dotnet",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "fasiondog/hikyuu": {
       "archived": false,
@@ -5427,13 +5470,13 @@
       "description": "An open-source, high-performance quantitative trading framework in C++/Python focused on strategy analysis and backtesting Trading model R&D · Ultra-fast engine · Efficient backtesting",
       "disabled": false,
       "discovery": "historical",
-      "forks": 891,
+      "forks": 895,
       "full_name": "fasiondog/hikyuu",
       "id": 5103141,
       "language": "C++",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-11",
-      "score": 18.67,
+      "pushed_at": "2026-12-16",
+      "score": 19.34,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 3631
@@ -5442,7 +5485,7 @@
         "date": "2026-10-27",
         "stars": 3631
       },
-      "stars": 3832,
+      "stars": 3845,
       "topics": [
         "algorithms-trading",
         "backtesting",
@@ -5455,7 +5498,7 @@
         "vestment"
       ],
       "url": "https://github.com/fasiondog/hikyuu",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "fmzquant/strategies": {
       "archived": false,
@@ -5478,10 +5521,10 @@
         "date": "2026-11-11",
         "stars": 6048
       },
-      "stars": 6090,
+      "stars": 6091,
       "topics": [],
       "url": "https://github.com/fmzquant/strategies",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "frankiejun/serv00-play": {
       "archived": false,
@@ -5507,7 +5550,7 @@
       "stars": 2116,
       "topics": [],
       "url": "https://github.com/frankiejun/serv00-play",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "freelawproject/courtlistener": {
       "archived": false,
@@ -5520,7 +5563,7 @@
       "id": 22257580,
       "language": "Python",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 17.16,
       "star_baseline_12m": {
         "date": "2026-11-11",
@@ -5538,7 +5581,7 @@
         "legaltech"
       ],
       "url": "https://github.com/freelawproject/courtlistener",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "freqtrade/freqtrade": {
       "archived": false,
@@ -5546,16 +5589,16 @@
       "description": "Free, open source crypto trading bot",
       "disabled": false,
       "discovery": "historical",
-      "forks": 11939,
+      "forks": 11949,
       "full_name": "freqtrade/freqtrade",
       "id": 91629816,
       "language": "Python",
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 24.05,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 57984,
+      "stars": 58015,
       "topics": [
         "algorithmic-trading",
         "bitcoin",
@@ -5568,7 +5611,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/freqtrade/freqtrade",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "freqtrade/freqtrade-strategies": {
       "archived": false,
@@ -5576,7 +5619,7 @@
       "description": "Free trading strategies for Freqtrade bot",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1470,
+      "forks": 1472,
       "full_name": "freqtrade/freqtrade-strategies",
       "id": 118317539,
       "language": "Python",
@@ -5591,7 +5634,7 @@
         "date": "2026-11-11",
         "stars": 5645
       },
-      "stars": 5723,
+      "stars": 5725,
       "topics": [
         "bitcoin",
         "cryptocurrency",
@@ -5601,7 +5644,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/freqtrade/freqtrade-strategies",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "gaboolic/rime-frost": {
       "archived": false,
@@ -5614,7 +5657,7 @@
       "id": 811705988,
       "language": "Lua",
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 19.37,
       "star_baseline_12m": {
         "date": "2026-11-11",
@@ -5624,10 +5667,10 @@
         "date": "2026-11-11",
         "stars": 3824
       },
-      "stars": 3913,
+      "stars": 3915,
       "topics": [],
       "url": "https://github.com/gaboolic/rime-frost",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ginlix-ai/LangAlpha": {
       "archived": false,
@@ -5640,7 +5683,7 @@
       "id": 1136616428,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 18.53,
       "star_baseline_12m": {
         "date": "2026-11-11",
@@ -5650,7 +5693,7 @@
         "date": "2026-11-11",
         "stars": 2269
       },
-      "stars": 2413,
+      "stars": 2416,
       "topics": [
         "agent",
         "investment",
@@ -5662,7 +5705,7 @@
         "trading"
       ],
       "url": "https://github.com/ginlix-ai/LangAlpha",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "goldspanlabs/optopsy": {
       "archived": false,
@@ -5676,7 +5719,7 @@
       "language": "Python",
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-04",
-      "score": 15.75,
+      "score": 15.59,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1516
@@ -5708,7 +5751,7 @@
         "trading"
       ],
       "url": "https://github.com/goldspanlabs/optopsy",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "guchengwuyue/yshop-oa-crm": {
       "archived": false,
@@ -5721,8 +5764,8 @@
       "id": 220248572,
       "language": "Java",
       "license": "MIT",
-      "pushed_at": "2026-12-15",
-      "score": 17.94,
+      "pushed_at": "2026-12-17",
+      "score": 18.11,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1879
@@ -5734,7 +5777,7 @@
       "stars": 1891,
       "topics": [],
       "url": "https://github.com/guchengwuyue/yshop-oa-crm",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "hanliang97/MatrixMedia": {
       "archived": false,
@@ -5742,7 +5785,7 @@
       "description": "视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli",
       "disabled": false,
       "discovery": "historical",
-      "forks": 323,
+      "forks": 329,
       "full_name": "hanliang97/MatrixMedia",
       "id": 1187686777,
       "language": "JavaScript",
@@ -5757,7 +5800,7 @@
         "date": "2026-11-11",
         "stars": 1266
       },
-      "stars": 2036,
+      "stars": 2040,
       "topics": [
         "autovideo",
         "dsh-plugin",
@@ -5766,7 +5809,7 @@
         "workbuddy-skill"
       ],
       "url": "https://github.com/hanliang97/MatrixMedia",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "hello245m/free-stockdb": {
       "archived": false,
@@ -5774,13 +5817,13 @@
       "description": "面向 A 股日K、分钟K与ETF分钟数据的本地量化引擎，集成增量同步、本地缓存、复权、批量查询、回测与指标计算。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 498,
+      "forks": 499,
       "full_name": "hello245m/free-stockdb",
       "id": 1232995828,
       "language": "HTML",
       "license": "MIT",
       "pushed_at": "2026-12-16",
-      "score": 19.07,
+      "score": 19.08,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 3160
@@ -5789,7 +5832,7 @@
         "date": "2026-11-11",
         "stars": 3160
       },
-      "stars": 3297,
+      "stars": 3301,
       "topics": [
         "a-share",
         "algorithmic-trading",
@@ -5807,7 +5850,7 @@
         "time-series-database"
       ],
       "url": "https://github.com/hello245m/free-stockdb",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "herve76/node-binance-trader": {
       "archived": false,
@@ -5830,7 +5873,7 @@
         "date": "2026-11-21",
         "stars": 1225
       },
-      "stars": 1222,
+      "stars": 1223,
       "topics": [
         "auto-trader",
         "binance",
@@ -5842,7 +5885,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/herve76/node-binance-trader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "himself65/finance-skills": {
       "archived": false,
@@ -5865,7 +5908,7 @@
         "date": "2026-10-27",
         "stars": 3461
       },
-      "stars": 3690,
+      "stars": 3691,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -5873,7 +5916,7 @@
         "trading"
       ],
       "url": "https://github.com/himself65/finance-skills",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "hosseinmoein/DataFrame": {
       "archived": false,
@@ -5886,7 +5929,7 @@
       "id": 108669343,
       "language": "C++",
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "score": 18.91,
       "star_baseline_12m": {
         "date": "2026-10-27",
@@ -5917,7 +5960,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/hosseinmoein/DataFrame",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "hotyue/IP-Sentinel": {
       "archived": false,
@@ -5925,13 +5968,13 @@
       "description": "IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位偏移（IP送中）及风控分过高的痛点，并配合 Telegram 实现全球多节点“低功耗、拟真、无人值守”的自动化资产养护。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 256,
+      "forks": 257,
       "full_name": "hotyue/IP-Sentinel",
       "id": 1200103459,
       "language": "Shell",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-16",
-      "score": 18.69,
+      "pushed_at": "2026-12-17",
+      "score": 18.7,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2034
@@ -5940,10 +5983,10 @@
         "date": "2026-11-11",
         "stars": 2034
       },
-      "stars": 2648,
+      "stars": 2654,
       "topics": [],
       "url": "https://github.com/hotyue/IP-Sentinel",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "huanyuejue/Fluent-Steam-Lua": {
       "archived": false,
@@ -5956,8 +5999,8 @@
       "id": 1308253188,
       "language": "C#",
       "license": "Zlib",
-      "pushed_at": "2026-12-02",
-      "score": 14.81,
+      "pushed_at": "2026-12-17",
+      "score": 17.14,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 844
@@ -5966,10 +6009,10 @@
         "date": "2026-11-11",
         "stars": 844
       },
-      "stars": 1082,
+      "stars": 1086,
       "topics": [],
       "url": "https://github.com/huanyuejue/Fluent-Steam-Lua",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "hugo2046/QuantsPlaybook": {
       "archived": false,
@@ -5983,7 +6026,7 @@
       "language": "Jupyter Notebook",
       "license": null,
       "pushed_at": "2026-12-14",
-      "score": 20.05,
+      "score": 19.88,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 6873
@@ -5992,7 +6035,7 @@
         "date": "2026-11-11",
         "stars": 6873
       },
-      "stars": 7014,
+      "stars": 7015,
       "topics": [
         "quant",
         "quantitative-finance",
@@ -6000,7 +6043,7 @@
         "trading-algorithms"
       ],
       "url": "https://github.com/hugo2046/QuantsPlaybook",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "hummingbot/hummingbot": {
       "archived": false,
@@ -6008,16 +6051,16 @@
       "description": "Open source software that helps you create and deploy high-frequency crypto trading bots",
       "disabled": false,
       "discovery": "historical",
-      "forks": 5224,
+      "forks": 5226,
       "full_name": "hummingbot/hummingbot",
       "id": 179163124,
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-09",
-      "score": 21.35,
+      "score": 21.18,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 21754,
+      "stars": 21765,
       "topics": [
         "ai-agents",
         "algotrading",
@@ -6040,7 +6083,7 @@
         "trading-stategy"
       ],
       "url": "https://github.com/hummingbot/hummingbot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "hustcer/star": {
       "archived": false,
@@ -6063,14 +6106,14 @@
         "date": "2026-11-11",
         "stars": 1058
       },
-      "stars": 1065,
+      "stars": 1066,
       "topics": [
         "cli",
         "stock",
         "stock-analysis"
       ],
       "url": "https://github.com/hustcer/star",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ib-api-reloaded/ib_async": {
       "archived": false,
@@ -6084,7 +6127,7 @@
       "language": "Python",
       "license": "BSD-2-Clause",
       "pushed_at": "2026-12-15",
-      "score": 18.05,
+      "score": 17.89,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1789
@@ -6104,7 +6147,7 @@
         "twsapi"
       ],
       "url": "https://github.com/ib-api-reloaded/ib_async",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ijry/lyadmin": {
       "archived": false,
@@ -6137,7 +6180,7 @@
         "tpshop"
       ],
       "url": "https://github.com/ijry/lyadmin",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "intel/auto-round": {
       "archived": false,
@@ -6145,12 +6188,12 @@
       "description": "PTQ-Level Efficiency, QAT-Level Accuracy | 训练后量化的效率，量化感知训练的精度",
       "disabled": false,
       "discovery": "historical",
-      "forks": 205,
+      "forks": 206,
       "full_name": "intel/auto-round",
       "id": 738776129,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 17.95,
       "star_baseline_12m": {
         "date": "2026-10-20",
@@ -6177,7 +6220,7 @@
         "vlms"
       ],
       "url": "https://github.com/intel/auto-round",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "iterativv/NostalgiaForInfinity": {
       "archived": false,
@@ -6185,13 +6228,13 @@
       "description": "Trading strategy for the Freqtrade crypto bot",
       "disabled": false,
       "discovery": "historical",
-      "forks": 770,
+      "forks": 769,
       "full_name": "iterativv/NostalgiaForInfinity",
       "id": 386017669,
       "language": "Python",
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-15",
-      "score": 19.05,
+      "pushed_at": "2026-12-16",
+      "score": 19.22,
       "star_baseline_12m": {
         "date": "2026-09-16",
         "stars": 3413
@@ -6200,10 +6243,10 @@
         "date": "2026-09-16",
         "stars": 3413
       },
-      "stars": 3578,
+      "stars": 3580,
       "topics": [],
       "url": "https://github.com/iterativv/NostalgiaForInfinity",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ivopetiz/algotrading": {
       "archived": false,
@@ -6217,7 +6260,7 @@
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-01",
-      "score": 15.62,
+      "score": 15.45,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1717
@@ -6250,7 +6293,7 @@
         "trading-simulator"
       ],
       "url": "https://github.com/ivopetiz/algotrading",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jackson-cmd/risk-aware-trading-agents": {
       "archived": false,
@@ -6263,8 +6306,8 @@
       "id": 1454737824,
       "language": "Python",
       "license": "MIT",
-      "pushed_at": "2026-12-15",
-      "score": 15.82,
+      "pushed_at": "2026-12-17",
+      "score": 16.0,
       "star_baseline_12m": {
         "date": "2026-11-22",
         "stars": 416
@@ -6273,7 +6316,7 @@
         "date": "2026-11-22",
         "stars": 416
       },
-      "stars": 558,
+      "stars": 560,
       "topics": [
         "ai-trading",
         "algorithmic-trading",
@@ -6297,7 +6340,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jackson-cmd/zeus-options-terminal": {
       "archived": false,
@@ -6305,13 +6348,13 @@
       "description": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, options backtests to 2005 with daily EOD data, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端",
       "disabled": false,
       "discovery": "historical",
-      "forks": 54,
+      "forks": 55,
       "full_name": "jackson-cmd/zeus-options-terminal",
       "id": 1454958518,
       "language": "Python",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-15",
-      "score": 16.35,
+      "pushed_at": "2026-12-17",
+      "score": 16.38,
       "star_baseline_12m": {
         "date": "2026-12-05",
         "stars": 513
@@ -6320,7 +6363,7 @@
         "date": "2026-12-05",
         "stars": 513
       },
-      "stars": 687,
+      "stars": 697,
       "topics": [
         "alpaca",
         "benzinga",
@@ -6344,7 +6387,7 @@
         "trading-terminal"
       ],
       "url": "https://github.com/jackson-cmd/zeus-options-terminal",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jaikydota/BullFlow": {
       "archived": false,
@@ -6352,13 +6395,13 @@
       "description": "推量牛 BullFlow — 开源企业级 RAG 解决方案：从企业知识库、营销内容自动化生产到全域内容分发 | Open-source enterprise RAG solution: knowledge base → automated marketing content → omnichannel publishing. 知识库全链路本地开源模型，无需付费模型；AI Agent 创作图文 / 图片 / 视频，一键发布抖音、小红书、公众号、LinkedIn、YouTube 等 17 个平台。Commercial-grade, multi-tenant, billing & admin built in. MIT",
       "disabled": false,
       "discovery": "historical",
-      "forks": 56,
+      "forks": 55,
       "full_name": "jaikydota/BullFlow",
       "id": 1418531436,
       "language": "TypeScript",
       "license": "MIT",
       "pushed_at": "2026-10-14",
-      "score": 11.82,
+      "score": 11.86,
       "star_baseline_12m": {
         "date": "2026-11-14",
         "stars": 523
@@ -6367,7 +6410,7 @@
         "date": "2026-11-14",
         "stars": 523
       },
-      "stars": 899,
+      "stars": 923,
       "topics": [
         "ai-agents",
         "bge-m3",
@@ -6381,7 +6424,7 @@
         "social-media-marketing"
       ],
       "url": "https://github.com/jaikydota/BullFlow",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jankrepl/deepdow": {
       "archived": false,
@@ -6420,7 +6463,7 @@
         "wealth-management"
       ],
       "url": "https://github.com/jankrepl/deepdow",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jd-opensource/drip-table": {
       "archived": false,
@@ -6452,7 +6495,7 @@
         "table"
       ],
       "url": "https://github.com/jd-opensource/drip-table",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jesse-ai/jesse": {
       "archived": false,
@@ -6460,13 +6503,13 @@
       "description": "An advanced trading bot written in Python",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1300,
+      "forks": 1301,
       "full_name": "jesse-ai/jesse",
       "id": 156847937,
       "language": "Python",
       "license": "MIT",
-      "pushed_at": "2026-12-14",
-      "score": 20.63,
+      "pushed_at": "2026-12-16",
+      "score": 20.8,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 8708
@@ -6475,7 +6518,7 @@
         "date": "2026-10-27",
         "stars": 8708
       },
-      "stars": 8913,
+      "stars": 8917,
       "topics": [
         "algo-trading",
         "algorithmic-trading",
@@ -6499,7 +6542,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/jesse-ai/jesse",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jiawanlong/Cesium-Examples": {
       "archived": false,
@@ -6533,7 +6576,7 @@
         "cesiumjs-plugins"
       ],
       "url": "https://github.com/jiawanlong/Cesium-Examples",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jmfernandes/robin_stocks": {
       "archived": false,
@@ -6572,7 +6615,7 @@
         "trading-api"
       ],
       "url": "https://github.com/jmfernandes/robin_stocks",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jones2000/HQChart": {
       "archived": false,
@@ -6613,7 +6656,7 @@
         "wechat"
       ],
       "url": "https://github.com/jones2000/HQChart",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "joshyattridge/smart-money-concepts": {
       "archived": false,
@@ -6654,7 +6697,7 @@
         "trading"
       ],
       "url": "https://github.com/joshyattridge/smart-money-concepts",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "jundizhou/easy-stock": {
       "archived": false,
@@ -6662,13 +6705,13 @@
       "description": "A股 AI 投研",
       "disabled": false,
       "discovery": "historical",
-      "forks": 258,
+      "forks": 260,
       "full_name": "jundizhou/easy-stock",
       "id": 1326915228,
       "language": "Go",
       "license": "NOASSERTION",
       "pushed_at": "2026-12-14",
-      "score": 18.15,
+      "score": 17.99,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1820
@@ -6677,7 +6720,7 @@
         "date": "2026-11-11",
         "stars": 1820
       },
-      "stars": 2138,
+      "stars": 2142,
       "topics": [
         "a-share",
         "ai",
@@ -6701,7 +6744,7 @@
         "trading-agents"
       ],
       "url": "https://github.com/jundizhou/easy-stock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "keptaduona/wickline": {
       "archived": false,
@@ -6709,13 +6752,13 @@
       "description": "Free, open-source charting app: live crypto, stocks, forex and futures on any timeframe, 100 indicators, option chains, JavaScript strategies with backtesting, community scripts. Windows, macOS and Linux.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 107,
+      "forks": 108,
       "full_name": "keptaduona/wickline",
       "id": 1456390453,
       "language": "JavaScript",
       "license": "MIT",
-      "pushed_at": "2026-12-12",
-      "score": 15.16,
+      "pushed_at": "2026-12-16",
+      "score": 15.84,
       "star_baseline_12m": {
         "date": "2026-12-02",
         "stars": 327
@@ -6724,7 +6767,7 @@
         "date": "2026-12-02",
         "stars": 327
       },
-      "stars": 509,
+      "stars": 512,
       "topics": [
         "backtesting",
         "candlestick-chart",
@@ -6738,7 +6781,7 @@
         "trading"
       ],
       "url": "https://github.com/keptaduona/wickline",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "kernc/backtesting.py": {
       "archived": false,
@@ -6752,7 +6795,7 @@
       "language": "Python",
       "license": "AGPL-3.0",
       "pushed_at": "2026-08-05",
-      "score": 15.89,
+      "score": 15.9,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 9225
@@ -6761,7 +6804,7 @@
         "date": "2026-11-11",
         "stars": 9225
       },
-      "stars": 9412,
+      "stars": 9416,
       "topics": [
         "algo-trading",
         "algorithmic-trading",
@@ -6785,7 +6828,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/kernc/backtesting.py",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "khscience/OSkhQuant": {
       "archived": false,
@@ -6793,7 +6836,7 @@
       "description": "看海量化回测平台 khQuant 开源版 V2.2：免费开源的 A 股量化回测桌面软件。不用开户、不用装 QMT，BaoStock / Tushare 下载数据到本地 DuckDB，Python 写策略，一键出回测报告。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 453,
+      "forks": 454,
       "full_name": "khscience/OSkhQuant",
       "id": 913829523,
       "language": "Python",
@@ -6824,7 +6867,7 @@
         "windows"
       ],
       "url": "https://github.com/khscience/OSkhQuant",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "kingston-csj/jforgame": {
       "archived": false,
@@ -6838,7 +6881,7 @@
       "language": "Java",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-12",
-      "score": 16.68,
+      "score": 16.51,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1102
@@ -6866,7 +6909,7 @@
         "websocket"
       ],
       "url": "https://github.com/kingston-csj/jforgame",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "kkyon/botflow": {
       "archived": false,
@@ -6892,7 +6935,7 @@
       "stars": 1196,
       "topics": [],
       "url": "https://github.com/kkyon/botflow",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "krakenfx/kraken-cli": {
       "archived": false,
@@ -6900,13 +6943,13 @@
       "description": "Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 141,
+      "forks": 142,
       "full_name": "krakenfx/kraken-cli",
       "id": 1174829564,
       "language": "Rust",
       "license": "MIT",
       "pushed_at": "2026-12-10",
-      "score": 16.22,
+      "score": 16.08,
       "star_baseline_12m": {
         "date": "2026-10-30",
         "stars": 787
@@ -6915,7 +6958,7 @@
         "date": "2026-10-30",
         "stars": 787
       },
-      "stars": 1031,
+      "stars": 1047,
       "topics": [
         "ai-agents",
         "algorithmic-trading",
@@ -6939,7 +6982,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/krakenfx/kraken-cli",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "liangdabiao/ecom-details-image": {
       "archived": false,
@@ -6953,7 +6996,7 @@
       "language": "Python",
       "license": null,
       "pushed_at": "2026-11-27",
-      "score": 15.12,
+      "score": 14.96,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1648
@@ -6962,7 +7005,7 @@
         "date": "2026-11-11",
         "stars": 1648
       },
-      "stars": 2097,
+      "stars": 2105,
       "topics": [
         "agent-skill",
         "agent-skills",
@@ -6970,7 +7013,7 @@
         "skills"
       ],
       "url": "https://github.com/liangdabiao/ecom-details-image",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "lihaoyun6/QuickRecorder": {
       "archived": false,
@@ -6993,10 +7036,10 @@
         "date": "2026-11-11",
         "stars": 8787
       },
-      "stars": 8867,
+      "stars": 8870,
       "topics": [],
       "url": "https://github.com/lihaoyun6/QuickRecorder",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "likaia/nginxpulse": {
       "archived": false,
@@ -7019,10 +7062,10 @@
         "date": "2026-11-11",
         "stars": 2716
       },
-      "stars": 2725,
+      "stars": 2726,
       "topics": [],
       "url": "https://github.com/likaia/nginxpulse",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "liyupi/sql-father-backend-public": {
       "archived": false,
@@ -7069,7 +7112,7 @@
         "sql-generator"
       ],
       "url": "https://github.com/liyupi/sql-father-backend-public",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "liyupi/sql-generator": {
       "archived": false,
@@ -7083,7 +7126,7 @@
       "language": "Vue",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-23",
-      "score": 15.3,
+      "score": 15.13,
       "star_baseline_12m": {
         "date": "2026-11-23",
         "stars": 3410
@@ -7116,7 +7159,7 @@
         "vue3"
       ],
       "url": "https://github.com/liyupi/sql-generator",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "liyupi/yu-ai-agent": {
       "archived": false,
@@ -7124,7 +7167,7 @@
       "description": "基于 Spring Boot 3、Java 21 与 Spring AI 打造的开源 AI 智能体实战项目，由程序员鱼皮编程导航出品，包含 AI 恋爱大师应用与基于 ReAct 模式的自主规划超级智能体 YuManus（OpenManus Java 实现）。项目完整覆盖 LLM 大模型接入、Ollama 本地部署、Prompt 工程优化、ChatMemory 对话记忆、结构化输出、RAG 知识库与 PgVector 向量检索、Tool Calling 工具调用、MCP 模型上下文协议服务开发、SSE 流式推送与 Serverless 部署上线，配套 Vue 3 前端与独立图片搜索 MCP 服务，助你系统掌握企业级 Java AI Agent 开发。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 624,
+      "forks": 625,
       "full_name": "liyupi/yu-ai-agent",
       "id": 970578570,
       "language": "Java",
@@ -7139,7 +7182,7 @@
         "date": "2026-11-11",
         "stars": 2771
       },
-      "stars": 2829,
+      "stars": 2830,
       "topics": [
         "ai",
         "ai-agent",
@@ -7163,7 +7206,7 @@
         "vue3"
       ],
       "url": "https://github.com/liyupi/yu-ai-agent",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "liyupi/yuindex": {
       "archived": false,
@@ -7177,7 +7220,7 @@
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-23",
-      "score": 14.47,
+      "score": 14.3,
       "star_baseline_12m": {
         "date": "2026-11-23",
         "stars": 2111
@@ -7186,7 +7229,7 @@
         "date": "2026-11-23",
         "stars": 2111
       },
-      "stars": 2112,
+      "stars": 2111,
       "topics": [
         "backend",
         "browser-startpage",
@@ -7210,7 +7253,7 @@
         "web-terminal"
       ],
       "url": "https://github.com/liyupi/yuindex",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "mars-tw/anti-gambling-trader-tw": {
       "archived": false,
@@ -7218,7 +7261,7 @@
       "description": "免費開源的投資反詐、交易統計與自動化交易程式工具：預設 PaperBroker，提供 14 種券商／交易所選項；交易紀錄分析在本機執行。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 90,
+      "forks": 89,
       "full_name": "mars-tw/anti-gambling-trader-tw",
       "id": 1280869399,
       "language": "Python",
@@ -7233,7 +7276,7 @@
         "date": "2026-11-11",
         "stars": 1178
       },
-      "stars": 1193,
+      "stars": 1194,
       "topics": [
         "algorithmic-trading",
         "anti-fraud",
@@ -7253,7 +7296,7 @@
         "us-stock"
       ],
       "url": "https://github.com/mars-tw/anti-gambling-trader-tw",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "matplotlib/mplfinance": {
       "archived": false,
@@ -7261,7 +7304,7 @@
       "description": "Financial Markets Data Visualization using Matplotlib",
       "disabled": false,
       "discovery": "historical",
-      "forks": 682,
+      "forks": 681,
       "full_name": "matplotlib/mplfinance",
       "id": 226144726,
       "language": "Python",
@@ -7276,7 +7319,7 @@
         "date": "2026-11-11",
         "stars": 4462
       },
-      "stars": 4484,
+      "stars": 4485,
       "topics": [
         "candlestick",
         "candlestick-chart",
@@ -7294,7 +7337,7 @@
         "trading-days"
       ],
       "url": "https://github.com/matplotlib/mplfinance",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "mementum/backtrader": {
       "archived": false,
@@ -7317,7 +7360,7 @@
         "date": "2026-11-11",
         "stars": 23715
       },
-      "stars": 23926,
+      "stars": 23931,
       "topics": [
         "backtesting",
         "metaclass",
@@ -7325,7 +7368,7 @@
         "trading"
       ],
       "url": "https://github.com/mementum/backtrader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "mhallsmoore/qstrader": {
       "archived": false,
@@ -7356,7 +7399,7 @@
         "systematic-trading-strategies"
       ],
       "url": "https://github.com/mhallsmoore/qstrader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "microsoft/qlib": {
       "archived": false,
@@ -7364,13 +7407,13 @@
       "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 8072,
+      "forks": 8077,
       "full_name": "microsoft/qlib",
       "id": 287463830,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-09",
-      "score": 22.83,
+      "score": 22.67,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 50213
@@ -7379,7 +7422,7 @@
         "date": "2026-11-11",
         "stars": 50213
       },
-      "stars": 51106,
+      "stars": 51124,
       "topics": [
         "algorithmic-trading",
         "auto-quant",
@@ -7401,7 +7444,7 @@
         "stock-data"
       ],
       "url": "https://github.com/microsoft/qlib",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "mizhexiaoxiao/vue-fastapi-admin": {
       "archived": false,
@@ -7409,7 +7452,7 @@
       "description": "⭐️ 基于 FastAPI+Vue3+Naive UI 的现代化轻量管理平台 A modern and lightweight management platform based on FastAPI, Vue3, and Naive UI.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 420,
+      "forks": 419,
       "full_name": "mizhexiaoxiao/vue-fastapi-admin",
       "id": 677332098,
       "language": "Vue",
@@ -7446,7 +7489,7 @@
         "vue3"
       ],
       "url": "https://github.com/mizhexiaoxiao/vue-fastapi-admin",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "mlt131220/Astral3D": {
       "archived": false,
@@ -7454,13 +7497,13 @@
       "description": "基于Vue3 + THREE.JS 免费开源的三维引擎及配套编辑器，包含BIM轻量化、CAD解析预览、粒子系统、插件系统等功能。               A free and open-source 3D engine based on Vue3 + THREE.JS and its accompanying editor, featuring functions such as BIM lightweighting, CAD parsing preview, particle system, and plugin system.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 503,
+      "forks": 502,
       "full_name": "mlt131220/Astral3D",
       "id": 411521053,
       "language": "JavaScript",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-14",
-      "score": 18.43,
+      "score": 18.27,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2492
@@ -7482,7 +7525,7 @@
         "webgpu"
       ],
       "url": "https://github.com/mlt131220/Astral3D",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "mnemox-ai/tradememory-protocol": {
       "archived": false,
@@ -7505,7 +7548,7 @@
         "date": "2026-11-11",
         "stars": 1445
       },
-      "stars": 1468,
+      "stars": 1470,
       "topics": [
         "agentic-trading",
         "ai-agents",
@@ -7523,7 +7566,7 @@
         "trading"
       ],
       "url": "https://github.com/mnemox-ai/tradememory-protocol",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "mpquant/Ashare": {
       "archived": false,
@@ -7537,7 +7580,7 @@
       "language": "Python",
       "license": null,
       "pushed_at": "2025-12-24",
-      "score": 14.39,
+      "score": 14.4,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 3939
@@ -7546,7 +7589,7 @@
         "date": "2026-11-11",
         "stars": 3939
       },
-      "stars": 3968,
+      "stars": 3969,
       "topics": [
         "python",
         "quant",
@@ -7554,7 +7597,7 @@
         "tushare"
       ],
       "url": "https://github.com/mpquant/Ashare",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "mpquant/MyTT": {
       "archived": false,
@@ -7562,7 +7605,7 @@
       "description": "MyTT将通达信,同花顺,文华麦语言等指标公式,最简移植到Python中,核心库单个文件，仅百行代码,十几个核心函数，神奇的实现所有常见技术指标算法（不依赖talib库）的纯python实现和转换通达信MACD,RSI,BOLL,ATR,KDJ,CCI,PSY等公式,全部基于pandas函数计算方法封装，简洁且高性能，能非常方便的应用在股票指标公式,股市期货量化框架分析,自动程序化交易,数字货币量化等领域,它是您最精练的股市量化工具。Python library with most stock market indicators.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 738,
+      "forks": 739,
       "full_name": "mpquant/MyTT",
       "id": 368472013,
       "language": "Python",
@@ -7577,7 +7620,7 @@
         "date": "2026-11-11",
         "stars": 2891
       },
-      "stars": 2904,
+      "stars": 2905,
       "topics": [
         "atr",
         "boll",
@@ -7593,7 +7636,7 @@
         "stock"
       ],
       "url": "https://github.com/mpquant/MyTT",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "myhhub/stock": {
       "archived": false,
@@ -7601,7 +7644,7 @@
       "description": "stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 3182,
+      "forks": 3184,
       "full_name": "myhhub/stock",
       "id": 616738094,
       "language": "Python",
@@ -7616,7 +7659,7 @@
         "date": "2026-11-11",
         "stars": 15102
       },
-      "stars": 15672,
+      "stars": 15674,
       "topics": [
         "backtest",
         "backtesting",
@@ -7632,7 +7675,7 @@
         "strategy"
       ],
       "url": "https://github.com/myhhub/stock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "neavo/LinguaGacha": {
       "archived": false,
@@ -7640,13 +7683,13 @@
       "description": "全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一键 · 高质量 · 全格式",
       "disabled": false,
       "discovery": "historical",
-      "forks": 158,
+      "forks": 160,
       "full_name": "neavo/LinguaGacha",
       "id": 926902509,
       "language": "TypeScript",
       "license": null,
-      "pushed_at": "2026-12-16",
-      "score": 19.02,
+      "pushed_at": "2026-12-17",
+      "score": 19.03,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2679
@@ -7655,7 +7698,7 @@
         "date": "2026-11-11",
         "stars": 2679
       },
-      "stars": 3202,
+      "stars": 3218,
       "topics": [
         "ai-agent",
         "ai-translation",
@@ -7675,7 +7718,7 @@
         "visual-novel"
       ],
       "url": "https://github.com/neavo/LinguaGacha",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "nickmccullum/algorithmic-trading-python": {
       "archived": false,
@@ -7698,10 +7741,10 @@
         "date": "2026-11-11",
         "stars": 2915
       },
-      "stars": 2936,
+      "stars": 2937,
       "topics": [],
       "url": "https://github.com/nickmccullum/algorithmic-trading-python",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "nkaz001/hftbacktest": {
       "archived": false,
@@ -7709,13 +7752,13 @@
       "description": "Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, utilizing full tick data for trades and order books(Level-2 and Level-3), with real-world crypto trading examples for Binance and Bybit",
       "disabled": false,
       "discovery": "historical",
-      "forks": 992,
+      "forks": 994,
       "full_name": "nkaz001/hftbacktest",
       "id": 528898425,
       "language": "Rust",
       "license": "MIT",
       "pushed_at": "2025-12-23",
-      "score": 14.87,
+      "score": 14.88,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 5073
@@ -7724,7 +7767,7 @@
         "date": "2026-11-11",
         "stars": 5073
       },
-      "stars": 5229,
+      "stars": 5232,
       "topics": [
         "algorithmic-trading",
         "algotrading",
@@ -7748,7 +7791,7 @@
         "tradingbot"
       ],
       "url": "https://github.com/nkaz001/hftbacktest",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "nkjDSLcvanv/antigravity-codex-theme": {
       "archived": false,
@@ -7756,13 +7799,13 @@
       "description": "Google Antigravity 桌面端增强插件：Codex 昼夜主题、自定义本机字体、5h/7d 模型额度、用量与分析（本机/SSH）、侧栏活动视图、中文界面与右键菜单汉化、实时会话状态与统计（支持分屏/SSH）、嵌入式设置页与一键热更新、可选 Tab 输入预测。不修改安装包，支持按需安装。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 51,
+      "forks": 52,
       "full_name": "nkjDSLcvanv/antigravity-codex-theme",
       "id": 1461133538,
       "language": "JavaScript",
       "license": "MIT",
-      "pushed_at": "2026-12-16",
-      "score": 17.06,
+      "pushed_at": "2026-12-17",
+      "score": 17.07,
       "star_baseline_12m": {
         "date": "2026-11-24",
         "stars": 508
@@ -7771,7 +7814,7 @@
         "date": "2026-11-24",
         "stars": 508
       },
-      "stars": 1035,
+      "stars": 1042,
       "topics": [
         "antigravity",
         "chinese",
@@ -7781,7 +7824,7 @@
         "token-usage"
       ],
       "url": "https://github.com/nkjDSLcvanv/antigravity-codex-theme",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "oficcejo/aiagents-stock": {
       "archived": false,
@@ -7804,10 +7847,10 @@
         "date": "2026-11-11",
         "stars": 2083
       },
-      "stars": 2151,
+      "stars": 2152,
       "topics": [],
       "url": "https://github.com/oficcejo/aiagents-stock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "open-net-worth-ai/open-net-worth": {
       "archived": false,
@@ -7821,7 +7864,7 @@
       "language": "Python",
       "license": "AGPL-3.0",
       "pushed_at": "2026-12-16",
-      "score": 17.09,
+      "score": 17.12,
       "star_baseline_12m": {
         "date": "2026-11-15",
         "stars": 504
@@ -7830,7 +7873,7 @@
         "date": "2026-11-15",
         "stars": 504
       },
-      "stars": 1050,
+      "stars": 1073,
       "topics": [
         "agentic-trader",
         "agentic-trading-team",
@@ -7846,7 +7889,7 @@
         "ynab-alternative"
       ],
       "url": "https://github.com/open-net-worth-ai/open-net-worth",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "openbq-org/OpenBB": {
       "archived": false,
@@ -7854,13 +7897,13 @@
       "description": "Open Data Platform for analysts, quants and AI agents.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 8006,
+      "forks": 8009,
       "full_name": "openbq-org/OpenBB",
       "id": 323048702,
       "language": "Python",
       "license": "NOASSERTION",
       "pushed_at": "2026-11-29",
-      "score": 21.87,
+      "score": 21.7,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 75326
@@ -7869,7 +7912,7 @@
         "date": "2026-11-11",
         "stars": 75326
       },
-      "stars": 76394,
+      "stars": 76410,
       "topics": [
         "ai",
         "crypto",
@@ -7886,7 +7929,7 @@
         "stocks"
       ],
       "url": "https://github.com/openbq-org/OpenBB",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "openctp/openctp": {
       "archived": false,
@@ -7894,16 +7937,16 @@
       "description": "openctp提供CTP股票期权、中泰证券XTP、华鑫证券奇点TORA、东方证券OST、东方财富证券EMT、盈透证券TWS、易盛TAP、量投QDP等各通道的CTPAPI兼容接口，CTP程序可以无缝对接各股票柜台。openctp也提供了一套基于TTS交易系统的模拟环境，同样提供了CTPAPI兼容接口，不仅支持国内期货与期权全品种，也支持A股股票、基金、债券以及股票期权模拟交易，可以替代Simnow，为CTP量化交易开发者提供7x24可用的模拟环境。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 606,
+      "forks": 607,
       "full_name": "openctp/openctp",
       "id": 393442632,
       "language": "C++",
       "license": "BSD-3-Clause",
       "pushed_at": "2026-12-11",
-      "score": 18.08,
+      "score": 17.91,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 3009,
+      "stars": 3010,
       "topics": [
         "ctp",
         "ctpapi",
@@ -7918,7 +7961,7 @@
         "xtp"
       ],
       "url": "https://github.com/openctp/openctp",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "pegasusTrader/PandoraTrader": {
       "archived": false,
@@ -7949,7 +7992,7 @@
         "trading-platform"
       ],
       "url": "https://github.com/pegasusTrader/PandoraTrader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "phoenix-zhou/goshop": {
       "archived": false,
@@ -7978,7 +8021,7 @@
         "golang"
       ],
       "url": "https://github.com/phoenix-zhou/goshop",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "pmorissette/bt": {
       "archived": false,
@@ -7986,13 +8029,13 @@
       "description": "bt - flexible backtesting for Python",
       "disabled": false,
       "discovery": "historical",
-      "forks": 529,
+      "forks": 530,
       "full_name": "pmorissette/bt",
       "id": 21006723,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-15",
-      "score": 18.94,
+      "score": 18.78,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 3020
@@ -8001,10 +8044,10 @@
         "date": "2026-11-11",
         "stars": 3020
       },
-      "stars": 3057,
+      "stars": 3058,
       "topics": [],
       "url": "https://github.com/pmorissette/bt",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "polakowo/vectorbt": {
       "archived": false,
@@ -8012,13 +8055,13 @@
       "description": "The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1388,
+      "forks": 1390,
       "full_name": "polakowo/vectorbt",
       "id": 110684325,
       "language": "Python",
       "license": "NOASSERTION",
       "pushed_at": "2026-11-28",
-      "score": 18.2,
+      "score": 18.03,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 9551
@@ -8027,7 +8070,7 @@
         "date": "2026-10-27",
         "stars": 9551
       },
-      "stars": 10177,
+      "stars": 10185,
       "topics": [
         "algorithmic-trading",
         "algorithmic-traiding",
@@ -8045,7 +8088,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/polakowo/vectorbt",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "qqxpee/antigravity2-cn": {
       "archived": false,
@@ -8053,13 +8096,13 @@
       "description": "🚀 Antigravity 2.x 零依赖中文汉化包（简体 / 繁體 / EN）：零依赖纯 Node.js 汉化套件：深度汉化界面、悬浮提示、Swarm/Sidecar 面板与原生菜单，严格隔离代码与对话正文；支持设置内 0 秒热切三语、SHA-256 校验在线自更新、系统代理/镜像切换与启动熔断保护。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 178,
+      "forks": 180,
       "full_name": "qqxpee/antigravity2-cn",
       "id": 1253114461,
       "language": "JavaScript",
       "license": "MIT",
       "pushed_at": "2026-12-14",
-      "score": 19.02,
+      "score": 18.86,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1251
@@ -8068,7 +8111,7 @@
         "date": "2026-11-11",
         "stars": 1251
       },
-      "stars": 3884,
+      "stars": 3896,
       "topics": [
         "antigravity-chinese",
         "antigravity-cn",
@@ -8077,7 +8120,7 @@
         "antigravity2"
       ],
       "url": "https://github.com/qqxpee/antigravity2-cn",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "qu-niao/LimApiTest": {
       "archived": false,
@@ -8115,7 +8158,7 @@
         "testplatform"
       ],
       "url": "https://github.com/qu-niao/LimApiTest",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "quant-science/sunday-quant-scientist": {
       "archived": false,
@@ -8123,7 +8166,7 @@
       "description": "A Free Newsletter for Quantitative and Algorithmic Trading, Portfolio Analysis, and Investing",
       "disabled": false,
       "discovery": "historical",
-      "forks": 381,
+      "forks": 380,
       "full_name": "quant-science/sunday-quant-scientist",
       "id": 667861613,
       "language": "HTML",
@@ -8141,7 +8184,7 @@
       "stars": 1889,
       "topics": [],
       "url": "https://github.com/quant-science/sunday-quant-scientist",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "quantopian/alphalens": {
       "archived": false,
@@ -8164,7 +8207,7 @@
         "date": "2026-11-11",
         "stars": 4510
       },
-      "stars": 4544,
+      "stars": 4546,
       "topics": [
         "algorithmic-trading",
         "finance",
@@ -8174,7 +8217,7 @@
         "python"
       ],
       "url": "https://github.com/quantopian/alphalens",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "quantopian/zipline": {
       "archived": false,
@@ -8182,7 +8225,7 @@
       "description": "Zipline, a Pythonic Algorithmic Trading Library",
       "disabled": false,
       "discovery": "historical",
-      "forks": 5064,
+      "forks": 5062,
       "full_name": "quantopian/zipline",
       "id": 6297520,
       "language": "Python",
@@ -8205,7 +8248,7 @@
         "zipline"
       ],
       "url": "https://github.com/quantopian/zipline",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "questflowai/investorskills": {
       "archived": false,
@@ -8236,7 +8279,7 @@
         "skills"
       ],
       "url": "https://github.com/questflowai/investorskills",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "qusong0627/QuantMind": {
       "archived": false,
@@ -8249,7 +8292,7 @@
       "id": 1211363505,
       "language": "Python",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 18.3,
       "star_baseline_12m": {
         "date": "2026-11-11",
@@ -8259,7 +8302,7 @@
         "date": "2026-11-11",
         "stars": 1905
       },
-      "stars": 2111,
+      "stars": 2112,
       "topics": [
         "ashare",
         "docker",
@@ -8270,7 +8313,7 @@
         "transformer"
       ],
       "url": "https://github.com/qusong0627/QuantMind",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ranaroussi/qtpylib": {
       "archived": false,
@@ -8284,7 +8327,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-03",
-      "score": 16.42,
+      "score": 16.26,
       "star_baseline_12m": {
         "date": "2026-12-04",
         "stars": 2270
@@ -8304,7 +8347,7 @@
         "quantitative-finance"
       ],
       "url": "https://github.com/ranaroussi/qtpylib",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ricequant/rqalpha": {
       "archived": false,
@@ -8318,7 +8361,7 @@
       "language": "Python",
       "license": "NOASSERTION",
       "pushed_at": "2026-12-10",
-      "score": 19.36,
+      "score": 19.2,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 6840
@@ -8341,7 +8384,7 @@
         "trading"
       ],
       "url": "https://github.com/ricequant/rqalpha",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "rodrigo-brito/ninjabot": {
       "archived": false,
@@ -8364,7 +8407,7 @@
         "date": "2026-11-11",
         "stars": 1634
       },
-      "stars": 1641,
+      "stars": 1642,
       "topics": [
         "binance",
         "bitcoin",
@@ -8379,7 +8422,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/rodrigo-brito/ninjabot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "rootSunc/CNEquity": {
       "archived": false,
@@ -8393,7 +8436,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-14",
-      "score": 17.14,
+      "score": 16.98,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 876
@@ -8402,7 +8445,7 @@
         "date": "2026-10-27",
         "stars": 876
       },
-      "stars": 1194,
+      "stars": 1197,
       "topics": [
         "a-share",
         "a-shares",
@@ -8426,7 +8469,7 @@
         "tushare"
       ],
       "url": "https://github.com/rootSunc/CNEquity",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "samwafgo/SamWaf": {
       "archived": false,
@@ -8439,8 +8482,8 @@
       "id": 737285725,
       "language": "Go",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-16",
-      "score": 17.93,
+      "pushed_at": "2026-12-17",
+      "score": 17.94,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1636
@@ -8449,10 +8492,10 @@
         "date": "2026-11-11",
         "stars": 1636
       },
-      "stars": 1709,
+      "stars": 1713,
       "topics": [],
       "url": "https://github.com/samwafgo/SamWaf",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "santoshlite/EigenLedger": {
       "archived": false,
@@ -8496,7 +8539,7 @@
         "stock-market"
       ],
       "url": "https://github.com/santoshlite/EigenLedger",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "sensorsdata/sa-sdk-android": {
       "archived": false,
@@ -8510,7 +8553,7 @@
       "language": "Java",
       "license": "NOASSERTION",
       "pushed_at": "2026-12-04",
-      "score": 15.56,
+      "score": 15.39,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1376
@@ -8522,7 +8565,7 @@
       "stars": 1376,
       "topics": [],
       "url": "https://github.com/sensorsdata/sa-sdk-android",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "shashankvemuri/Finance": {
       "archived": false,
@@ -8530,7 +8573,7 @@
       "description": "Python toolkit for quantitative finance: stock analysis, technical indicators, strategy backtesting, portfolio optimization, and financial modeling.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 397,
+      "forks": 398,
       "full_name": "shashankvemuri/Finance",
       "id": 239389449,
       "language": "Python",
@@ -8561,7 +8604,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/shashankvemuri/Finance",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "shibing624/text2vec": {
       "archived": false,
@@ -8584,7 +8627,7 @@
         "date": "2026-11-11",
         "stars": 4976
       },
-      "stars": 4969,
+      "stars": 4968,
       "topics": [
         "embeddings",
         "nlp",
@@ -8595,7 +8638,7 @@
         "word2vec"
       ],
       "url": "https://github.com/shibing624/text2vec",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "shidenggui/easyquant": {
       "archived": false,
@@ -8621,7 +8664,7 @@
       "stars": 3710,
       "topics": [],
       "url": "https://github.com/shidenggui/easyquant",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "shidenggui/easytrader": {
       "archived": false,
@@ -8647,7 +8690,7 @@
       "stars": 10292,
       "topics": [],
       "url": "https://github.com/shidenggui/easytrader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "shinnytech/tqsdk-python": {
       "archived": false,
@@ -8655,13 +8698,13 @@
       "description": "天勤量化开发包, 期货量化, 实时行情/历史数据/实盘交易",
       "disabled": false,
       "discovery": "historical",
-      "forks": 795,
+      "forks": 796,
       "full_name": "shinnytech/tqsdk-python",
       "id": 136556542,
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-25",
-      "score": 16.36,
+      "score": 16.2,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 5132
@@ -8670,7 +8713,7 @@
         "date": "2026-11-11",
         "stars": 5132
       },
-      "stars": 5194,
+      "stars": 5195,
       "topics": [
         "diff",
         "futures",
@@ -8680,7 +8723,7 @@
         "tqsdk"
       ],
       "url": "https://github.com/shinnytech/tqsdk-python",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "shiyu-coder/Kronos": {
       "archived": false,
@@ -8688,13 +8731,13 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "disabled": false,
       "discovery": "historical",
-      "forks": 8303,
+      "forks": 8192,
       "full_name": "shiyu-coder/Kronos",
       "id": 1011567289,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-04-13",
-      "score": 18.78,
+      "score": 18.79,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 47604
@@ -8703,10 +8746,10 @@
         "date": "2026-11-11",
         "stars": 47604
       },
-      "stars": 49631,
+      "stars": 49873,
       "topics": [],
       "url": "https://github.com/shiyu-coder/Kronos",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "shy3130/tick-stock-panel": {
       "archived": false,
@@ -8714,7 +8757,7 @@
       "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
       "disabled": false,
       "discovery": "historical",
-      "forks": 2224,
+      "forks": 2230,
       "full_name": "shy3130/tick-stock-panel",
       "id": 1273015953,
       "language": "Python",
@@ -8729,7 +8772,7 @@
         "date": "2026-10-27",
         "stars": 6355
       },
-      "stars": 9028,
+      "stars": 9039,
       "topics": [
         "a-stock",
         "ai-agent",
@@ -8753,7 +8796,7 @@
         "tsp"
       ],
       "url": "https://github.com/shy3130/tick-stock-panel",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "simonlin1212/TradingAgents-astock": {
       "archived": false,
@@ -8761,13 +8804,13 @@
       "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1048,
+      "forks": 1050,
       "full_name": "simonlin1212/TradingAgents-astock",
       "id": 1237174940,
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-14",
-      "score": 19.34,
+      "score": 19.17,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 3948
@@ -8776,7 +8819,7 @@
         "date": "2026-11-11",
         "stars": 3948
       },
-      "stars": 4221,
+      "stars": 4227,
       "topics": [
         "a-share",
         "ai-agent",
@@ -8792,7 +8835,7 @@
         "trading-agents"
       ],
       "url": "https://github.com/simonlin1212/TradingAgents-astock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "simonlin1212/Vibe-Research": {
       "archived": false,
@@ -8800,13 +8843,13 @@
       "description": "Vibe-Research：A 股、美股、港股的投研工作台 · 自选与持仓、每日复盘、产业资讯、产业研究、个股深挖、回测、研报库，216 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 | A research workbench for China A-shares, US and HK stocks.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 796,
+      "forks": 797,
       "full_name": "simonlin1212/Vibe-Research",
       "id": 1289743790,
       "language": "TypeScript",
       "license": "MIT",
       "pushed_at": "2026-12-14",
-      "score": 19.37,
+      "score": 19.2,
       "star_baseline_12m": {
         "date": "2026-11-07",
         "stars": 3517
@@ -8815,7 +8858,7 @@
         "date": "2026-11-07",
         "stars": 3517
       },
-      "stars": 4302,
+      "stars": 4308,
       "topics": [
         "a-stock",
         "ai-agent",
@@ -8837,7 +8880,7 @@
         "workbuddy"
       ],
       "url": "https://github.com/simonlin1212/Vibe-Research",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "simonlin1212/a-stock-data": {
       "archived": false,
@@ -8845,13 +8888,13 @@
       "description": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro, futures, funds | 16 layers·106 endpoints·37 sources",
       "disabled": false,
       "discovery": "historical",
-      "forks": 2244,
+      "forks": 2246,
       "full_name": "simonlin1212/a-stock-data",
       "id": 1235056479,
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-14",
-      "score": 21.22,
+      "score": 21.06,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 11161
@@ -8860,7 +8903,7 @@
         "date": "2026-10-27",
         "stars": 11161
       },
-      "stars": 12528,
+      "stars": 12549,
       "topics": [
         "a-share",
         "ai-agent",
@@ -8878,7 +8921,7 @@
         "trading"
       ],
       "url": "https://github.com/simonlin1212/a-stock-data",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "simonlin1212/global-stock-data": {
       "archived": false,
@@ -8892,7 +8935,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-14",
-      "score": 18.09,
+      "score": 17.93,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1867
@@ -8901,7 +8944,7 @@
         "date": "2026-11-11",
         "stars": 1867
       },
-      "stars": 2060,
+      "stars": 2070,
       "topics": [
         "0dte",
         "ai-skill",
@@ -8919,7 +8962,7 @@
         "us-stocks"
       ],
       "url": "https://github.com/simonlin1212/global-stock-data",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "simonlin1212/vibe-astock": {
       "archived": false,
@@ -8927,13 +8970,13 @@
       "description": "Vibe AStock：A 股短线复盘与跟踪工作台 · 盯盘异动、情绪复盘（连板天梯、题材轮动、明日验证）、AI 复盘与周报、交易日志、盘前提醒，230 个数据端点。支持 Claude Code、Codex、WorkBuddy 订阅或任意模型 API。 | A short-term trading review and tracking workbench for China A-shares.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 332,
+      "forks": 330,
       "full_name": "simonlin1212/vibe-astock",
       "id": 1316651150,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-14",
-      "score": 17.22,
+      "score": 17.06,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1003
@@ -8942,7 +8985,7 @@
         "date": "2026-11-11",
         "stars": 1003
       },
-      "stars": 1250,
+      "stars": 1255,
       "topics": [
         "a-share",
         "a-stock",
@@ -8966,7 +9009,7 @@
         "workbuddy"
       ],
       "url": "https://github.com/simonlin1212/vibe-astock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "sinall/StrategyEase-Python-SDK": {
       "archived": false,
@@ -8989,13 +9032,13 @@
         "date": "2026-11-11",
         "stars": 1240
       },
-      "stars": 1250,
+      "stars": 1251,
       "topics": [
         "quant",
         "trade"
       ],
       "url": "https://github.com/sinall/StrategyEase-Python-SDK",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "skfolio/skfolio": {
       "archived": false,
@@ -9009,10 +9052,10 @@
       "language": "Python",
       "license": "BSD-3-Clause",
       "pushed_at": "2026-12-16",
-      "score": 18.77,
+      "score": 18.78,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 2777,
+      "stars": 2779,
       "topics": [
         "asset-allocation",
         "backtesting",
@@ -9032,7 +9075,7 @@
         "stress-testing"
       ],
       "url": "https://github.com/skfolio/skfolio",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "skiyee/unibest": {
       "archived": false,
@@ -9055,7 +9098,7 @@
         "date": "2026-12-07",
         "stars": 2337
       },
-      "stars": 2344,
+      "stars": 2346,
       "topics": [
         "template",
         "uni-app",
@@ -9064,7 +9107,7 @@
         "vue3"
       ],
       "url": "https://github.com/skiyee/unibest",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "skyming/iOS-Performance-Optimization": {
       "archived": false,
@@ -9090,7 +9133,7 @@
       "stars": 4883,
       "topics": [],
       "url": "https://github.com/skyming/iOS-Performance-Optimization",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "sngyai/Sequoia-X": {
       "archived": false,
@@ -9113,7 +9156,7 @@
         "date": "2026-11-11",
         "stars": 8613
       },
-      "stars": 9306,
+      "stars": 9313,
       "topics": [
         "a-shares",
         "akshare",
@@ -9127,7 +9170,7 @@
         "turtle-trade"
       ],
       "url": "https://github.com/sngyai/Sequoia-X",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "stefan-jansen/machine-learning-for-trading": {
       "archived": false,
@@ -9141,7 +9184,7 @@
       "language": "Jupyter Notebook",
       "license": "MIT",
       "pushed_at": "2026-12-16",
-      "score": 22.4,
+      "score": 22.24,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 21568
@@ -9150,7 +9193,7 @@
         "date": "2026-10-27",
         "stars": 21568
       },
-      "stars": 22409,
+      "stars": 22417,
       "topics": [
         "algorithmic-trading",
         "artificial-intelligence",
@@ -9172,7 +9215,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "tensortrade-org/tensortrade": {
       "archived": false,
@@ -9195,10 +9238,10 @@
         "date": "2026-11-11",
         "stars": 7269
       },
-      "stars": 7373,
+      "stars": 7374,
       "topics": [],
       "url": "https://github.com/tensortrade-org/tensortrade",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "theBigGavin/marketingdashboard": {
       "archived": false,
@@ -9212,7 +9255,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "pushed_at": "2026-12-16",
-      "score": 16.5,
+      "score": 16.34,
       "star_baseline_12m": {
         "date": "2026-11-22",
         "stars": 500
@@ -9221,7 +9264,7 @@
         "date": "2026-11-22",
         "stars": 500
       },
-      "stars": 750,
+      "stars": 751,
       "topics": [
         "a-share",
         "dashboard",
@@ -9236,7 +9279,7 @@
         "vite"
       ],
       "url": "https://github.com/theBigGavin/marketingdashboard",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "thinh-vu/vnstock": {
       "archived": false,
@@ -9250,7 +9293,7 @@
       "language": null,
       "license": "NOASSERTION",
       "pushed_at": "2026-11-23",
-      "score": 13.78,
+      "score": 13.62,
       "star_baseline_12m": {
         "date": "2026-10-27",
         "stars": 1417
@@ -9269,7 +9312,7 @@
         "stock-screener"
       ],
       "url": "https://github.com/thinh-vu/vnstock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "thinkgem/jeesite5": {
       "archived": false,
@@ -9304,7 +9347,7 @@
         "spring-mvc"
       ],
       "url": "https://github.com/thinkgem/jeesite5",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "thrasher-corp/gocryptotrader": {
       "archived": false,
@@ -9312,13 +9355,13 @@
       "description": "A cryptocurrency trading bot and framework supporting multiple exchanges written in Golang.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 937,
+      "forks": 938,
       "full_name": "thrasher-corp/gocryptotrader",
       "id": 25868356,
       "language": "Go",
       "license": "MIT",
       "pushed_at": "2026-12-15",
-      "score": 19.0,
+      "score": 18.83,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 3468
@@ -9341,7 +9384,7 @@
         "trading-platform"
       ],
       "url": "https://github.com/thrasher-corp/gocryptotrader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "timercrack/trader": {
       "archived": false,
@@ -9349,7 +9392,7 @@
       "description": "期货自动交易",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1914,
+      "forks": 1913,
       "full_name": "timercrack/trader",
       "id": 63857395,
       "language": "C",
@@ -9374,7 +9417,7 @@
         "trade"
       ],
       "url": "https://github.com/timercrack/trader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "tkfy920/qstock": {
       "archived": false,
@@ -9400,7 +9443,7 @@
       "stars": 1957,
       "topics": [],
       "url": "https://github.com/tkfy920/qstock",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "tradoor-terminal/tradoor": {
       "archived": false,
@@ -9411,9 +9454,9 @@
       "forks": 115,
       "full_name": "tradoor-terminal/tradoor",
       "id": 1431869627,
-      "language": "Rust",
+      "language": "TypeScript",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 15.96,
       "star_baseline_12m": {
         "date": "2026-11-18",
@@ -9447,7 +9490,7 @@
         "webgl2"
       ],
       "url": "https://github.com/tradoor-terminal/tradoor",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "tvjsx/trading-vue-js": {
       "archived": false,
@@ -9455,7 +9498,7 @@
       "description": "💹  Hackable charting lib for traders. You can draw literally ANYTHING on top of candlestick charts. [Not Maintained]",
       "disabled": false,
       "discovery": "historical",
-      "forks": 669,
+      "forks": 668,
       "full_name": "tvjsx/trading-vue-js",
       "id": 176145143,
       "language": "JavaScript",
@@ -9470,7 +9513,7 @@
         "date": "2026-11-11",
         "stars": 2311
       },
-      "stars": 2309,
+      "stars": 2308,
       "topics": [
         "algo-trading",
         "bitcoin",
@@ -9487,7 +9530,7 @@
         "vuejs"
       ],
       "url": "https://github.com/tvjsx/trading-vue-js",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "uniswap-python/uniswap-python": {
       "archived": false,
@@ -9504,7 +9547,7 @@
       "score": 17.03,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 1015,
+      "stars": 1014,
       "topics": [
         "amm",
         "api",
@@ -9527,7 +9570,7 @@
         "wrapper"
       ],
       "url": "https://github.com/uniswap-python/uniswap-python",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "virattt/ai-financial-agent": {
       "archived": false,
@@ -9553,7 +9596,7 @@
       "stars": 2046,
       "topics": [],
       "url": "https://github.com/virattt/ai-financial-agent",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "virattt/dexter": {
       "archived": false,
@@ -9561,7 +9604,7 @@
       "description": "An autonomous agent for deep financial research",
       "disabled": false,
       "discovery": "historical",
-      "forks": 3474,
+      "forks": 3472,
       "full_name": "virattt/dexter",
       "id": 1076426995,
       "language": "TypeScript",
@@ -9576,10 +9619,10 @@
         "date": "2026-11-11",
         "stars": 27816
       },
-      "stars": 28084,
+      "stars": 28085,
       "topics": [],
       "url": "https://github.com/virattt/dexter",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "visualHFT/VisualHFT": {
       "archived": false,
@@ -9593,7 +9636,7 @@
       "language": "C#",
       "license": "Apache-2.0",
       "pushed_at": "2026-12-05",
-      "score": 15.7,
+      "score": 15.53,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
       "stars": 1234,
@@ -9620,7 +9663,7 @@
         "wpf-ui"
       ],
       "url": "https://github.com/visualHFT/VisualHFT",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "vnpy/vnpy": {
       "archived": false,
@@ -9628,16 +9671,16 @@
       "description": "基于Python的开源量化交易平台开发框架",
       "disabled": false,
       "discovery": "historical",
-      "forks": 12657,
+      "forks": 12659,
       "full_name": "vnpy/vnpy",
       "id": 31522041,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-14",
-      "score": 23.51,
+      "score": 23.35,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 46774,
+      "stars": 46786,
       "topics": [
         "algotrading",
         "finance",
@@ -9649,7 +9692,7 @@
         "vnpy"
       ],
       "url": "https://github.com/vnpy/vnpy",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "waditu/czsc": {
       "archived": false,
@@ -9657,7 +9700,7 @@
       "description": "缠中说禅技术分析工具；缠论；股票；期货；Quant；量化交易",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1826,
+      "forks": 1827,
       "full_name": "waditu/czsc",
       "id": 191319306,
       "language": "Rust",
@@ -9672,14 +9715,14 @@
         "date": "2026-11-11",
         "stars": 6592
       },
-      "stars": 6709,
+      "stars": 6710,
       "topics": [
         "czsc",
         "quant",
         "tushare"
       ],
       "url": "https://github.com/waditu/czsc",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "warp-id/solana-trading-bot": {
       "archived": false,
@@ -9714,7 +9757,7 @@
         "solana-token-bot"
       ],
       "url": "https://github.com/warp-id/solana-trading-bot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "wbh604/UZI-Skill": {
       "archived": false,
@@ -9728,7 +9771,7 @@
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-11",
-      "score": 19.74,
+      "score": 19.58,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 7584
@@ -9737,10 +9780,10 @@
         "date": "2026-11-11",
         "stars": 7584
       },
-      "stars": 7832,
+      "stars": 7836,
       "topics": [],
       "url": "https://github.com/wbh604/UZI-Skill",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "wechat-article/wechat-article-exporter": {
       "archived": false,
@@ -9748,7 +9791,7 @@
       "description": "一款在线的 微信公众号文章批量下载 工具，支持导出阅读量与评论数据，无需搭建任何环境，可通过 在线网站 使用，支持 docker 私有化部署和 Cloudflare 部署。  支持下载各种文件格式，其中 HTML 格式可100%还原文章排版与样式。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 2300,
+      "forks": 2299,
       "full_name": "wechat-article/wechat-article-exporter",
       "id": 830077101,
       "language": "TypeScript",
@@ -9763,7 +9806,7 @@
         "date": "2026-11-11",
         "stars": 13147
       },
-      "stars": 13241,
+      "stars": 13244,
       "topics": [
         "download",
         "wechat",
@@ -9771,7 +9814,7 @@
         "wechat-download"
       ],
       "url": "https://github.com/wechat-article/wechat-article-exporter",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "weslynn/AlphaTree-graphic-deep-neural-network": {
       "archived": false,
@@ -9802,7 +9845,7 @@
         "neural-network"
       ],
       "url": "https://github.com/weslynn/AlphaTree-graphic-deep-neural-network",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "whchien/ai-trader": {
       "archived": false,
@@ -9810,7 +9853,7 @@
       "description": "Backtrader-powered backtesting framework for algorithmic trading, featuring 20+ strategies, multi-market support, CLI tools, and an integrated MCP server for professional traders.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 143,
+      "forks": 142,
       "full_name": "whchien/ai-trader",
       "id": 816848129,
       "language": "Python",
@@ -9840,7 +9883,7 @@
         "trading"
       ],
       "url": "https://github.com/whchien/ai-trader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "whittlem/pycryptobot": {
       "archived": false,
@@ -9886,7 +9929,7 @@
         "trading-strategies"
       ],
       "url": "https://github.com/whittlem/pycryptobot",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "wondertrader/wondertrader": {
       "archived": false,
@@ -9894,7 +9937,7 @@
       "description": "WonderTrader——量化研发交易一站式框架",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1205,
+      "forks": 1204,
       "full_name": "wondertrader/wondertrader",
       "id": 251212498,
       "language": "C++",
@@ -9903,7 +9946,7 @@
       "score": 15.25,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 6482,
+      "stars": 6483,
       "topics": [
         "algotrading",
         "cpp",
@@ -9916,7 +9959,7 @@
         "wondertrader"
       ],
       "url": "https://github.com/wondertrader/wondertrader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "wquguru/nof0": {
       "archived": false,
@@ -9930,7 +9973,7 @@
       "language": "Go",
       "license": null,
       "pushed_at": "2025-12-07",
-      "score": 13.76,
+      "score": 13.77,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 2753
@@ -9939,7 +9982,7 @@
         "date": "2026-11-11",
         "stars": 2753
       },
-      "stars": 2760,
+      "stars": 2762,
       "topics": [
         "agentic-ai",
         "ai",
@@ -9954,7 +9997,7 @@
         "trading-bot"
       ],
       "url": "https://github.com/wquguru/nof0",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "xcanwin/KeepChatGPT": {
       "archived": false,
@@ -9977,7 +10020,7 @@
         "date": "2026-11-11",
         "stars": 14890
       },
-      "stars": 14878,
+      "stars": 14876,
       "topics": [
         "ai",
         "chatgpt",
@@ -9986,7 +10029,7 @@
         "userscript"
       ],
       "url": "https://github.com/xcanwin/KeepChatGPT",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "xiaojinzi123/Component": {
       "archived": false,
@@ -10025,7 +10068,7 @@
         "service"
       ],
       "url": "https://github.com/xiaojinzi123/Component",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "xtuhcy/gecco": {
       "archived": false,
@@ -10058,7 +10101,7 @@
         "jsoup"
       ],
       "url": "https://github.com/xtuhcy/gecco",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "xuchonglang/investing-for-beginners": {
       "archived": false,
@@ -10066,7 +10109,7 @@
       "description": "美股、期权与加密货币知识框架",
       "disabled": false,
       "discovery": "historical",
-      "forks": 415,
+      "forks": 416,
       "full_name": "xuchonglang/investing-for-beginners",
       "id": 1287845516,
       "language": null,
@@ -10081,10 +10124,10 @@
         "date": "2026-11-11",
         "stars": 4452
       },
-      "stars": 5915,
+      "stars": 5920,
       "topics": [],
       "url": "https://github.com/xuchonglang/investing-for-beginners",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "yasinkuyu/binance-trader": {
       "archived": false,
@@ -10092,7 +10135,7 @@
       "description": "💰 Cryptocurrency Trading Bot for Binance (Experimental)",
       "disabled": false,
       "discovery": "historical",
-      "forks": 822,
+      "forks": 821,
       "full_name": "yasinkuyu/binance-trader",
       "id": 106051375,
       "language": "Python",
@@ -10117,7 +10160,7 @@
         "trade"
       ],
       "url": "https://github.com/yasinkuyu/binance-trader",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "yijixiuxin/chanlun-pro": {
       "archived": false,
@@ -10130,8 +10173,8 @@
       "id": 436810562,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-14",
-      "score": 16.89,
+      "pushed_at": "2026-12-17",
+      "score": 17.22,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 1092
@@ -10147,7 +10190,7 @@
         "python"
       ],
       "url": "https://github.com/yijixiuxin/chanlun-pro",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "yutiansut/QUANTAXIS": {
       "archived": false,
@@ -10155,7 +10198,7 @@
       "description": "QUANTAXIS 支持任务调度 分布式部署的 股票/期货/期权  数据/回测/模拟/交易/可视化/多账户 纯本地量化解决方案",
       "disabled": false,
       "discovery": "historical",
-      "forks": 3481,
+      "forks": 3482,
       "full_name": "yutiansut/QUANTAXIS",
       "id": 54972769,
       "language": "Python",
@@ -10175,7 +10218,7 @@
         "quant"
       ],
       "url": "https://github.com/yutiansut/QUANTAXIS",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "zadescoxp/calibrain-harness": {
       "archived": false,
@@ -10189,7 +10232,7 @@
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-11-30",
-      "score": 13.73,
+      "score": 13.56,
       "star_baseline_12m": {
         "date": "2026-11-15",
         "stars": 306
@@ -10209,7 +10252,7 @@
         "trading-harness"
       ],
       "url": "https://github.com/zadescoxp/calibrain-harness",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "zgsfsec/Full-Chain-Sentinel-System": {
       "archived": false,
@@ -10217,13 +10260,13 @@
       "description": "全链哨兵，是集Web 渗透、安卓 App 安全测试、iOS APP安全测试、攻防批量打点、自动化应急响应、开源漏洞监测、网络安全检查为一体的网络安全 Agent，用于安全服务交付自动化辅助，禁止用于非法用途。",
       "disabled": false,
       "discovery": "historical",
-      "forks": 389,
+      "forks": 388,
       "full_name": "zgsfsec/Full-Chain-Sentinel-System",
       "id": 1421622972,
       "language": "TypeScript",
       "license": "MIT",
       "pushed_at": "2026-12-16",
-      "score": 17.49,
+      "score": 17.33,
       "star_baseline_12m": {
         "date": "2026-11-11",
         "stars": 869
@@ -10232,7 +10275,7 @@
         "date": "2026-11-11",
         "stars": 869
       },
-      "stars": 1326,
+      "stars": 1328,
       "topics": [
         "agent",
         "blue-team",
@@ -10246,7 +10289,7 @@
         "self-agent-id"
       ],
       "url": "https://github.com/zgsfsec/Full-Chain-Sentinel-System",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "zhangxiangliang/stock-api": {
       "archived": false,
@@ -10259,7 +10302,7 @@
       "id": 281355218,
       "language": "TypeScript",
       "license": "MIT",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-17",
       "score": 18.22,
       "star_baseline_12m": {
         "date": "2026-11-11",
@@ -10269,7 +10312,7 @@
         "date": "2026-11-11",
         "stars": 2000
       },
-      "stars": 2020,
+      "stars": 2021,
       "topics": [
         "browser",
         "mcp",
@@ -10277,7 +10320,7 @@
         "stocks"
       ],
       "url": "https://github.com/zhangxiangliang/stock-api",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "ztx888/HaloWebUI": {
       "archived": false,
@@ -10303,7 +10346,7 @@
       "stars": 1136,
       "topics": [],
       "url": "https://github.com/ztx888/HaloWebUI",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     },
     "zvtvz/zvt": {
       "archived": false,
@@ -10311,7 +10354,7 @@
       "description": "modular quant framework.",
       "disabled": false,
       "discovery": "historical",
-      "forks": 1014,
+      "forks": 1015,
       "full_name": "zvtvz/zvt",
       "id": 179451497,
       "language": "Python",
@@ -10326,7 +10369,7 @@
         "date": "2026-11-11",
         "stars": 4335
       },
-      "stars": 4351,
+      "stars": 4350,
       "topics": [
         "algorithmic-trading",
         "backtesting",
@@ -10348,10 +10391,10 @@
         "zvt"
       ],
       "url": "https://github.com/zvtvz/zvt",
-      "verified_at": "2026-12-16"
+      "verified_at": "2026-12-17"
     }
   },
-  "run_date": "2026-12-16",
+  "run_date": "2026-12-17",
   "warnings": [
     "项目已移除或不可访问：tradecatlabs-projects/tradecat-public"
   ]
