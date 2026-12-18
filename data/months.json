@@ -11497,6 +11497,36 @@
         "url": "https://github.com/skiyee/unibest",
         "verified_at": "2026-12-07"
       },
+      "stlavcd/qanat": {
+        "archived": false,
+        "created_at": "2026-09-05",
+        "description": "A data platform for investment research. Ingests financial data sources and computes point-in-time financial metrics for valuation and screening. Delivered as an MCP server.",
+        "disabled": false,
+        "discovery": "active",
+        "first_seen": "2026-12-18",
+        "forks": 57,
+        "full_name": "stlavcd/qanat",
+        "id": 1358286075,
+        "language": "Python",
+        "license": "MIT",
+        "pushed_at": "2026-12-17",
+        "score": 15.15,
+        "star_baseline_12m": null,
+        "star_baseline_6m": null,
+        "stars": 343,
+        "topics": [
+          "alpha-research",
+          "backtesting",
+          "duckdb",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "quant",
+          "quantitative-finance",
+          "trading-toolkit"
+        ],
+        "url": "https://github.com/stlavcd/qanat"
+      },
       "yeahrb/CEX-Option-Futures-Crypto-Quant-Algorithm-Trading-Bot": {
         "archived": false,
         "created_at": "2013-04-05",
