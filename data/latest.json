@@ -4,36 +4,39 @@
   "repositories": [
     {
       "archived": false,
-      "created_at": "2026-09-05",
-      "description": "A data platform for investment research. Ingests financial data sources and computes point-in-time financial metrics for valuation and screening. Delivered as an MCP server.",
+      "created_at": "2026-11-20",
+      "description": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
       "disabled": false,
       "discovery": "active",
-      "first_seen": "2026-12-18",
-      "forks": 57,
-      "full_name": "stlavcd/qanat",
-      "id": 1358286075,
+      "first_seen": "2026-12-19",
+      "forks": 59,
+      "full_name": "TalyxTerminal/TalyxTerminal",
+      "id": 1465588420,
       "language": "Python",
-      "license": "MIT",
-      "pushed_at": "2026-12-17",
-      "score": 15.15,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18",
+      "score": 15.2,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 343,
+      "stars": 354,
       "topics": [
-        "alpha-research",
+        "ai-agent",
         "backtesting",
-        "duckdb",
+        "charting",
+        "crypto",
+        "desktop-app",
+        "finance",
         "mcp",
-        "mcp-server",
-        "model-context-protocol",
+        "python",
         "quant",
-        "quantitative-finance",
-        "trading-toolkit"
+        "react",
+        "stocks",
+        "trading"
       ],
-      "url": "https://github.com/stlavcd/qanat"
+      "url": "https://github.com/TalyxTerminal/TalyxTerminal"
     }
   ],
-  "run_date": "2026-12-18",
+  "run_date": "2026-12-19",
   "topic_papers": {},
   "topic_repositories": {}
 }

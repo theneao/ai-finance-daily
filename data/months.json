@@ -4403,31 +4403,6 @@
         "title": "When Price Charts Rhyme: Historical Visual Retrieval for Stock Return Prediction",
         "updated": "2026-11-18"
       },
-      "2611.24845": {
-        "abstract": "Existing AI agents can retrieve information, call tools, run experiments, and produce multi-step outputs. Yet most are built around relatively static workflows and struggle to preserve reliable state as the environment changes. Financial trading makes this limitation especially consequential: prices, news, market conditions, portfolio positions, and available capital evolve continuously. A result is useful only when it remains tied to the correct time, data snapshot, and execution context. We present Vibe-Trading, a comprehensive agent-native trading framework and all-in-one workspace for building, evaluating, and evolving agents for financial trading. It unifies market research, financial data, strategy generation, backtesting, portfolio analysis, paper trading, multi-agent collaboration, and optional broker execution. Its central contribution is an architecture that keeps results, evidence, research history, and trading authority connected throughout the research-to-action process. Each result retains its source, temporal scope, configuration, and producing run. Shared evidence grounding enables verification, versioned research records support reproducible continuation, and an explicit authority gate separates strategy research from live execution. Together, these designs provide a practical foundation for trading agents whose results can be traced, reproduced, and acted on only under explicit authority.",
-        "authors": [
-          "Haozhe Wu",
-          "Zhonghang Li",
-          "Chao Huang"
-        ],
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "cs.MA",
-          "q-fin.CP",
-          "q-fin.TR"
-        ],
-        "code_match": "arxiv-page",
-        "code_url": "https://github.com/HKUDS/Vibe-Trading",
-        "comment": "",
-        "first_seen": "2026-11-19",
-        "id": "2611.24845",
-        "paper_url": "https://arxiv.org/abs/2611.24845",
-        "pdf_url": "https://arxiv.org/pdf/2611.24845",
-        "published": "2026-11-18",
-        "title": "Vibe-Trading: Towards Agent-Native Trading",
-        "updated": "2026-11-18"
-      },
       "2611.30112": {
         "abstract": "On a given trading day, a stock-factor panel describes both how stocks differ across factors and how each factor varies across stocks. Most stock Transformers model relationships among stocks or across time. We introduce FToken, which also models relationships among factors. Its factor branch encodes all stocks' values for one factor as a token, applies self-attention across factors, and maps the result back to one return forecast per stock. A second branch applies attention across stocks in the same panel. A gate combines their forecasts using trailing factor covariance and market volatility. We evaluate both branches on NASDAQ, NYSE, and S&P 500 with the benchmarks' five price features and with 158 factors computed from the same data. On the 158-factor NASDAQ panel, averaging the two forecasts yields an information coefficient (IC) of 0.0421, compared with 0.0392 for the strongest external baseline. The gate raises IC to 0.0443 and gives the highest annualized excess return after costs. The equal-weight ensemble has the higher portfolio information ratio. Both combinations also improve on the strongest external baseline in mean IC on the other two 158-factor panels. On the five-feature NYSE panel, the differences are within the variation across seeds. ```",
         "authors": [
@@ -11060,6 +11035,39 @@
           "wealth-lab-8-windows"
         ],
         "url": "https://github.com/SYNCBLUEBEST/wealth-lab-8-pro"
+      },
+      "TalyxTerminal/TalyxTerminal": {
+        "archived": false,
+        "created_at": "2026-11-20",
+        "description": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
+        "disabled": false,
+        "discovery": "active",
+        "first_seen": "2026-12-19",
+        "forks": 59,
+        "full_name": "TalyxTerminal/TalyxTerminal",
+        "id": 1465588420,
+        "language": "Python",
+        "license": "Apache-2.0",
+        "pushed_at": "2026-12-18",
+        "score": 15.2,
+        "star_baseline_12m": null,
+        "star_baseline_6m": null,
+        "stars": 354,
+        "topics": [
+          "ai-agent",
+          "backtesting",
+          "charting",
+          "crypto",
+          "desktop-app",
+          "finance",
+          "mcp",
+          "python",
+          "quant",
+          "react",
+          "stocks",
+          "trading"
+        ],
+        "url": "https://github.com/TalyxTerminal/TalyxTerminal"
       },
       "TreborNamor/strategy-workbench-ml": {
         "archived": false,
