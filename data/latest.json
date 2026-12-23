@@ -1,62 +1,74 @@
 {
-  "collection_warnings": [],
-  "papers": [
-    {
-      "abstract": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
-      "authors": [
-        "Sreraman Muralidharan"
-      ],
-      "categories": [
-        "cs.LG",
-        "q-fin.CP",
-        "q-fin.TR"
-      ],
-      "code_match": "title-match",
-      "code_url": "https://github.com/prajjwalgandharv/Stock-price-direction-prediction-using-XGBoost-and-Deep-Learning",
-      "comment": "",
-      "first_seen": "2026-12-22",
-      "id": "2612.31148",
-      "paper_url": "https://arxiv.org/abs/2612.31148",
-      "pdf_url": "https://arxiv.org/pdf/2612.31148",
-      "published": "2026-12-18",
-      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
-      "updated": "2026-12-18"
-    }
+  "collection_warnings": [
+    "arXiv 论文源采集失败（HTTPError）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
   ],
+  "papers": [],
   "repositories": [
     {
       "archived": false,
-      "created_at": "2025-12-09",
-      "description": "Open-source quantitative decision lab: test market assumptions, preserve negative results, and reproduce evidence.",
+      "created_at": "2026-09-18",
+      "description": "基于 Cloudflare Workers 的轻量 WebSSH 工作台，支持主机管理、加密存储、SFTP、进程监控与地球可视化。A lightweight WebSSH workspace on Cloudflare Workers with host management, encrypted storage, SFTP, process monitoring and globe visualization. ",
       "disabled": false,
-      "discovery": "active",
-      "first_seen": "2026-12-22",
-      "forks": 57,
-      "full_name": "DresdenGman/EPSILON-trading-simulator",
-      "id": 1112772354,
+      "discovery": "historical",
+      "first_seen": "2026-12-23",
+      "forks": 255,
+      "full_name": "aozorae/EdgeSSH",
+      "id": 1376092823,
       "language": "TypeScript",
-      "license": "MIT",
-      "pushed_at": "2026-12-21",
-      "score": 15.08,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-19",
+      "score": 15.45,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 330,
+      "stars": 546,
       "topics": [
-        "backtesting",
-        "decision-science",
-        "fastapi",
-        "fintech",
-        "nextjs",
-        "open-source",
-        "python",
-        "quantitative-research",
-        "reproducible-research",
-        "typescript"
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "server-management",
+        "sftp",
+        "ssh-client",
+        "web-terminal",
+        "webssh"
       ],
-      "url": "https://github.com/DresdenGman/EPSILON-trading-simulator"
+      "url": "https://github.com/aozorae/EdgeSSH",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "archived": false,
+      "created_at": "2026-12-16",
+      "description": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
+      "disabled": false,
+      "discovery": "new",
+      "first_seen": "2026-12-23",
+      "forks": 29,
+      "full_name": "AlphaPilotHQ/apilot",
+      "id": 1498564837,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23",
+      "score": 14.26,
+      "star_baseline_12m": null,
+      "star_baseline_6m": null,
+      "stars": 205,
+      "topics": [
+        "a-shares",
+        "algorithmic-trading",
+        "backtesting",
+        "crypto",
+        "factor-investing",
+        "financial-data",
+        "hyperliquid",
+        "market-data",
+        "python",
+        "quant",
+        "quantitative-finance",
+        "quantitative-trading",
+        "stock-data"
+      ],
+      "url": "https://github.com/AlphaPilotHQ/apilot"
     }
   ],
-  "run_date": "2026-12-22",
+  "run_date": "2026-12-23",
   "topic_papers": {},
   "topic_repositories": {}
 }
