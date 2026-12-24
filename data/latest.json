@@ -1,74 +1,63 @@
 {
-  "collection_warnings": [
-    "arXiv 论文源采集失败（HTTPError）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
+  "collection_warnings": [],
+  "papers": [
+    {
+      "abstract": "LLM agents increasingly act across multiple days, and financial trading makes this temporal dependence concrete: market research becomes executable orders whose consequences persist in account positions and memory. However, existing benchmarks rely on simplified market assumptions, and potential prior knowledge of market outcomes limits what their results reveal, leaving open whether agents can sustain trading under realistic constraints. To address this gap, we introduce SortinoStreet, a unified environment for stock, ETF, and option trading in broker-connected paper-trading and local backtest modes, alongside DayWeave, a reference harness that organizes daily trading routines through agent-maintained memory and skills while preserving model autonomy over research, memory, and execution. To rule out potential prior knowledge of market outcomes, we evaluate leading proprietary and open-weight models strictly on post-release market periods. Across paper-trading and backtest modes, our comprehensive evaluations show that some LLM agents can trade profitably, yet achieving sustained profitability remains challenging. Behavioral analysis across exposure, run-to-run consistency, and decision intervals offers insights into designing autonomous trading agents.",
+      "authors": [
+        "Quanfeng Lu",
+        "Yike Wang",
+        "Shuai Zhong",
+        "Jiayan Guo",
+        "Sijun He",
+        "Ye Luo",
+        "Ping Luo"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "code_match": null,
+      "code_url": null,
+      "comment": "",
+      "first_seen": "2026-12-24",
+      "id": "2612.36412",
+      "paper_url": "https://arxiv.org/abs/2612.36412",
+      "pdf_url": "https://arxiv.org/pdf/2612.36412",
+      "published": "2026-12-22",
+      "title": "SortinoStreet: Evaluating Persistent LLM Traders Against the Tape",
+      "updated": "2026-12-22"
+    }
   ],
-  "papers": [],
   "repositories": [
     {
       "archived": false,
-      "created_at": "2026-09-18",
-      "description": "基于 Cloudflare Workers 的轻量 WebSSH 工作台，支持主机管理、加密存储、SFTP、进程监控与地球可视化。A lightweight WebSSH workspace on Cloudflare Workers with host management, encrypted storage, SFTP, process monitoring and globe visualization. ",
+      "created_at": "2025-10-19",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "disabled": false,
       "discovery": "historical",
-      "first_seen": "2026-12-23",
-      "forks": 255,
-      "full_name": "aozorae/EdgeSSH",
-      "id": 1376092823,
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "pushed_at": "2026-12-19",
-      "score": 15.45,
-      "star_baseline_12m": null,
-      "star_baseline_6m": null,
-      "stars": 546,
-      "topics": [
-        "cloudflare-d1",
-        "cloudflare-workers",
-        "server-management",
-        "sftp",
-        "ssh-client",
-        "web-terminal",
-        "webssh"
-      ],
-      "url": "https://github.com/aozorae/EdgeSSH",
-      "verified_at": "2026-12-23"
-    },
-    {
-      "archived": false,
-      "created_at": "2026-12-16",
-      "description": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "disabled": false,
-      "discovery": "new",
-      "first_seen": "2026-12-23",
-      "forks": 29,
-      "full_name": "AlphaPilotHQ/apilot",
-      "id": 1498564837,
+      "first_seen": "2026-12-24",
+      "forks": 1570,
+      "full_name": "tradermonty/claude-trading-skills",
+      "id": 1079356098,
       "language": "Python",
-      "license": "Apache-2.0",
-      "pushed_at": "2026-12-23",
-      "score": 14.26,
+      "license": "MIT",
+      "pushed_at": "2026-12-24",
+      "score": 21.2,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 205,
+      "stars": 11225,
       "topics": [
-        "a-shares",
-        "algorithmic-trading",
+        "agent-skills",
         "backtesting",
-        "crypto",
-        "factor-investing",
-        "financial-data",
-        "hyperliquid",
-        "market-data",
-        "python",
-        "quant",
-        "quantitative-finance",
-        "quantitative-trading",
-        "stock-data"
+        "claude-code",
+        "claude-skills",
+        "risk-management",
+        "trading"
       ],
-      "url": "https://github.com/AlphaPilotHQ/apilot"
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "verified_at": "2026-12-24"
     }
   ],
-  "run_date": "2026-12-23",
+  "run_date": "2026-12-24",
   "topic_papers": {},
   "topic_repositories": {}
 }
