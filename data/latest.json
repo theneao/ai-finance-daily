@@ -1,63 +1,132 @@
 {
-  "collection_warnings": [],
-  "papers": [
-    {
-      "abstract": "LLM agents increasingly act across multiple days, and financial trading makes this temporal dependence concrete: market research becomes executable orders whose consequences persist in account positions and memory. However, existing benchmarks rely on simplified market assumptions, and potential prior knowledge of market outcomes limits what their results reveal, leaving open whether agents can sustain trading under realistic constraints. To address this gap, we introduce SortinoStreet, a unified environment for stock, ETF, and option trading in broker-connected paper-trading and local backtest modes, alongside DayWeave, a reference harness that organizes daily trading routines through agent-maintained memory and skills while preserving model autonomy over research, memory, and execution. To rule out potential prior knowledge of market outcomes, we evaluate leading proprietary and open-weight models strictly on post-release market periods. Across paper-trading and backtest modes, our comprehensive evaluations show that some LLM agents can trade profitably, yet achieving sustained profitability remains challenging. Behavioral analysis across exposure, run-to-run consistency, and decision intervals offers insights into designing autonomous trading agents.",
-      "authors": [
-        "Quanfeng Lu",
-        "Yike Wang",
-        "Shuai Zhong",
-        "Jiayan Guo",
-        "Sijun He",
-        "Ye Luo",
-        "Ping Luo"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "code_match": null,
-      "code_url": null,
-      "comment": "",
-      "first_seen": "2026-12-24",
-      "id": "2612.36412",
-      "paper_url": "https://arxiv.org/abs/2612.36412",
-      "pdf_url": "https://arxiv.org/pdf/2612.36412",
-      "published": "2026-12-22",
-      "title": "SortinoStreet: Evaluating Persistent LLM Traders Against the Tape",
-      "updated": "2026-12-22"
-    }
+  "collection_warnings": [
+    "arXiv 论文源采集失败（HTTPError）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
   ],
+  "papers": [],
   "repositories": [
     {
       "archived": false,
-      "created_at": "2025-10-19",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "created_at": "2025-09-15",
+      "description": "面向研发全流程的 AI 智能验证与质量保障平台,功能即插件、双向 MCP、开源可私有化部署 |  Open-source AI verification & QA platform for the full development lifecycle. Plugin-driven, bidirectional MCP support, and fully self-hostable.",
       "disabled": false,
       "discovery": "historical",
-      "first_seen": "2026-12-24",
-      "forks": 1570,
-      "full_name": "tradermonty/claude-trading-skills",
-      "id": 1079356098,
+      "first_seen": "2026-12-25",
+      "forks": 195,
+      "full_name": "MGdaasLab/WHartTest",
+      "id": 1056929561,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-25",
+      "score": 17.21,
+      "star_baseline_12m": null,
+      "star_baseline_6m": null,
+      "stars": 1127,
+      "topics": [
+        "ai-test-platform",
+        "ai-testing",
+        "automated-testing",
+        "browser-automation",
+        "intelligent-testing",
+        "test-case-generation"
+      ],
+      "url": "https://github.com/MGdaasLab/WHartTest",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "archived": false,
+      "created_at": "2026-12-15",
+      "description": "gnm — adapted from a trending project",
+      "disabled": false,
+      "discovery": "historical",
+      "first_seen": "2026-12-25",
+      "forks": 8,
+      "full_name": "bharinosha/gnm",
+      "id": 1497345209,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-24",
+      "score": 15.87,
+      "star_baseline_12m": null,
+      "star_baseline_6m": null,
+      "stars": 520,
+      "topics": [
+        "ai",
+        "cli",
+        "gnm",
+        "open-source",
+        "python"
+      ],
+      "url": "https://github.com/bharinosha/gnm",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "archived": false,
+      "created_at": "2026-12-11",
+      "description": "调研 Skill：去小红书、抖音等 16 个平台找真实评论，做竞品分析、选题和舆情。Open-source research Skill for Claude Code and Codex. Give it a topic, brand, company or account. It finds real posts and comments on 16 social platforms, looks up market data such as prices and financial reports, and writes a report that links to the original posts. Free sources first, paid data optional.",
+      "disabled": false,
+      "discovery": "new",
+      "first_seen": "2026-12-25",
+      "forks": 36,
+      "full_name": "mcncarl/yichen-research-skill",
+      "id": 1492171286,
       "language": "Python",
       "license": "MIT",
       "pushed_at": "2026-12-24",
-      "score": 21.2,
+      "score": 14.55,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 11225,
+      "stars": 243,
       "topics": [
         "agent-skills",
-        "backtesting",
+        "bilibili",
         "claude-code",
+        "claude-code-skills",
         "claude-skills",
-        "risk-management",
-        "trading"
+        "codex",
+        "competitor-analysis",
+        "deep-research",
+        "douyin",
+        "market-research",
+        "reddit",
+        "social-listening",
+        "social-media",
+        "social-media-analysis",
+        "socialbatchapi",
+        "tiktok",
+        "user-research",
+        "xiaohongshu"
       ],
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "verified_at": "2026-12-24"
+      "url": "https://github.com/mcncarl/yichen-research-skill"
+    },
+    {
+      "archived": false,
+      "created_at": "2026-07-29",
+      "description": "👑 Enterprise-grade, high-frequency quantitative scalp trading engine for XAUUSD (Gold). Driven by PyTorch (TCN + Self-Attention), Smart Money Concepts (SMC/ICT) , Win32 C++ MT5 IPC bindings, and a real-time FastAPI Canvas Web Dashboard.",
+      "disabled": false,
+      "discovery": "active",
+      "first_seen": "2026-12-25",
+      "forks": 27,
+      "full_name": "Opselon/NexusTradingForexBot",
+      "id": 1316607103,
+      "language": "Python",
+      "license": "MIT",
+      "pushed_at": "2026-12-23",
+      "score": 14.08,
+      "star_baseline_12m": null,
+      "star_baseline_6m": null,
+      "stars": 204,
+      "topics": [
+        "algorithmic-trading-quantitative",
+        "forex",
+        "mt5",
+        "mt5-strategy",
+        "python",
+        "pytorch"
+      ],
+      "url": "https://github.com/Opselon/NexusTradingForexBot"
     }
   ],
-  "run_date": "2026-12-24",
+  "run_date": "2026-12-25",
   "topic_papers": {},
   "topic_repositories": {}
 }
