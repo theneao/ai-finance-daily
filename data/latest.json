@@ -1,65 +1,30 @@
 {
-  "collection_warnings": [
-    "arXiv 论文源采集失败（HTTPError）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
-  ],
+  "collection_warnings": [],
   "papers": [],
   "repositories": [
     {
       "archived": false,
-      "created_at": "2026-01-01",
-      "description": "A comprehensive dataset of 1.1 billion trading records from Polymarket, processed into multiple analysis-ready formats. Features cleaned data, unified token perspectives, and user-level transformations — ready for market research, behavioral studies, and quantitative analysis.",
+      "created_at": "2026-01-31",
+      "description": "自在量化的开放接口",
       "disabled": false,
       "discovery": "historical",
-      "first_seen": "2026-12-26",
-      "forks": 128,
-      "full_name": "SII-WANGZJ/Polymarket_data",
-      "id": 1126217925,
+      "first_seen": "2026-12-27",
+      "forks": 73,
+      "full_name": "zzquant/zzshare",
+      "id": 1146383303,
       "language": "Python",
       "license": "MIT",
-      "pushed_at": "2026-12-25",
-      "score": 16.89,
-      "star_baseline_12m": {
-        "date": "2026-11-11",
-        "stars": 897
-      },
-      "star_baseline_6m": {
-        "date": "2026-11-11",
-        "stars": 897
-      },
-      "stars": 938,
-      "topics": [],
-      "url": "https://github.com/SII-WANGZJ/Polymarket_data",
-      "verified_at": "2026-12-26"
-    },
-    {
-      "archived": false,
-      "created_at": "2023-03-23",
-      "description": "参考Genshin的GamePlay框架，基于 TaoTie 轻量级 Unity 框架构建，涵盖战斗（AbilitySystem）、解谜（SceneGroup）、怪物 AI、剧情（Story）、相机控制等完整游戏玩法系统。  使用 Json 序列化的 Graph 编辑器进行可视化配置，Proto/Json序列化的配置加载，YooAsset 管理资源,架构方便支持热更",
-      "disabled": false,
-      "discovery": "historical",
-      "first_seen": "2026-12-26",
-      "forks": 80,
-      "full_name": "526077247/GenshinGamePlay",
-      "id": 617934779,
-      "language": "C#",
-      "license": "MIT",
-      "pushed_at": "2026-12-19",
-      "score": 14.64,
+      "pushed_at": "2026-12-23",
+      "score": 15.3,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
       "stars": 501,
-      "topics": [
-        "ability-system",
-        "gameplay",
-        "gas",
-        "genshin",
-        "unity"
-      ],
-      "url": "https://github.com/526077247/GenshinGamePlay",
-      "verified_at": "2026-12-26"
+      "topics": [],
+      "url": "https://github.com/zzquant/zzshare",
+      "verified_at": "2026-12-27"
     }
   ],
-  "run_date": "2026-12-26",
+  "run_date": "2026-12-27",
   "topic_papers": {},
   "topic_repositories": {}
 }
