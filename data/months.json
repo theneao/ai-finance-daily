@@ -11036,6 +11036,43 @@
         ],
         "url": "https://github.com/DresdenGman/EPSILON-trading-simulator"
       },
+      "JulyIghor/QtBitcoinTrader": {
+        "archived": false,
+        "created_at": "2013-05-14",
+        "description": "Secure multi crypto exchange trading client",
+        "disabled": false,
+        "discovery": "historical",
+        "first_seen": "2026-12-29",
+        "forks": 371,
+        "full_name": "JulyIghor/QtBitcoinTrader",
+        "id": 10065107,
+        "language": "C++",
+        "license": "NOASSERTION",
+        "pushed_at": "2026-12-28",
+        "score": 16.62,
+        "star_baseline_12m": {
+          "date": "2026-11-11",
+          "stars": 800
+        },
+        "star_baseline_6m": {
+          "date": "2026-11-11",
+          "stars": 800
+        },
+        "stars": 801,
+        "topics": [
+          "bitcoin",
+          "btc",
+          "crypto",
+          "cryptocurrency",
+          "currency-pairs",
+          "ethereum",
+          "exchange",
+          "trade",
+          "trading"
+        ],
+        "url": "https://github.com/JulyIghor/QtBitcoinTrader",
+        "verified_at": "2026-12-29"
+      },
       "Linus-Ma/CryptoPerpML": {
         "archived": false,
         "created_at": "2026-12-14",
@@ -11737,6 +11774,34 @@
         "url": "https://github.com/jackson-cmd/zeus-options-terminal",
         "verified_at": "2026-12-05"
       },
+      "judder659/Forven": {
+        "archived": false,
+        "created_at": "2026-06-21",
+        "description": "An open-source research lab for crypto strategies. Build trading rules, backtest them on historical prices and paper trade on your own computer.",
+        "disabled": false,
+        "discovery": "active",
+        "first_seen": "2026-12-29",
+        "forks": 114,
+        "full_name": "judder659/Forven",
+        "id": 1276367807,
+        "language": "Python",
+        "license": "AGPL-3.0",
+        "pushed_at": "2026-12-29",
+        "score": 15.26,
+        "star_baseline_12m": null,
+        "star_baseline_6m": null,
+        "stars": 366,
+        "topics": [
+          "backtesting",
+          "cryptocurrency",
+          "paper-trading",
+          "python",
+          "self-hosted",
+          "sveltekit",
+          "trading-strategies"
+        ],
+        "url": "https://github.com/judder659/Forven"
+      },
       "kay-ou/ptradeAPI": {
         "archived": false,
         "created_at": "2025-06-06",
@@ -12076,48 +12141,6 @@
           "trading-toolkit"
         ],
         "url": "https://github.com/stlavcd/qanat"
-      },
-      "superdesk-one/superdesk": {
-        "archived": false,
-        "created_at": "2026-12-20",
-        "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
-        "disabled": false,
-        "discovery": "historical",
-        "first_seen": "2026-12-28",
-        "forks": 1,
-        "full_name": "superdesk-one/superdesk",
-        "id": 1504236714,
-        "language": null,
-        "license": null,
-        "pushed_at": "2026-12-27",
-        "score": 18.25,
-        "star_baseline_12m": null,
-        "star_baseline_6m": null,
-        "stars": 2051,
-        "topics": [
-          "ai-agents",
-          "aster",
-          "binance",
-          "bybit",
-          "coingecko",
-          "coinmarketcap",
-          "crypto",
-          "crypto-screener",
-          "dex",
-          "hyperliquid",
-          "hyperliquid-bot",
-          "lighter",
-          "lighter-dex",
-          "lighter-xyz",
-          "okx",
-          "rwa",
-          "trading",
-          "trading-agent",
-          "trading-terminal",
-          "tradingview-mcp"
-        ],
-        "url": "https://github.com/superdesk-one/superdesk",
-        "verified_at": "2026-12-28"
       },
       "tradermonty/claude-trading-skills": {
         "archived": false,
