@@ -1,76 +1,53 @@
 {
   "collection_warnings": [
-    "arXiv 论文源采集失败（HTTPError）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
+    "arXiv 论文源采集失败（ReadTimeout）；本次未获取新论文，已收录论文保留，GitHub 项目继续更新。"
   ],
   "papers": [],
   "repositories": [
     {
       "archived": false,
-      "created_at": "2013-05-14",
-      "description": "Secure multi crypto exchange trading client",
+      "created_at": "2026-12-22",
+      "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
       "disabled": false,
       "discovery": "historical",
-      "first_seen": "2026-12-29",
-      "forks": 371,
-      "full_name": "JulyIghor/QtBitcoinTrader",
-      "id": 10065107,
-      "language": "C++",
+      "first_seen": "2026-12-30",
+      "forks": 0,
+      "full_name": "Celiknaledi1987/phidata",
+      "id": 1507869254,
+      "language": "Rust",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-28",
-      "score": 16.62,
-      "star_baseline_12m": {
-        "date": "2026-11-11",
-        "stars": 800
-      },
-      "star_baseline_6m": {
-        "date": "2026-11-11",
-        "stars": 800
-      },
-      "stars": 801,
-      "topics": [
-        "bitcoin",
-        "btc",
-        "crypto",
-        "cryptocurrency",
-        "currency-pairs",
-        "ethereum",
-        "exchange",
-        "trade",
-        "trading"
-      ],
-      "url": "https://github.com/JulyIghor/QtBitcoinTrader",
-      "verified_at": "2026-12-29"
-    },
-    {
-      "archived": false,
-      "created_at": "2026-06-21",
-      "description": "An open-source research lab for crypto strategies. Build trading rules, backtest them on historical prices and paper trade on your own computer.",
-      "disabled": false,
-      "discovery": "active",
-      "first_seen": "2026-12-29",
-      "forks": 114,
-      "full_name": "judder659/Forven",
-      "id": 1276367807,
-      "language": "Python",
-      "license": "AGPL-3.0",
       "pushed_at": "2026-12-29",
-      "score": 15.26,
+      "score": 15.88,
       "star_baseline_12m": null,
       "star_baseline_6m": null,
-      "stars": 366,
+      "stars": 523,
       "topics": [
-        "backtesting",
-        "cryptocurrency",
-        "paper-trading",
-        "python",
-        "self-hosted",
-        "sveltekit",
-        "trading-strategies"
+        "agents",
+        "agno",
+        "autogen",
+        "chromadb",
+        "crewai",
+        "finance",
+        "firecrawl",
+        "groq",
+        "huggingface",
+        "langchain",
+        "phidata",
+        "phidata-complete",
+        "phidata-desktop",
+        "phidata-features",
+        "phidata-portable",
+        "phidata-premium",
+        "phidata-tutorial",
+        "phidata-ultimate",
+        "rag",
+        "streamlit"
       ],
-      "url": "https://github.com/judder659/Forven"
+      "url": "https://github.com/Celiknaledi1987/phidata",
+      "verified_at": "2026-12-30"
     }
   ],
-  "run_date": "2026-12-29",
+  "run_date": "2026-12-30",
   "topic_papers": {},
   "topic_repositories": {}
 }
