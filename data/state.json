@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-30T07:02:42.009702+00:00",
+  "last_run": "2026-12-31T07:06:25.460587+00:00",
   "papers": {
     "2310.04027": {
       "abstract": "Financial sentiment analysis is critical for valuation and investment\ndecision-making. Traditional NLP models, however, are limited by their\nparameter size and the scope of their training datasets, which hampers their\ngeneralization capabilities and effectiveness in this field. Recently, Large\nLanguage Models (LLMs) pre-trained on extensive corpora have demonstrated\nsuperior performance across various NLP tasks due to their commendable\nzero-shot abilities. Yet, directly applying LLMs to financial sentiment\nanalysis presents challenges: The discrepancy between the pre-training\nobjective of LLMs and predicting the sentiment label can compromise their\npredictive performance. Furthermore, the succinct nature of financial news,\noften devoid of sufficient context, can significantly diminish the reliability\nof LLMs' sentiment analysis. To address these challenges, we introduce a\nretrieval-augmented LLMs framework for financial sentiment analysis. This\nframework includes an instruction-tuned LLMs module, which ensures LLMs behave\nas predictors of sentiment labels, and a retrieval-augmentation module which\nretrieves additional context from reliable external sources. Benchmarked\nagainst traditional models and LLMs like ChatGPT and LLaMA, our approach\nachieves 15\\% to 48\\% performance gain in accuracy and F1 score.",
@@ -1649,6 +1649,90 @@
       "published": "2026-12-22",
       "title": "SortinoStreet: Evaluating Persistent LLM Traders Against the Tape",
       "updated": "2026-12-22"
+    },
+    "2612.43403": {
+      "abstract": "Standard algorithmic trading methods tend to overfit to training data and generalize poorly to volatile financial markets subject to macroeconomic shifts, such as changes in monetary policy, and external fluctuations driven by noise traders. We identify three core challenges: (1) building realistic and diverse market simulations for policy learning; (2) ensuring robustness to epistemic uncertainty in macroeconomic and regime changes; and (3) ensuring robustness to aleatoric external market fluctuations. We learn a distributional, Bayesian-robust trading policy from adversarially generated synthetic market data. We train a GAN-based generator conditioned on macroeconomic indicators to simulate realistic and diverse regime changes for policy learning. To handle regime uncertainty, we formulate trading as a Bayesian two-player zero-sum game. An adversary perturbs macroeconomic indicators to simulate worst-case markets, while the trader infers latent market regimes through Bayesian belief updates and acts robustly. We establish convergence to a robust Markov Perfect Bayesian Equilibrium (RMPBE) via Bayesian fictitious self-play. We model aleatoric market uncertainty with a distributional critic and prove that the distributional robust Bellman operator is a contraction. Based on the critic, we derive a mean-based trading rule for return-oriented trading and a CVaR-based rule for downside-risk-aware trading. Experiments on nine ETFs spanning commodities, foreign exchange, and equity indices show that the mean-based rule achieves higher annualized returns and Sharpe ratios, while the CVaR-based rule better controls maximum drawdown. During the COVID-19 pandemic, our method improves profitability and risk management. Our code is publicly available at https://github.com/lzqbuaaer/Bayesian-Robust-Financial-Trading-with-Adversarial-Synthetic-Market-Data.",
+      "authors": [
+        "Simin Li",
+        "Ruixiao Xu",
+        "Zihao Mao",
+        "Zhiqian Liu",
+        "Haochong Xia",
+        "Zixin Ding",
+        "Pu Feng",
+        "Yuqing Ma",
+        "Yaodong Yang",
+        "Qi Dou",
+        "Bo An",
+        "Hongyun Zhang",
+        "Xianglong Liu"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "code_match": "paper-link",
+      "code_url": "https://github.com/lzqbuaaer/Bayesian-Robust-Financial-Trading-with-Adversarial-Synthetic-Market-Data",
+      "comment": "",
+      "first_seen": "2026-12-31",
+      "id": "2612.43403",
+      "paper_url": "https://arxiv.org/abs/2612.43403",
+      "pdf_url": "https://arxiv.org/pdf/2612.43403",
+      "published": "2026-12-27",
+      "title": "Distributional Bayesian Robust Financial Trading with Adversarial Synthetic Market Data",
+      "updated": "2026-12-27"
+    },
+    "2612.45617": {
+      "abstract": "Stock price prediction is an important but challenging task because financial time series are highly noisy and nonlinear. Recently, pretrained language models have attracted attention not only in natural language processing but also in time series forecasting, as they may acquire general sequence modeling abilities through large-scale pretraining. In this study, we investigate the applicability of a pretrained GPT-2-based model to stock price prediction using the Nikkei 225 index. Following the Frozen Pretrained Transformer framework, most pretrained GPT-2 parameters are kept frozen, while only a limited number of trainable components are updated. However, predicting the numerical closing price and predicting whether it will be higher or lower than the opening price are related but distinct tasks, and high regression accuracy does not necessarily imply accurate directional prediction. To address this issue, this study extends the learning objective by introducing a direction-aware multi-task loss that jointly considers closing price regression and price movement direction classification. Furthermore, to evaluate whether the predicted direction can be translated into trading-oriented performance, we conduct a simplified trading simulation based on same-day trading from the opening price to the closing price. The experimental results show the effectiveness of the proposed GPT-2-based method in comparison with representative time series forecasting models, namely LSTM and PatchTST. In addition, it is empirically shown that using the target day's opening price yields strong performance for same-day closing price prediction, while additionally using OHLC features and technical indicators does not necessarily improve performance.",
+      "authors": [
+        "Ryosuke Mori",
+        "Naoki Sato",
+        "Paulo Cayanan",
+        "Kélian Pons",
+        "Miho Ohsaki",
+        "Kimiaki Shirahama"
+      ],
+      "categories": [
+        "cs.CE"
+      ],
+      "code_match": null,
+      "code_url": null,
+      "comment": "",
+      "first_seen": "2026-12-31",
+      "id": "2612.45617",
+      "paper_url": "https://arxiv.org/abs/2612.45617",
+      "pdf_url": "https://arxiv.org/pdf/2612.45617",
+      "published": "2026-12-28",
+      "title": "Technical Report: Stock Price Prediction Using a Pre-trained GPT2 Model",
+      "updated": "2026-12-28"
+    },
+    "2612.48039": {
+      "abstract": "The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge is that the uncertainties introduced by LLMs into strategy formulation, financial computation and execution give rise to risks distinct from those inherent in financial markets. In this paper we propose Vibe-Trading GAOS, a dual-engine architecture that separates probabilistic reasoning from deterministic financial computation and execution through explicit privilege boundaries. The probabilistic reasoning engine translates investment intentions into structured strategy specifications, subject to verification and investor confirmation. The deterministic computation engine conducts quantitative research through controlled interactions with the financial data and computational tools of the agent, linking research outputs to their computational provenance. The framework integrates factor refinement, modular strategy construction and persistent research memory with multidimensional strategy evaluation to examine financial viability under varying market conditions and investment scales. The architecture further incorporates investor review and shadow testing to assess the readiness of strategies for trading, with live execution subject to explicit investor authorisation and applicable risk limits. Experimental results show that all nine end-to-end trials produced research outputs, with seven meeting the scored criteria. Behavioural verification detected all eight financial-logic errors missed by static checks, while all 23 computational-boundary tests passed and deterministic replay reproduced the eight output families across the selected strategies. The source code is available at https://github.com/openGildata/Vibe-Trading-GAOS",
+      "authors": [
+        "Dongnuan Tian",
+        "Hongtao Wang",
+        "Wenjun Tang",
+        "Yong Lei",
+        "Yangfan Liu",
+        "Zheng Liu",
+        "Liyuan Sun",
+        "Xiang Wang",
+        "Sicong Liu",
+        "Yangyang Zhang",
+        "Shuanghong Li"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "code_match": "paper-link",
+      "code_url": "https://github.com/openGildata/Vibe-Trading-GAOS",
+      "comment": "",
+      "first_seen": "2026-12-31",
+      "id": "2612.48039",
+      "paper_url": "https://arxiv.org/abs/2612.48039",
+      "pdf_url": "https://arxiv.org/pdf/2612.48039",
+      "published": "2026-12-30",
+      "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
+      "updated": "2026-12-30"
     }
   },
   "repo_star_history": {
@@ -1775,7 +1859,8 @@
       "2026-12-27": 3094,
       "2026-12-28": 3095,
       "2026-12-29": 3103,
-      "2026-12-30": 3102
+      "2026-12-30": 3102,
+      "2026-12-31": 3108
     },
     "0xethanq/astra-quant-agent": {
       "2026-11-11": 415,
@@ -1825,7 +1910,8 @@
       "2026-12-27": 438,
       "2026-12-28": 436,
       "2026-12-29": 436,
-      "2026-12-30": 436
+      "2026-12-30": 436,
+      "2026-12-31": 436
     },
     "0xfdf/toraniko": {
       "2026-11-11": 982,
@@ -1875,7 +1961,8 @@
       "2026-12-27": 1011,
       "2026-12-28": 1011,
       "2026-12-29": 1012,
-      "2026-12-30": 1013
+      "2026-12-30": 1013,
+      "2026-12-31": 1013
     },
     "0xohioism/polymarket-crypto-5m-15min-trading-bot": {
       "2026-08-31": 106,
@@ -1901,7 +1988,8 @@
       "2026-12-27": 204,
       "2026-12-28": 205,
       "2026-12-29": 205,
-      "2026-12-30": 205
+      "2026-12-30": 205,
+      "2026-12-31": 205
     },
     "0xshaikh/alpha-trader-skill": {
       "2026-10-25": 2,
@@ -1929,7 +2017,8 @@
       "2026-12-27": 1530,
       "2026-12-28": 1531,
       "2026-12-29": 1530,
-      "2026-12-30": 1869
+      "2026-12-30": 1869,
+      "2026-12-31": 1848
     },
     "1nchaos/adata": {
       "2026-11-11": 5386,
@@ -1979,7 +2068,8 @@
       "2026-12-27": 5532,
       "2026-12-28": 5547,
       "2026-12-29": 5612,
-      "2026-12-30": 5649
+      "2026-12-30": 5649,
+      "2026-12-31": 5658
     },
     "51bitquant/ai-hedge-fund-crypto": {
       "2026-11-11": 627,
@@ -2029,7 +2119,8 @@
       "2026-12-27": 635,
       "2026-12-28": 635,
       "2026-12-29": 636,
-      "2026-12-30": 636
+      "2026-12-30": 636,
+      "2026-12-31": 636
     },
     "51bitquant/binance_grid_trader": {
       "2026-11-11": 991,
@@ -2079,7 +2170,8 @@
       "2026-12-27": 996,
       "2026-12-28": 996,
       "2026-12-29": 997,
-      "2026-12-30": 997
+      "2026-12-30": 997,
+      "2026-12-31": 997
     },
     "51bitquant/bitquant": {
       "2026-11-11": 1166,
@@ -2129,7 +2221,8 @@
       "2026-12-27": 1167,
       "2026-12-28": 1167,
       "2026-12-29": 1166,
-      "2026-12-30": 1166
+      "2026-12-30": 1166,
+      "2026-12-31": 1166
     },
     "51bitquant/howtrader": {
       "2026-11-11": 972,
@@ -2179,14 +2272,16 @@
       "2026-12-27": 977,
       "2026-12-28": 978,
       "2026-12-29": 978,
-      "2026-12-30": 978
+      "2026-12-30": 978,
+      "2026-12-31": 978
     },
     "526077247/GenshinGamePlay": {
       "2026-12-26": 501,
       "2026-12-27": 501,
       "2026-12-28": 501,
       "2026-12-29": 501,
-      "2026-12-30": 501
+      "2026-12-30": 501,
+      "2026-12-31": 501
     },
     "555cute/r20-quantum-trader": {
       "2026-09-11": 169,
@@ -2252,7 +2347,8 @@
       "2026-12-27": 21864,
       "2026-12-28": 21870,
       "2026-12-29": 21872,
-      "2026-12-30": 21881
+      "2026-12-30": 21881,
+      "2026-12-31": 21882
     },
     "AI4Finance-Foundation/FinNLP": {
       "2026-11-11": 1496,
@@ -2302,7 +2398,8 @@
       "2026-12-27": 1499,
       "2026-12-28": 1499,
       "2026-12-29": 1499,
-      "2026-12-30": 1499
+      "2026-12-30": 1499,
+      "2026-12-31": 1500
     },
     "AI4Finance-Foundation/FinRL-Trading": {
       "2026-09-18": 3710,
@@ -2366,7 +2463,8 @@
       "2026-12-27": 4059,
       "2026-12-28": 4060,
       "2026-12-29": 4061,
-      "2026-12-30": 4062
+      "2026-12-30": 4062,
+      "2026-12-31": 4062
     },
     "AI4Finance-Foundation/FinRobot": {
       "2026-11-11": 8409,
@@ -2416,7 +2514,8 @@
       "2026-12-27": 8651,
       "2026-12-28": 8659,
       "2026-12-29": 8662,
-      "2026-12-30": 8664
+      "2026-12-30": 8664,
+      "2026-12-31": 8668
     },
     "ALAGENT-HKU/x2strategy": {
       "2026-11-11": 283,
@@ -2513,7 +2612,8 @@
       "2026-12-27": 879,
       "2026-12-28": 879,
       "2026-12-29": 880,
-      "2026-12-30": 883
+      "2026-12-30": 883,
+      "2026-12-31": 885
     },
     "Aagam-Bothara/polyserve": {
       "2026-09-18": 5,
@@ -2573,7 +2673,8 @@
       "2026-12-27": 876,
       "2026-12-28": 876,
       "2026-12-29": 876,
-      "2026-12-30": 875
+      "2026-12-30": 875,
+      "2026-12-31": 875
     },
     "AetherLabsAI/Video2World": {
       "2026-10-26": 205,
@@ -2723,7 +2824,8 @@
       "2026-12-27": 686,
       "2026-12-28": 686,
       "2026-12-29": 686,
-      "2026-12-30": 686
+      "2026-12-30": 686,
+      "2026-12-31": 686
     },
     "Ali-Marandi/finsight-pro": {
       "2026-08-31": 109,
@@ -2777,7 +2879,8 @@
       "2026-12-27": 560,
       "2026-12-28": 560,
       "2026-12-29": 561,
-      "2026-12-30": 561
+      "2026-12-30": 561,
+      "2026-12-31": 561
     },
     "Alinebm17/finance-api-tool": {
       "2026-09-16": 142,
@@ -2865,7 +2968,8 @@
       "2026-12-27": 633,
       "2026-12-28": 633,
       "2026-12-29": 633,
-      "2026-12-30": 634
+      "2026-12-30": 634,
+      "2026-12-31": 634
     },
     "Alpha-Park/genpark-agent-codebase-ast-dependency-slicer-skill": {
       "2026-09-29": 7,
@@ -3014,7 +3118,8 @@
       "2026-12-27": 3571,
       "2026-12-28": 3585,
       "2026-12-29": 3610,
-      "2026-12-30": 3624
+      "2026-12-30": 3624,
+      "2026-12-31": 3639
     },
     "AlphaPilotHQ/apilot": {
       "2026-12-23": 205,
@@ -3024,7 +3129,8 @@
       "2026-12-27": 298,
       "2026-12-28": 300,
       "2026-12-29": 302,
-      "2026-12-30": 304
+      "2026-12-30": 304,
+      "2026-12-31": 305
     },
     "AminHP/gym-mtsim": {
       "2026-11-11": 527,
@@ -3074,7 +3180,8 @@
       "2026-12-27": 527,
       "2026-12-28": 527,
       "2026-12-29": 527,
-      "2026-12-30": 527
+      "2026-12-30": 527,
+      "2026-12-31": 527
     },
     "AndreXes03/motion-lab": {
       "2026-10-15": 7,
@@ -3204,7 +3311,8 @@
       "2026-12-27": 8481,
       "2026-12-28": 8485,
       "2026-12-29": 8488,
-      "2026-12-30": 8493
+      "2026-12-30": 8493,
+      "2026-12-31": 8496
     },
     "Aryanutkarsh/SeeCode": {
       "2026-10-14": 468,
@@ -3364,7 +3472,8 @@
       "2026-12-27": 653,
       "2026-12-28": 653,
       "2026-12-29": 653,
-      "2026-12-30": 653
+      "2026-12-30": 653,
+      "2026-12-31": 653
     },
     "B-M-Capital-Research/hone-quant": {
       "2026-10-15": 5,
@@ -3420,7 +3529,8 @@
       "2026-12-27": 1051,
       "2026-12-28": 1058,
       "2026-12-29": 1070,
-      "2026-12-30": 1081
+      "2026-12-30": 1081,
+      "2026-12-31": 1083
     },
     "Balanov/uncut": {
       "2026-11-04": 598,
@@ -3500,7 +3610,8 @@
       "2026-12-27": 1944,
       "2026-12-28": 1948,
       "2026-12-29": 1951,
-      "2026-12-30": 1954
+      "2026-12-30": 1954,
+      "2026-12-31": 1955
     },
     "BeforeWave/agent-helm-extensions": {
       "2026-09-04": 8
@@ -3538,7 +3649,8 @@
       "2026-12-27": 766,
       "2026-12-28": 766,
       "2026-12-29": 766,
-      "2026-12-30": 766
+      "2026-12-30": 766,
+      "2026-12-31": 766
     },
     "BenjiKCF/Neural-Net-with-Financial-Time-Series-Data": {
       "2026-11-27": 765,
@@ -3631,7 +3743,8 @@
       "2026-12-27": 589,
       "2026-12-28": 589,
       "2026-12-29": 589,
-      "2026-12-30": 589
+      "2026-12-30": 589,
+      "2026-12-31": 589
     },
     "Blave-TW/blave-agent": {
       "2026-11-11": 341,
@@ -3681,7 +3794,8 @@
       "2026-12-27": 413,
       "2026-12-28": 414,
       "2026-12-29": 414,
-      "2026-12-30": 414
+      "2026-12-30": 414,
+      "2026-12-31": 414
     },
     "BloopAI/vibe-kanban": {
       "2026-10-27": 28474,
@@ -3746,7 +3860,8 @@
       "2026-12-27": 522,
       "2026-12-28": 522,
       "2026-12-29": 521,
-      "2026-12-30": 521
+      "2026-12-30": 521,
+      "2026-12-31": 521
     },
     "Boriwatopal/agent-skill-remotion-motion-graphics": {
       "2026-09-16": 15,
@@ -3810,7 +3925,8 @@
       "2026-12-27": 645,
       "2026-12-28": 647,
       "2026-12-29": 648,
-      "2026-12-30": 648
+      "2026-12-30": 648,
+      "2026-12-31": 649
     },
     "CHENG-LIANG1/real-company-interview-ai-coding-projects": {
       "2026-08-31": 277,
@@ -3863,7 +3979,8 @@
       "2026-12-27": 1706,
       "2026-12-28": 1722,
       "2026-12-29": 1727,
-      "2026-12-30": 1740
+      "2026-12-30": 1740,
+      "2026-12-31": 1767
     },
     "CacheCarti/dmoera-mcp": {
       "2026-08-31": 8,
@@ -3896,7 +4013,8 @@
       "2026-10-04": 4099
     },
     "Celiknaledi1987/phidata": {
-      "2026-12-30": 523
+      "2026-12-30": 523,
+      "2026-12-31": 585
     },
     "Chere3/hermes-automation-stack": {
       "2026-09-17": 2,
@@ -4062,7 +4180,8 @@
       "2026-12-27": 5673,
       "2026-12-28": 5673,
       "2026-12-29": 5674,
-      "2026-12-30": 5675
+      "2026-12-30": 5675,
+      "2026-12-31": 5675
     },
     "CuriousLearnerDev/TrafficEye": {
       "2026-11-11": 661,
@@ -4112,7 +4231,8 @@
       "2026-12-27": 679,
       "2026-12-28": 679,
       "2026-12-29": 679,
-      "2026-12-30": 679
+      "2026-12-30": 679,
+      "2026-12-31": 679
     },
     "CypherSisters/HomeBotBuild": {
       "2026-10-22": 8,
@@ -4167,7 +4287,8 @@
       "2026-12-27": 1183,
       "2026-12-28": 1182,
       "2026-12-29": 1182,
-      "2026-12-30": 1182
+      "2026-12-30": 1182,
+      "2026-12-31": 1182
     },
     "DRAGOX7/aaos": {
       "2026-10-08": 5
@@ -4277,7 +4398,8 @@
       "2026-12-27": 225,
       "2026-12-28": 226,
       "2026-12-29": 227,
-      "2026-12-30": 228
+      "2026-12-30": 228,
+      "2026-12-31": 229
     },
     "DegreeApprentice/Ton-token-sniper-bot": {
       "2026-11-08": 35,
@@ -4326,7 +4448,8 @@
       "2026-12-27": 315,
       "2026-12-28": 315,
       "2026-12-29": 315,
-      "2026-12-30": 315
+      "2026-12-30": 315,
+      "2026-12-31": 315
     },
     "Delugeamongestate/cryptohopper-trading-bot": {
       "2026-10-03": 2,
@@ -4392,7 +4515,8 @@
       "2026-12-27": 1528,
       "2026-12-28": 1528,
       "2026-12-29": 1528,
-      "2026-12-30": 1528
+      "2026-12-30": 1528,
+      "2026-12-31": 1528
     },
     "DenisSergeevitch/ex-ussr-kinship-research": {
       "2026-10-26": 552,
@@ -4531,7 +4655,8 @@
       "2026-12-27": 7077,
       "2026-12-28": 7082,
       "2026-12-29": 7090,
-      "2026-12-30": 7092
+      "2026-12-30": 7092,
+      "2026-12-31": 7094
     },
     "DresdenGman/EPSILON-trading-simulator": {
       "2026-12-22": 330,
@@ -4542,7 +4667,8 @@
       "2026-12-27": 295,
       "2026-12-28": 299,
       "2026-12-29": 302,
-      "2026-12-30": 304
+      "2026-12-30": 304,
+      "2026-12-31": 304
     },
     "Drobiazkin/agent-gpu-calculator": {
       "2026-09-26": 7,
@@ -4619,7 +4745,8 @@
       "2026-12-27": 523,
       "2026-12-28": 524,
       "2026-12-29": 524,
-      "2026-12-30": 524
+      "2026-12-30": 524,
+      "2026-12-31": 524
     },
     "EL4CTEO/blender-skills": {
       "2026-10-20": 291,
@@ -4803,7 +4930,8 @@
       "2026-12-27": 494,
       "2026-12-28": 495,
       "2026-12-29": 495,
-      "2026-12-30": 495
+      "2026-12-30": 495,
+      "2026-12-31": 495
     },
     "Evangeline668/forex-market-balance-trading-system": {
       "2026-09-01": 75,
@@ -4968,7 +5096,8 @@
       "2026-12-27": 1288,
       "2026-12-28": 1290,
       "2026-12-29": 1291,
-      "2026-12-30": 1294
+      "2026-12-30": 1294,
+      "2026-12-31": 1296
     },
     "FinanceData/FinanceDataReader": {
       "2026-11-11": 1574,
@@ -5018,7 +5147,8 @@
       "2026-12-27": 1595,
       "2026-12-28": 1596,
       "2026-12-29": 1596,
-      "2026-12-30": 1596
+      "2026-12-30": 1596,
+      "2026-12-31": 1596
     },
     "Finnhub-Stock-API/finnhub-go": {
       "2026-11-04": 91,
@@ -5090,7 +5220,8 @@
       "2026-12-27": 1114,
       "2026-12-28": 1114,
       "2026-12-29": 1114,
-      "2026-12-30": 1114
+      "2026-12-30": 1114,
+      "2026-12-31": 1114
     },
     "Finnhub-Stock-API/finnhub-ruby": {
       "2026-11-04": 38,
@@ -5180,7 +5311,8 @@
       "2026-12-27": 998,
       "2026-12-28": 998,
       "2026-12-29": 998,
-      "2026-12-30": 998
+      "2026-12-30": 998,
+      "2026-12-31": 998
     },
     "GMGNAI/gmgn-skills": {
       "2026-11-11": 711,
@@ -5230,7 +5362,8 @@
       "2026-12-27": 809,
       "2026-12-28": 811,
       "2026-12-29": 812,
-      "2026-12-30": 813
+      "2026-12-30": 813,
+      "2026-12-31": 814
     },
     "Galihsahin552/sierra-chart": {
       "2026-11-27": 304
@@ -5307,7 +5440,8 @@
       "2026-12-27": 639,
       "2026-12-28": 639,
       "2026-12-29": 639,
-      "2026-12-30": 639
+      "2026-12-30": 639,
+      "2026-12-31": 639
     },
     "GenericCoding/VibeContainers": {
       "2026-08-31": 25,
@@ -5435,7 +5569,8 @@
       "2026-12-27": 5390,
       "2026-12-28": 5402,
       "2026-12-29": 5416,
-      "2026-12-30": 5427
+      "2026-12-30": 5427,
+      "2026-12-31": 5442
     },
     "Gunthor-xie/A-Simple-Quantitative-Trading-Strategy-Analysis-Platform-Based-On-Freqtrade": {
       "2026-10-05": 2,
@@ -5509,7 +5644,8 @@
       "2026-12-27": 23798,
       "2026-12-28": 23815,
       "2026-12-29": 23846,
-      "2026-12-30": 23864
+      "2026-12-30": 23864,
+      "2026-12-31": 23888
     },
     "HKUDS/RAG-Anything": {
       "2026-10-26": 24133,
@@ -5596,7 +5732,8 @@
       "2026-12-27": 4166,
       "2026-12-28": 4167,
       "2026-12-29": 4169,
-      "2026-12-30": 4169
+      "2026-12-30": 4169,
+      "2026-12-31": 4169
     },
     "Haehnchen/crypto-trading-bot": {
       "2026-11-11": 3551,
@@ -5646,7 +5783,8 @@
       "2026-12-27": 3557,
       "2026-12-28": 3557,
       "2026-12-29": 3556,
-      "2026-12-30": 3557
+      "2026-12-30": 3557,
+      "2026-12-31": 3557
     },
     "HajibagheriLabs/Web-Vibe-Security": {
       "2026-09-02": 5,
@@ -5707,7 +5845,8 @@
       "2026-12-27": 1227,
       "2026-12-28": 1227,
       "2026-12-29": 1227,
-      "2026-12-30": 1227
+      "2026-12-30": 1227,
+      "2026-12-31": 1227
     },
     "Hangzhi/diffusion-jev-sglang": {
       "2026-10-02": 6,
@@ -5768,7 +5907,8 @@
       "2026-12-27": 986,
       "2026-12-28": 986,
       "2026-12-29": 986,
-      "2026-12-30": 986
+      "2026-12-30": 986,
+      "2026-12-31": 986
     },
     "Heluhan/Doccanon": {
       "2026-09-21": 5
@@ -5860,7 +6000,8 @@
       "2026-12-27": 428,
       "2026-12-28": 428,
       "2026-12-29": 430,
-      "2026-12-30": 430
+      "2026-12-30": 430,
+      "2026-12-31": 433
     },
     "Hithink-Tech-Org/Financial-API": {
       "2026-11-12": 4127,
@@ -5909,7 +6050,8 @@
       "2026-12-27": 8076,
       "2026-12-28": 8164,
       "2026-12-29": 8219,
-      "2026-12-30": 8267
+      "2026-12-30": 8267,
+      "2026-12-31": 8321
     },
     "Huage001/Ascend-H3": {
       "2026-11-04": 30,
@@ -5978,7 +6120,8 @@
       "2026-12-27": 1324,
       "2026-12-28": 1325,
       "2026-12-29": 1326,
-      "2026-12-30": 1326
+      "2026-12-30": 1326,
+      "2026-12-31": 1328
     },
     "IDouble/HTML-Crypto-Currency-Chart-Snippets": {
       "2026-11-11": 598,
@@ -6028,7 +6171,8 @@
       "2026-12-27": 607,
       "2026-12-28": 607,
       "2026-12-29": 608,
-      "2026-12-30": 609
+      "2026-12-30": 609,
+      "2026-12-31": 609
     },
     "InesJemmali/local-financial-agent": {
       "2026-10-02": 3,
@@ -6128,7 +6272,8 @@
       "2026-12-27": 980,
       "2026-12-28": 981,
       "2026-12-29": 981,
-      "2026-12-30": 982
+      "2026-12-30": 982,
+      "2026-12-31": 982
     },
     "JKorf/Binance.Net": {
       "2026-10-27": 1174,
@@ -6191,7 +6336,8 @@
       "2026-12-27": 1177,
       "2026-12-28": 1177,
       "2026-12-29": 1177,
-      "2026-12-30": 1177
+      "2026-12-30": 1177,
+      "2026-12-31": 1177
     },
     "JKorf/Bitfinex.Net": {
       "2026-10-20": 100,
@@ -6317,7 +6463,8 @@
       "2026-12-27": 13472,
       "2026-12-28": 13601,
       "2026-12-29": 13712,
-      "2026-12-30": 13820
+      "2026-12-30": 13820,
+      "2026-12-31": 13915
     },
     "Jardy1999/CodeNexus": {
       "2026-09-01": 16,
@@ -6410,7 +6557,8 @@
       "2026-12-27": 5696,
       "2026-12-28": 5708,
       "2026-12-29": 5717,
-      "2026-12-30": 5724
+      "2026-12-30": 5724,
+      "2026-12-31": 5737
     },
     "JessYanCoding/MVPArms": {
       "2026-11-11": 10222,
@@ -6460,7 +6608,8 @@
       "2026-12-27": 10216,
       "2026-12-28": 10216,
       "2026-12-29": 10216,
-      "2026-12-30": 10216
+      "2026-12-30": 10216,
+      "2026-12-31": 10215
     },
     "JetBrains/benjamin-plus-skill": {
       "2026-08-31": 297
@@ -6546,7 +6695,8 @@
       "2026-12-27": 1446,
       "2026-12-28": 1447,
       "2026-12-29": 1448,
-      "2026-12-30": 1447
+      "2026-12-30": 1447,
+      "2026-12-31": 1448
     },
     "Jokejoker-designer/QUANTSMART": {
       "2026-11-01": 2,
@@ -6607,7 +6757,8 @@
       "2026-12-27": 4018,
       "2026-12-28": 4018,
       "2026-12-29": 4018,
-      "2026-12-30": 4018
+      "2026-12-30": 4018,
+      "2026-12-31": 4025
     },
     "JuliusBrussee/caveman": {
       "2026-10-30": 116163,
@@ -6666,7 +6817,8 @@
       "2026-12-27": 802,
       "2026-12-28": 801,
       "2026-12-29": 801,
-      "2026-12-30": 801
+      "2026-12-30": 801,
+      "2026-12-31": 801
     },
     "JustinGongjj/chan-structure-workstation": {
       "2026-11-17": 344,
@@ -6710,7 +6862,8 @@
       "2026-12-27": 588,
       "2026-12-28": 590,
       "2026-12-29": 590,
-      "2026-12-30": 590
+      "2026-12-30": 590,
+      "2026-12-31": 590
     },
     "Jwuthri/SelfJev": {
       "2026-09-29": 39,
@@ -6779,7 +6932,8 @@
       "2026-12-27": 1714,
       "2026-12-28": 1728,
       "2026-12-29": 1749,
-      "2026-12-30": 1761
+      "2026-12-30": 1761,
+      "2026-12-31": 1772
     },
     "KanishkSaini-007/Corporate-Intelligence-Lab": {
       "2026-10-18": 2,
@@ -6914,7 +7068,8 @@
       "2026-12-27": 934,
       "2026-12-28": 937,
       "2026-12-29": 939,
-      "2026-12-30": 940
+      "2026-12-30": 940,
+      "2026-12-31": 941
     },
     "Kurohiko-id/Kitab-Link-Self-Hosted": {
       "2026-09-22": 14,
@@ -6978,7 +7133,8 @@
       "2026-12-27": 929,
       "2026-12-28": 930,
       "2026-12-29": 932,
-      "2026-12-30": 934
+      "2026-12-30": 934,
+      "2026-12-31": 936
     },
     "LC248902/claude-code": {
       "2026-08-31": 7,
@@ -7032,7 +7188,8 @@
       "2026-12-27": 3316,
       "2026-12-28": 3316,
       "2026-12-29": 3316,
-      "2026-12-30": 3316
+      "2026-12-30": 3316,
+      "2026-12-31": 3317
     },
     "LLMQuant/quant-wiki": {
       "2026-11-11": 4444,
@@ -7082,7 +7239,8 @@
       "2026-12-27": 4552,
       "2026-12-28": 4554,
       "2026-12-29": 4556,
-      "2026-12-30": 4556
+      "2026-12-30": 4556,
+      "2026-12-31": 4559
     },
     "LYiHub/pub-ai-inputs": {
       "2026-08-31": 16,
@@ -7153,7 +7311,8 @@
       "2026-12-27": 2104,
       "2026-12-28": 2105,
       "2026-12-29": 2105,
-      "2026-12-30": 2105
+      "2026-12-30": 2105,
+      "2026-12-31": 2105
     },
     "Laurent150/Who-Is-JSON": {
       "2026-09-27": 20,
@@ -7208,7 +7367,8 @@
       "2026-12-27": 12751,
       "2026-12-28": 12821,
       "2026-12-29": 12906,
-      "2026-12-30": 12951
+      "2026-12-30": 12951,
+      "2026-12-31": 13014
     },
     "Leo4815162342/dukascopy-node": {
       "2026-11-11": 963,
@@ -7258,7 +7418,8 @@
       "2026-12-27": 1046,
       "2026-12-28": 1046,
       "2026-12-29": 1049,
-      "2026-12-30": 1053
+      "2026-12-30": 1053,
+      "2026-12-31": 1054
     },
     "Leon-Laszczak/Yfio": {
       "2026-08-31": 2,
@@ -7320,7 +7481,8 @@
       "2026-12-27": 356,
       "2026-12-28": 356,
       "2026-12-29": 356,
-      "2026-12-30": 356
+      "2026-12-30": 356,
+      "2026-12-31": 356
     },
     "Liszt-glitch/screener-scraper-pro": {
       "2026-10-24": 6,
@@ -7422,7 +7584,8 @@
       "2026-12-27": 286,
       "2026-12-28": 286,
       "2026-12-29": 286,
-      "2026-12-30": 286
+      "2026-12-30": 286,
+      "2026-12-31": 287
     },
     "Lucas-Joly-GH/trends-research": {
       "2026-10-18": 84,
@@ -7494,7 +7657,8 @@
       "2026-12-27": 683,
       "2026-12-28": 683,
       "2026-12-29": 683,
-      "2026-12-30": 683
+      "2026-12-30": 683,
+      "2026-12-31": 683
     },
     "LukePrior/Australian-Open-Banking-Data-Database": {
       "2026-11-09": 196,
@@ -7527,7 +7691,8 @@
       "2026-12-27": 200,
       "2026-12-28": 200,
       "2026-12-29": 200,
-      "2026-12-30": 200
+      "2026-12-30": 200,
+      "2026-12-31": 200
     },
     "Luminousci/financial-report-research-agent": {
       "2026-10-08": 2,
@@ -7603,7 +7768,8 @@
       "2026-12-27": 2356,
       "2026-12-28": 2361,
       "2026-12-29": 2365,
-      "2026-12-30": 2368
+      "2026-12-30": 2368,
+      "2026-12-31": 2373
     },
     "Lxxz666/lxz-25buy": {
       "2026-08-31": 2
@@ -7628,7 +7794,8 @@
       "2026-12-27": 1129,
       "2026-12-28": 1132,
       "2026-12-29": 1138,
-      "2026-12-30": 1138
+      "2026-12-30": 1138,
+      "2026-12-31": 1139
     },
     "MTaufikIqball00/AI-Algorithmic-Trading-BESS-Arbitrage-Optimizer": {
       "2026-10-30": 2,
@@ -7689,7 +7856,8 @@
       "2026-12-27": 6200,
       "2026-12-28": 6200,
       "2026-12-29": 6201,
-      "2026-12-30": 6199
+      "2026-12-30": 6199,
+      "2026-12-31": 6200
     },
     "Mathieu2301/TradingView-API": {
       "2026-10-27": 5762,
@@ -7811,7 +7979,8 @@
       "2026-12-27": 4945,
       "2026-12-28": 4948,
       "2026-12-29": 4949,
-      "2026-12-30": 4949
+      "2026-12-30": 4949,
+      "2026-12-31": 4951
     },
     "MervinPraison/PraisonAI": {
       "2026-09-16": 9058,
@@ -7913,7 +8082,8 @@
       "2026-12-27": 543,
       "2026-12-28": 545,
       "2026-12-29": 544,
-      "2026-12-30": 544
+      "2026-12-30": 544,
+      "2026-12-31": 545
     },
     "Michael017801/Persona-Forge": {
       "2026-10-30": 41,
@@ -7982,7 +8152,8 @@
       "2026-12-27": 4217,
       "2026-12-28": 4218,
       "2026-12-29": 4219,
-      "2026-12-30": 4218
+      "2026-12-30": 4218,
+      "2026-12-31": 4219
     },
     "MikeCaldera/intel-arc-pro-b70-qwen38-vllm": {
       "2026-09-10": 27,
@@ -8141,7 +8312,8 @@
       "2026-12-27": 2294,
       "2026-12-28": 2294,
       "2026-12-29": 2294,
-      "2026-12-30": 2294
+      "2026-12-30": 2294,
+      "2026-12-31": 2294
     },
     "Morrowmake/dsv41-flash-cmp170hx-recipe": {
       "2026-11-04": 20,
@@ -8213,7 +8385,8 @@
       "2026-12-27": 523,
       "2026-12-28": 523,
       "2026-12-29": 523,
-      "2026-12-30": 523
+      "2026-12-30": 523,
+      "2026-12-31": 523
     },
     "NVIDIA-Omniverse/ovstage": {
       "2026-10-16": 21,
@@ -8345,7 +8518,8 @@
       "2026-12-27": 337,
       "2026-12-28": 337,
       "2026-12-29": 337,
-      "2026-12-30": 337
+      "2026-12-30": 337,
+      "2026-12-31": 337
     },
     "NeuralAlchemist-ai/Denoised-Neural-Portfolio-Optimizer": {
       "2026-10-28": 2,
@@ -8409,7 +8583,8 @@
       "2026-12-27": 876,
       "2026-12-28": 876,
       "2026-12-29": 876,
-      "2026-12-30": 876
+      "2026-12-30": 876,
+      "2026-12-31": 876
     },
     "Nexilume-AI/nexus-cloud": {
       "2026-10-10": 22,
@@ -8499,7 +8674,8 @@
       "2026-12-27": 13485,
       "2026-12-28": 13487,
       "2026-12-29": 13490,
-      "2026-12-30": 13496
+      "2026-12-30": 13496,
+      "2026-12-31": 13503
     },
     "NoizAI/YuE2-Turbo": {
       "2026-09-23": 56,
@@ -8579,7 +8755,8 @@
       "2026-12-27": 1480,
       "2026-12-28": 1481,
       "2026-12-29": 1481,
-      "2026-12-30": 1481
+      "2026-12-30": 1481,
+      "2026-12-31": 1481
     },
     "OSINT-Forge-Community/osint-forge-skills": {
       "2026-10-20": 8,
@@ -8637,7 +8814,8 @@
       "2026-12-27": 2788,
       "2026-12-28": 2789,
       "2026-12-29": 2790,
-      "2026-12-30": 2800
+      "2026-12-30": 2800,
+      "2026-12-31": 2804
     },
     "Oldcircle/geo-sleuth": {
       "2026-09-21": 210,
@@ -8726,7 +8904,8 @@
       "2026-12-27": 2991,
       "2026-12-28": 2995,
       "2026-12-29": 2996,
-      "2026-12-30": 2996
+      "2026-12-30": 2996,
+      "2026-12-31": 2997
     },
     "OpenBMB/UltraRAG": {
       "2026-08-31": 5676
@@ -8740,7 +8919,8 @@
       "2026-12-27": 945,
       "2026-12-28": 946,
       "2026-12-29": 946,
-      "2026-12-30": 947
+      "2026-12-30": 947,
+      "2026-12-31": 948
     },
     "OpenByteInc/QuantDinger": {
       "2026-10-27": 13146,
@@ -8803,7 +8983,8 @@
       "2026-12-27": 14694,
       "2026-12-28": 14709,
       "2026-12-29": 14734,
-      "2026-12-30": 14744
+      "2026-12-30": 14744,
+      "2026-12-31": 14763
     },
     "OpenByteInc/QuantDinger_Codex_Plugin": {
       "2026-09-12": 2,
@@ -8859,7 +9040,8 @@
       "2026-12-27": 210,
       "2026-12-28": 213,
       "2026-12-29": 213,
-      "2026-12-30": 217
+      "2026-12-30": 217,
+      "2026-12-31": 218
     },
     "Orchestra-Research/AI-Research-SKILLs": {
       "2026-10-11": 13433,
@@ -8922,7 +9104,8 @@
       "2026-12-27": 809,
       "2026-12-28": 809,
       "2026-12-29": 809,
-      "2026-12-30": 809
+      "2026-12-30": 809,
+      "2026-12-31": 809
     },
     "OuterDelegateCrimp/pinescript-trading-script": {
       "2026-09-06": 2,
@@ -9002,7 +9185,8 @@
       "2026-12-27": 974,
       "2026-12-28": 974,
       "2026-12-29": 974,
-      "2026-12-30": 974
+      "2026-12-30": 974,
+      "2026-12-31": 974
     },
     "PacktPublishing/Machine-Learning-for-Algorithmic-Trading-Second-Edition_Original": {
       "2026-11-11": 1649,
@@ -9052,7 +9236,8 @@
       "2026-12-27": 1656,
       "2026-12-28": 1655,
       "2026-12-29": 1655,
-      "2026-12-30": 1655
+      "2026-12-30": 1655,
+      "2026-12-31": 1656
     },
     "PacktPublishing/Python-Algorithmic-Trading-Cookbook": {
       "2026-11-11": 620,
@@ -9102,7 +9287,8 @@
       "2026-12-27": 620,
       "2026-12-28": 620,
       "2026-12-29": 620,
-      "2026-12-30": 620
+      "2026-12-30": 620,
+      "2026-12-31": 621
     },
     "PacktPublishing/Python-for-Algorithmic-Trading-Cookbook": {
       "2026-11-11": 1256,
@@ -9152,7 +9338,8 @@
       "2026-12-27": 1270,
       "2026-12-28": 1270,
       "2026-12-29": 1270,
-      "2026-12-30": 1271
+      "2026-12-30": 1271,
+      "2026-12-31": 1271
     },
     "ParnazAli/investment-portfolio-analysis": {
       "2026-09-05": 3,
@@ -9271,7 +9458,8 @@
       "2026-12-27": 2326,
       "2026-12-28": 2334,
       "2026-12-29": 2338,
-      "2026-12-30": 2340
+      "2026-12-30": 2340,
+      "2026-12-31": 2343
     },
     "PyPatel/Options-Trading-Strategies-in-Python": {
       "2026-11-11": 1102,
@@ -9321,7 +9509,8 @@
       "2026-12-27": 1122,
       "2026-12-28": 1123,
       "2026-12-29": 1124,
-      "2026-12-30": 1125
+      "2026-12-30": 1125,
+      "2026-12-31": 1125
     },
     "PyPortfolio/PyPortfolioOpt": {
       "2026-11-11": 6160,
@@ -9371,7 +9560,8 @@
       "2026-12-27": 6273,
       "2026-12-28": 6278,
       "2026-12-29": 6283,
-      "2026-12-30": 6290
+      "2026-12-30": 6290,
+      "2026-12-31": 6297
     },
     "PyneSys/pynecore": {
       "2026-10-27": 247,
@@ -9434,7 +9624,8 @@
       "2026-12-27": 332,
       "2026-12-28": 332,
       "2026-12-29": 332,
-      "2026-12-30": 332
+      "2026-12-30": 332,
+      "2026-12-31": 332
     },
     "Qiuner/QCode": {
       "2026-09-19": 197,
@@ -9496,7 +9687,8 @@
       "2026-12-27": 23182,
       "2026-12-28": 23195,
       "2026-12-29": 23213,
-      "2026-12-30": 23225
+      "2026-12-30": 23225,
+      "2026-12-31": 23239
     },
     "QuantJourneyOrg/quantjourney-bt": {
       "2026-11-11": 645,
@@ -9546,7 +9738,8 @@
       "2026-12-27": 762,
       "2026-12-28": 763,
       "2026-12-29": 763,
-      "2026-12-30": 765
+      "2026-12-30": 765,
+      "2026-12-31": 765
     },
     "QuantMLResearch/pyrust-bt": {
       "2026-11-11": 327,
@@ -9596,7 +9789,8 @@
       "2026-12-27": 327,
       "2026-12-28": 327,
       "2026-12-29": 327,
-      "2026-12-30": 327
+      "2026-12-30": 327,
+      "2026-12-31": 327
     },
     "Quantweb3-com/NexusTrader": {
       "2026-11-11": 671,
@@ -9646,7 +9840,8 @@
       "2026-12-27": 673,
       "2026-12-28": 673,
       "2026-12-29": 673,
-      "2026-12-30": 673
+      "2026-12-30": 673,
+      "2026-12-31": 673
     },
     "Quat3rnion/halogen-dashboard": {
       "2026-10-21": 9,
@@ -9791,7 +9986,8 @@
       "2026-12-27": 9242,
       "2026-12-28": 9240,
       "2026-12-29": 9251,
-      "2026-12-30": 9253
+      "2026-12-30": 9253,
+      "2026-12-31": 9253
     },
     "RodriMora/dgx-spark-grafana-dashboard": {
       "2026-08-31": 38
@@ -9857,7 +10053,8 @@
       "2026-12-27": 4950,
       "2026-12-28": 4951,
       "2026-12-29": 4951,
-      "2026-12-30": 4951
+      "2026-12-30": 4951,
+      "2026-12-31": 4951
     },
     "RonanLabsAI/dgx-station-frontier": {
       "2026-10-18": 15,
@@ -9919,7 +10116,8 @@
       "2026-12-27": 1066,
       "2026-12-28": 1066,
       "2026-12-29": 1066,
-      "2026-12-30": 1065
+      "2026-12-30": 1065,
+      "2026-12-31": 1066
     },
     "S2zxx0zxx/FinCo-pilot": {
       "2026-09-23": 8,
@@ -9987,7 +10185,8 @@
       "2026-12-27": 899,
       "2026-12-28": 901,
       "2026-12-29": 904,
-      "2026-12-30": 908
+      "2026-12-30": 908,
+      "2026-12-31": 910
     },
     "SEC-API-io/sec-api-node": {
       "2026-11-11": 314,
@@ -10037,7 +10236,8 @@
       "2026-12-27": 316,
       "2026-12-28": 316,
       "2026-12-29": 316,
-      "2026-12-30": 316
+      "2026-12-30": 316,
+      "2026-12-31": 314
     },
     "SEC-API-io/sec-api-python": {
       "2026-11-11": 324,
@@ -10087,7 +10287,8 @@
       "2026-12-27": 328,
       "2026-12-28": 327,
       "2026-12-29": 327,
-      "2026-12-30": 327
+      "2026-12-30": 327,
+      "2026-12-31": 327
     },
     "SII-WANGZJ/Polymarket_data": {
       "2026-11-11": 897,
@@ -10137,7 +10338,8 @@
       "2026-12-27": 940,
       "2026-12-28": 941,
       "2026-12-29": 941,
-      "2026-12-30": 942
+      "2026-12-30": 942,
+      "2026-12-31": 942
     },
     "SRN0129/Agenttrust": {
       "2026-10-26": 12,
@@ -10203,7 +10405,8 @@
       "2026-12-27": 825,
       "2026-12-28": 825,
       "2026-12-29": 824,
-      "2026-12-30": 824
+      "2026-12-30": 824,
+      "2026-12-31": 824
     },
     "SXC214/gee-deepseek-assistant": {
       "2026-08-31": 20,
@@ -10315,7 +10518,8 @@
       "2026-12-27": 1470,
       "2026-12-28": 1469,
       "2026-12-29": 1469,
-      "2026-12-30": 1468
+      "2026-12-30": 1468,
+      "2026-12-31": 1469
     },
     "ScottfreeLLC/AlphaPy": {
       "2026-11-11": 1784,
@@ -10365,7 +10569,8 @@
       "2026-12-27": 1796,
       "2026-12-28": 1797,
       "2026-12-29": 1797,
-      "2026-12-30": 1797
+      "2026-12-30": 1797,
+      "2026-12-31": 1797
     },
     "Sebastianmaxter/ai-profit-sniper-strategy": {
       "2026-09-01": 72,
@@ -10422,7 +10627,8 @@
       "2026-12-27": 691,
       "2026-12-28": 692,
       "2026-12-29": 695,
-      "2026-12-30": 695
+      "2026-12-30": 695,
+      "2026-12-31": 695
     },
     "Selim09hub/QuantMaster-V17-HFT-Core": {
       "2026-09-11": 2,
@@ -10617,7 +10823,8 @@
       "2026-12-27": 1953,
       "2026-12-28": 1953,
       "2026-12-29": 1952,
-      "2026-12-30": 1951
+      "2026-12-30": 1951,
+      "2026-12-31": 1951
     },
     "Spielewoy/autoprompt-skill": {
       "2026-08-31": 941
@@ -10709,7 +10916,8 @@
       "2026-12-27": 566,
       "2026-12-28": 566,
       "2026-12-29": 566,
-      "2026-12-30": 566
+      "2026-12-30": 566,
+      "2026-12-31": 566
     },
     "System64fumo/kappai": {
       "2026-08-31": 5
@@ -10772,7 +10980,8 @@
       "2026-12-27": 2740,
       "2026-12-28": 2741,
       "2026-12-29": 2744,
-      "2026-12-30": 2751
+      "2026-12-30": 2751,
+      "2026-12-31": 2753
     },
     "TakoData/tako-mcp": {
       "2026-10-25": 6,
@@ -10837,7 +11046,8 @@
       "2026-12-27": 853,
       "2026-12-28": 854,
       "2026-12-29": 854,
-      "2026-12-30": 853
+      "2026-12-30": 853,
+      "2026-12-31": 856
     },
     "TauricResearch/TradingAgents": {
       "2026-11-11": 121964,
@@ -10887,7 +11097,8 @@
       "2026-12-27": 127504,
       "2026-12-28": 127610,
       "2026-12-29": 127735,
-      "2026-12-30": 127911
+      "2026-12-30": 127911,
+      "2026-12-31": 128038
     },
     "TencentBlueKing/bk-job": {
       "2026-11-11": 875,
@@ -10937,7 +11148,8 @@
       "2026-12-27": 874,
       "2026-12-28": 874,
       "2026-12-29": 874,
-      "2026-12-30": 874
+      "2026-12-30": 874,
+      "2026-12-31": 874
     },
     "TencentCloud/TencentDB-Agent-Memory": {
       "2026-10-26": 29935,
@@ -11027,7 +11239,8 @@
       "2026-12-27": 898,
       "2026-12-28": 898,
       "2026-12-29": 898,
-      "2026-12-30": 898
+      "2026-12-30": 898,
+      "2026-12-31": 898
     },
     "The-Knowledge-Graph-Guys/vault-ld": {
       "2026-10-31": 243,
@@ -11086,7 +11299,8 @@
       "2026-12-27": 262,
       "2026-12-28": 263,
       "2026-12-29": 263,
-      "2026-12-30": 263
+      "2026-12-30": 263,
+      "2026-12-31": 263
     },
     "The-Swarm-Corporation/AutoHedge": {
       "2026-11-11": 6676,
@@ -11136,7 +11350,8 @@
       "2026-12-27": 6837,
       "2026-12-28": 6841,
       "2026-12-29": 6851,
-      "2026-12-30": 6856
+      "2026-12-30": 6856,
+      "2026-12-31": 6860
     },
     "The-Vibe-Company/Quivr": {
       "2026-09-01": 39437
@@ -11219,7 +11434,8 @@
       "2026-12-27": 720,
       "2026-12-28": 720,
       "2026-12-29": 720,
-      "2026-12-30": 720
+      "2026-12-30": 720,
+      "2026-12-31": 720
     },
     "ThinkFlowLab/system1-omni": {
       "2026-10-08": 27
@@ -11289,7 +11505,8 @@
       "2026-12-27": 991,
       "2026-12-28": 996,
       "2026-12-29": 998,
-      "2026-12-30": 1000
+      "2026-12-30": 1000,
+      "2026-12-31": 1001
     },
     "Timeverse/My-TW-Coverage": {
       "2026-11-11": 569,
@@ -11339,7 +11556,8 @@
       "2026-12-27": 572,
       "2026-12-28": 572,
       "2026-12-29": 572,
-      "2026-12-30": 572
+      "2026-12-30": 572,
+      "2026-12-31": 572
     },
     "TommyLemon/APIAuto": {
       "2026-09-06": 2218
@@ -11406,7 +11624,8 @@
       "2026-12-27": 3168,
       "2026-12-28": 3168,
       "2026-12-29": 3168,
-      "2026-12-30": 3168
+      "2026-12-30": 3168,
+      "2026-12-31": 3167
     },
     "TraderAlice/OpenAlice": {
       "2026-10-27": 7378,
@@ -11469,7 +11688,8 @@
       "2026-12-27": 7609,
       "2026-12-28": 7615,
       "2026-12-29": 7619,
-      "2026-12-30": 7624
+      "2026-12-30": 7624,
+      "2026-12-31": 7631
     },
     "TreborNamor/TradingView-Machine-Learning-GUI": {
       "2026-11-11": 1021,
@@ -11521,7 +11741,8 @@
       "2026-12-27": 1033,
       "2026-12-28": 1034,
       "2026-12-29": 1034,
-      "2026-12-30": 1034
+      "2026-12-30": 1034,
+      "2026-12-31": 1034
     },
     "TrustifAI/typed_evals": {
       "2026-09-22": 6,
@@ -11585,7 +11806,8 @@
       "2026-12-27": 18974,
       "2026-12-28": 18977,
       "2026-12-29": 18978,
-      "2026-12-30": 18977
+      "2026-12-30": 18977,
+      "2026-12-31": 18977
     },
     "Unitygnome94594/Orderflow-Claude-skill-resocket": {
       "2026-10-30": 32,
@@ -11653,7 +11875,8 @@
       "2026-12-27": 525,
       "2026-12-28": 525,
       "2026-12-29": 525,
-      "2026-12-30": 525
+      "2026-12-30": 525,
+      "2026-12-31": 525
     },
     "ValueCell-ai/valuecell": {
       "2026-11-11": 11054,
@@ -11703,7 +11926,8 @@
       "2026-12-27": 11082,
       "2026-12-28": 11083,
       "2026-12-29": 11081,
-      "2026-12-30": 11081
+      "2026-12-30": 11081,
+      "2026-12-31": 11082
     },
     "VanGong1999/FDE": {
       "2026-09-30": 17,
@@ -11761,7 +11985,8 @@
       "2026-12-27": 681,
       "2026-12-28": 683,
       "2026-12-29": 683,
-      "2026-12-30": 683
+      "2026-12-30": 683,
+      "2026-12-31": 684
     },
     "VeKiner/akshare-stock-data-fetcher": {
       "2026-10-26": 121,
@@ -11921,7 +12146,8 @@
       "2026-12-27": 883,
       "2026-12-28": 883,
       "2026-12-29": 883,
-      "2026-12-30": 883
+      "2026-12-30": 883,
+      "2026-12-31": 883
     },
     "Wcrane-hhy/FinResearch-Agent": {
       "2026-09-09": 2,
@@ -11983,7 +12209,8 @@
       "2026-12-27": 678,
       "2026-12-28": 678,
       "2026-12-29": 678,
-      "2026-12-30": 678
+      "2026-12-30": 678,
+      "2026-12-31": 678
     },
     "WeThinkIn/AIGC-Interview-Book": {
       "2026-11-11": 5211,
@@ -12033,7 +12260,8 @@
       "2026-12-27": 5488,
       "2026-12-28": 5493,
       "2026-12-29": 5497,
-      "2026-12-30": 5506
+      "2026-12-30": 5506,
+      "2026-12-31": 5513
     },
     "WeaveHelperCrucible/Quant-Trading-Bot": {
       "2026-10-31": 100,
@@ -12088,7 +12316,8 @@
       "2026-12-27": 6017,
       "2026-12-28": 6017,
       "2026-12-29": 6017,
-      "2026-12-30": 6019
+      "2026-12-30": 6019,
+      "2026-12-31": 6019
     },
     "WellApp-ai/Well": {
       "2026-10-27": 346,
@@ -12151,7 +12380,8 @@
       "2026-12-27": 355,
       "2026-12-28": 355,
       "2026-12-29": 355,
-      "2026-12-30": 355
+      "2026-12-30": 355,
+      "2026-12-31": 355
     },
     "WhiteBr1ck/agy-powertools": {
       "2026-11-25": 563,
@@ -12187,7 +12417,8 @@
       "2026-12-27": 7445,
       "2026-12-28": 7487,
       "2026-12-29": 7531,
-      "2026-12-30": 7562
+      "2026-12-30": 7562,
+      "2026-12-31": 7596
     },
     "William-Trader/naked-k-analysis": {
       "2026-10-21": 3,
@@ -12294,7 +12525,8 @@
       "2026-12-27": 785,
       "2026-12-28": 786,
       "2026-12-29": 785,
-      "2026-12-30": 787
+      "2026-12-30": 787,
+      "2026-12-31": 790
     },
     "XHToken/Spark-X2.5": {
       "2026-09-01": 25,
@@ -12438,7 +12670,8 @@
       "2026-12-27": 652,
       "2026-12-28": 652,
       "2026-12-29": 653,
-      "2026-12-30": 654
+      "2026-12-30": 654,
+      "2026-12-31": 656
     },
     "Yinsongxu/LLM2Jev": {
       "2026-09-21": 99,
@@ -12493,7 +12726,8 @@
       "2026-12-27": 835,
       "2026-12-28": 836,
       "2026-12-29": 837,
-      "2026-12-30": 837
+      "2026-12-30": 837,
+      "2026-12-31": 836
     },
     "YorEthereallab4497-alt/grand-tour-rpocket": {
       "2026-10-30": 32,
@@ -12550,7 +12784,8 @@
       "2026-12-27": 804,
       "2026-12-28": 804,
       "2026-12-29": 803,
-      "2026-12-30": 803
+      "2026-12-30": 803,
+      "2026-12-31": 803
     },
     "Yu-ChangCheng/manufacturing-forecasting-framework": {
       "2026-10-09": 73,
@@ -12612,7 +12847,8 @@
       "2026-12-27": 1937,
       "2026-12-28": 1938,
       "2026-12-29": 1938,
-      "2026-12-30": 1938
+      "2026-12-30": 1938,
+      "2026-12-31": 1939
     },
     "ZGonce819/XiheAgent": {
       "2026-09-21": 8,
@@ -12667,7 +12903,8 @@
       "2026-12-27": 780,
       "2026-12-28": 780,
       "2026-12-29": 781,
-      "2026-12-30": 781
+      "2026-12-30": 781,
+      "2026-12-31": 781
     },
     "ZeroDeng01/sublinkPro": {
       "2026-11-11": 1749,
@@ -12717,7 +12954,8 @@
       "2026-12-27": 1978,
       "2026-12-28": 1979,
       "2026-12-29": 1979,
-      "2026-12-30": 1982
+      "2026-12-30": 1982,
+      "2026-12-31": 1987
     },
     "ZevFlashthorn/adaq-rpocket-team": {
       "2026-11-08": 42,
@@ -12769,7 +13007,8 @@
       "2026-12-27": 837,
       "2026-12-28": 844,
       "2026-12-29": 847,
-      "2026-12-30": 850
+      "2026-12-30": 850,
+      "2026-12-31": 859
     },
     "ZhuLinsen/daily_stock_analysis": {
       "2026-11-11": 69704,
@@ -12819,7 +13058,8 @@
       "2026-12-27": 78829,
       "2026-12-28": 78894,
       "2026-12-29": 78929,
-      "2026-12-30": 78959
+      "2026-12-30": 78959,
+      "2026-12-31": 79171
     },
     "ZiChuanLan/agent-purge": {
       "2026-10-30": 882,
@@ -12916,7 +13156,8 @@
       "2026-12-27": 1923,
       "2026-12-28": 1923,
       "2026-12-29": 1924,
-      "2026-12-30": 1924
+      "2026-12-30": 1924,
+      "2026-12-31": 1924
     },
     "achannarasappa/ticker": {
       "2026-11-11": 6265,
@@ -12966,7 +13207,8 @@
       "2026-12-27": 6292,
       "2026-12-28": 6292,
       "2026-12-29": 6292,
-      "2026-12-30": 6290
+      "2026-12-30": 6290,
+      "2026-12-31": 6291
     },
     "acryldev/acryl": {
       "2026-09-04": 237,
@@ -13084,7 +13326,8 @@
       "2026-12-27": 509,
       "2026-12-28": 509,
       "2026-12-29": 509,
-      "2026-12-30": 510
+      "2026-12-30": 510,
+      "2026-12-31": 511
     },
     "agentblazo/blazo": {
       "2026-10-02": 22,
@@ -13153,7 +13396,8 @@
       "2026-12-27": 608,
       "2026-12-28": 607,
       "2026-12-29": 608,
-      "2026-12-30": 608
+      "2026-12-30": 608,
+      "2026-12-31": 609
     },
     "agiprolabs/claude-trading-skills": {
       "2026-09-02": 333,
@@ -13215,7 +13459,8 @@
       "2026-12-27": 659,
       "2026-12-28": 663,
       "2026-12-29": 665,
-      "2026-12-30": 667
+      "2026-12-30": 667,
+      "2026-12-31": 667
     },
     "ahanqiliu903/not-enough-markets": {
       "2026-10-09": 2,
@@ -13328,7 +13573,8 @@
       "2026-12-27": 982,
       "2026-12-28": 983,
       "2026-12-29": 983,
-      "2026-12-30": 983
+      "2026-12-30": 983,
+      "2026-12-31": 985
     },
     "ailenwu2000/ricow": {
       "2026-09-21": 2,
@@ -13409,7 +13655,8 @@
       "2026-12-27": 626,
       "2026-12-28": 640,
       "2026-12-29": 650,
-      "2026-12-30": 657
+      "2026-12-30": 657,
+      "2026-12-31": 664
     },
     "akfamily/akquant": {
       "2026-10-27": 2466,
@@ -13472,7 +13719,8 @@
       "2026-12-27": 2750,
       "2026-12-28": 2753,
       "2026-12-29": 2756,
-      "2026-12-30": 2756
+      "2026-12-30": 2756,
+      "2026-12-31": 2756
     },
     "akfamily/akshare": {
       "2026-11-11": 23292,
@@ -13522,7 +13770,8 @@
       "2026-12-27": 23942,
       "2026-12-28": 23972,
       "2026-12-29": 23994,
-      "2026-12-30": 24009
+      "2026-12-30": 24009,
+      "2026-12-31": 24057
     },
     "akfamily/aktools": {
       "2026-10-30": 1503,
@@ -13582,7 +13831,8 @@
       "2026-12-27": 1613,
       "2026-12-28": 1616,
       "2026-12-29": 1618,
-      "2026-12-30": 1619
+      "2026-12-30": 1619,
+      "2026-12-31": 1621
     },
     "al-jshen/flashmap": {
       "2026-10-21": 19,
@@ -13671,7 +13921,11 @@
       "2026-12-27": 524,
       "2026-12-28": 526,
       "2026-12-29": 527,
-      "2026-12-30": 527
+      "2026-12-30": 527,
+      "2026-12-31": 528
+    },
+    "algorover/algorover-hub": {
+      "2026-12-31": 453
     },
     "alibaba/GaiaX": {
       "2026-11-11": 1284,
@@ -13721,7 +13975,8 @@
       "2026-12-27": 1282,
       "2026-12-28": 1282,
       "2026-12-29": 1282,
-      "2026-12-30": 1282
+      "2026-12-30": 1282,
+      "2026-12-31": 1282
     },
     "alibaba/MNN": {
       "2026-10-26": 16278,
@@ -13829,7 +14084,8 @@
       "2026-12-27": 31672,
       "2026-12-28": 31699,
       "2026-12-29": 31732,
-      "2026-12-30": 31767
+      "2026-12-30": 31767,
+      "2026-12-31": 31803
     },
     "alleyway/add-tradingview-alerts-tool": {
       "2026-11-11": 723,
@@ -13879,7 +14135,8 @@
       "2026-12-27": 725,
       "2026-12-28": 725,
       "2026-12-29": 725,
-      "2026-12-30": 725
+      "2026-12-30": 725,
+      "2026-12-31": 725
     },
     "alleyxd/SecondThought": {
       "2026-10-27": 20,
@@ -13953,7 +14210,8 @@
       "2026-12-27": 709,
       "2026-12-28": 709,
       "2026-12-29": 710,
-      "2026-12-30": 710
+      "2026-12-30": 710,
+      "2026-12-31": 710
     },
     "alpacahq/alpaca-mcp-server": {
       "2026-11-11": 1075,
@@ -14003,7 +14261,8 @@
       "2026-12-27": 1234,
       "2026-12-28": 1238,
       "2026-12-29": 1240,
-      "2026-12-30": 1244
+      "2026-12-30": 1244,
+      "2026-12-31": 1248
     },
     "alpacahq/alpaca-py": {
       "2026-11-11": 1592,
@@ -14053,7 +14312,8 @@
       "2026-12-27": 1656,
       "2026-12-28": 1658,
       "2026-12-29": 1660,
-      "2026-12-30": 1661
+      "2026-12-30": 1661,
+      "2026-12-31": 1661
     },
     "alphanume-markets/Alphanume-Strategy-Lab": {
       "2026-10-09": 65,
@@ -14324,7 +14584,8 @@
       "2026-12-27": 1873,
       "2026-12-28": 1874,
       "2026-12-29": 1874,
-      "2026-12-30": 1874
+      "2026-12-30": 1874,
+      "2026-12-31": 1876
     },
     "amirhosssein0/ai-platform-lab": {
       "2026-09-02": 5
@@ -14514,7 +14775,8 @@
       "2026-12-27": 731,
       "2026-12-28": 737,
       "2026-12-29": 743,
-      "2026-12-30": 746
+      "2026-12-30": 746,
+      "2026-12-31": 751
     },
     "apache/hertzbeat": {
       "2026-10-26": 7441,
@@ -14621,7 +14883,8 @@
       "2026-12-27": 1274,
       "2026-12-28": 1274,
       "2026-12-29": 1274,
-      "2026-12-30": 1274
+      "2026-12-30": 1274,
+      "2026-12-31": 1274
     },
     "apvcode/Termux-Dev": {
       "2026-08-31": 16,
@@ -14694,7 +14957,8 @@
       "2026-12-27": 1403,
       "2026-12-28": 1403,
       "2026-12-29": 1404,
-      "2026-12-30": 1405
+      "2026-12-30": 1405,
+      "2026-12-31": 1405
     },
     "arthurlin1979/no-pit-qwen38": {
       "2026-10-28": 28
@@ -14747,7 +15011,8 @@
       "2026-12-27": 1924,
       "2026-12-28": 1925,
       "2026-12-29": 1927,
-      "2026-12-30": 1928
+      "2026-12-30": 1928,
+      "2026-12-31": 1929
     },
     "asf0/libstrix": {
       "2026-11-08": 21,
@@ -14813,7 +15078,8 @@
       "2026-12-27": 5433,
       "2026-12-28": 5435,
       "2026-12-29": 5437,
-      "2026-12-30": 5436
+      "2026-12-30": 5436,
+      "2026-12-31": 5438
     },
     "atilaahmettaner/tradingview-mcp": {
       "2026-10-27": 5148,
@@ -14910,7 +15176,8 @@
       "2026-12-27": 1777,
       "2026-12-28": 1777,
       "2026-12-29": 1777,
-      "2026-12-30": 1777
+      "2026-12-30": 1777,
+      "2026-12-31": 1777
     },
     "automazeio/vibeproxy": {
       "2026-10-26": 3397,
@@ -14979,7 +15246,8 @@
       "2026-12-27": 1863,
       "2026-12-28": 1864,
       "2026-12-29": 1864,
-      "2026-12-30": 1866
+      "2026-12-30": 1866,
+      "2026-12-31": 1866
     },
     "avibecoder42/ZotLLM": {
       "2026-10-24": 13,
@@ -15108,7 +15376,8 @@
       "2026-12-27": 690,
       "2026-12-28": 690,
       "2026-12-29": 690,
-      "2026-12-30": 690
+      "2026-12-30": 690,
+      "2026-12-31": 690
     },
     "bangtutorial/bang-motion": {
       "2026-09-12": 148,
@@ -15165,7 +15434,8 @@
       "2026-12-27": 19474,
       "2026-12-28": 19476,
       "2026-12-29": 19484,
-      "2026-12-30": 19489
+      "2026-12-30": 19489,
+      "2026-12-31": 19500
     },
     "bcefghj/learn-nanobot": {
       "2026-11-11": 896,
@@ -15215,7 +15485,8 @@
       "2026-12-27": 932,
       "2026-12-28": 933,
       "2026-12-29": 933,
-      "2026-12-30": 932
+      "2026-12-30": 932,
+      "2026-12-31": 933
     },
     "be0hhh/blazing-market": {
       "2026-10-30": 6
@@ -15279,7 +15550,8 @@
       "2026-12-27": 1050,
       "2026-12-28": 1050,
       "2026-12-29": 1051,
-      "2026-12-30": 1051
+      "2026-12-30": 1051,
+      "2026-12-31": 1051
     },
     "bemlerlabs/qwen3.8-flash-next-dgx-spark-sglang": {
       "2026-09-02": 8,
@@ -15371,7 +15643,8 @@
       "2026-12-27": 1017,
       "2026-12-28": 1017,
       "2026-12-29": 1017,
-      "2026-12-30": 1018
+      "2026-12-30": 1018,
+      "2026-12-31": 1018
     },
     "bensyverson/contextfill": {
       "2026-11-07": 6
@@ -15430,7 +15703,8 @@
       "2026-12-27": 1330,
       "2026-12-28": 1330,
       "2026-12-29": 1330,
-      "2026-12-30": 1330
+      "2026-12-30": 1330,
+      "2026-12-31": 1330
     },
     "bex-co/beancount-io": {
       "2026-11-17": 653,
@@ -15474,7 +15748,8 @@
       "2026-12-27": 2356,
       "2026-12-28": 2454,
       "2026-12-29": 2452,
-      "2026-12-30": 2456
+      "2026-12-30": 2456,
+      "2026-12-31": 2454
     },
     "bharinosha/gnm": {
       "2026-12-25": 520,
@@ -15482,7 +15757,8 @@
       "2026-12-27": 570,
       "2026-12-28": 570,
       "2026-12-29": 569,
-      "2026-12-30": 569
+      "2026-12-30": 569,
+      "2026-12-31": 569
     },
     "bharinosha/stock-research": {
       "2026-12-20": 206,
@@ -15539,7 +15815,8 @@
       "2026-12-27": 753,
       "2026-12-28": 756,
       "2026-12-29": 757,
-      "2026-12-30": 762
+      "2026-12-30": 762,
+      "2026-12-31": 764
     },
     "bigcan/sharpen": {
       "2026-09-19": 2,
@@ -15604,7 +15881,8 @@
       "2026-12-27": 633,
       "2026-12-28": 633,
       "2026-12-29": 635,
-      "2026-12-30": 635
+      "2026-12-30": 635,
+      "2026-12-31": 636
     },
     "binance/binance-connector-go": {
       "2026-11-11": 342,
@@ -15690,7 +15968,8 @@
       "2026-12-27": 582,
       "2026-12-28": 582,
       "2026-12-29": 582,
-      "2026-12-30": 582
+      "2026-12-30": 582,
+      "2026-12-31": 582
     },
     "binance/binance-connector-js": {
       "2026-11-11": 755,
@@ -15740,7 +16019,8 @@
       "2026-12-27": 751,
       "2026-12-28": 751,
       "2026-12-29": 751,
-      "2026-12-30": 751
+      "2026-12-30": 751,
+      "2026-12-31": 752
     },
     "binance/binance-connector-python": {
       "2026-09-20": 2932,
@@ -15800,7 +16080,8 @@
       "2026-12-27": 2971,
       "2026-12-28": 2971,
       "2026-12-29": 2972,
-      "2026-12-30": 2973
+      "2026-12-30": 2973,
+      "2026-12-31": 2974
     },
     "binance/binance-connector-rust": {
       "2026-11-11": 345,
@@ -15877,7 +16158,8 @@
       "2026-12-27": 1234,
       "2026-12-28": 1234,
       "2026-12-29": 1234,
-      "2026-12-30": 1234
+      "2026-12-30": 1234,
+      "2026-12-31": 1233
     },
     "binkljinokef/tesla-stock": {
       "2026-12-21": 395
@@ -15993,7 +16275,8 @@
       "2026-12-27": 2488,
       "2026-12-28": 2489,
       "2026-12-29": 2489,
-      "2026-12-30": 2490
+      "2026-12-30": 2490,
+      "2026-12-31": 2490
     },
     "blockbrain-ai/cygnet-recipe": {
       "2026-10-06": 30,
@@ -16065,7 +16348,8 @@
       "2026-12-27": 3124,
       "2026-12-28": 3126,
       "2026-12-29": 3128,
-      "2026-12-30": 3131
+      "2026-12-30": 3131,
+      "2026-12-31": 3133
     },
     "bojieli/ai-infra-book": {
       "2026-11-11": 7482,
@@ -16115,7 +16399,8 @@
       "2026-12-27": 9082,
       "2026-12-28": 9101,
       "2026-12-29": 9127,
-      "2026-12-30": 9140
+      "2026-12-30": 9140,
+      "2026-12-31": 9152
     },
     "boshu2/agentops": {
       "2026-09-10": 434,
@@ -16180,7 +16465,8 @@
       "2026-12-27": 890,
       "2026-12-28": 890,
       "2026-12-29": 891,
-      "2026-12-30": 891
+      "2026-12-30": 891,
+      "2026-12-31": 891
     },
     "brackenjoe/agent-infrastructure": {
       "2026-10-25": 5,
@@ -16243,7 +16529,8 @@
       "2026-12-27": 336,
       "2026-12-28": 336,
       "2026-12-29": 336,
-      "2026-12-30": 336
+      "2026-12-30": 336,
+      "2026-12-31": 336
     },
     "btschwertfeger/python-kraken-sdk": {
       "2026-10-19": 86,
@@ -16323,7 +16610,8 @@
       "2026-12-27": 921,
       "2026-12-28": 922,
       "2026-12-29": 922,
-      "2026-12-30": 922
+      "2026-12-30": 922,
+      "2026-12-31": 922
     },
     "bwjoke/BTC-Trading-Since-2020": {
       "2026-11-11": 1225,
@@ -16373,7 +16661,8 @@
       "2026-12-27": 1236,
       "2026-12-28": 1236,
       "2026-12-29": 1236,
-      "2026-12-30": 1235
+      "2026-12-30": 1235,
+      "2026-12-31": 1235
     },
     "byte-od/mixture-of-scars": {
       "2026-11-10": 5
@@ -16426,7 +16715,8 @@
       "2026-12-27": 1690,
       "2026-12-28": 1690,
       "2026-12-29": 1690,
-      "2026-12-30": 1690
+      "2026-12-30": 1690,
+      "2026-12-31": 1690
     },
     "cactus-compute/cactus": {
       "2026-09-25": 6058,
@@ -16542,7 +16832,8 @@
       "2026-12-27": 664,
       "2026-12-28": 665,
       "2026-12-29": 666,
-      "2026-12-30": 666
+      "2026-12-30": 666,
+      "2026-12-31": 666
     },
     "casual-silva/NewsCrawl": {
       "2026-11-11": 690,
@@ -16592,7 +16883,8 @@
       "2026-12-27": 690,
       "2026-12-28": 690,
       "2026-12-29": 690,
-      "2026-12-30": 690
+      "2026-12-30": 690,
+      "2026-12-31": 690
     },
     "cbecks1212/flexreport-python-client": {
       "2026-10-02": 2,
@@ -16666,7 +16958,8 @@
       "2026-12-27": 8849,
       "2026-12-28": 8847,
       "2026-12-29": 8847,
-      "2026-12-30": 8847
+      "2026-12-30": 8847,
+      "2026-12-31": 8847
     },
     "ccxt/node-binance-api": {
       "2026-11-11": 1673,
@@ -16716,7 +17009,8 @@
       "2026-12-27": 1669,
       "2026-12-28": 1669,
       "2026-12-29": 1668,
-      "2026-12-30": 1668
+      "2026-12-30": 1668,
+      "2026-12-31": 1668
     },
     "cellinlab/cyber-hengdian": {
       "2026-10-18": 7,
@@ -16788,7 +17082,8 @@
       "2026-12-27": 222,
       "2026-12-28": 222,
       "2026-12-29": 222,
-      "2026-12-30": 222
+      "2026-12-30": 222,
+      "2026-12-31": 222
     },
     "cfdude/mcp-finnhub": {
       "2026-11-02": 10
@@ -16853,7 +17148,8 @@
       "2026-12-27": 10713,
       "2026-12-28": 10715,
       "2026-12-29": 10717,
-      "2026-12-30": 10718
+      "2026-12-30": 10718,
+      "2026-12-31": 10719
     },
     "changdaeoh/sharpening-tax": {
       "2026-10-03": 21,
@@ -16915,7 +17211,8 @@
       "2026-12-27": 2137,
       "2026-12-28": 2133,
       "2026-12-29": 2136,
-      "2026-12-30": 2138
+      "2026-12-30": 2138,
+      "2026-12-31": 2140
     },
     "chenhg5/cc-connect": {
       "2026-10-26": 16089,
@@ -16978,7 +17275,8 @@
       "2026-12-27": 1001,
       "2026-12-28": 1001,
       "2026-12-29": 1001,
-      "2026-12-30": 1001
+      "2026-12-30": 1001,
+      "2026-12-31": 1001
     },
     "chetanap018/QuantEdge": {
       "2026-09-16": 2,
@@ -17055,7 +17353,8 @@
       "2026-12-27": 5650,
       "2026-12-28": 5651,
       "2026-12-29": 5651,
-      "2026-12-30": 5654
+      "2026-12-30": 5654,
+      "2026-12-31": 5656
     },
     "christopherowen/dgx-spark-networking": {
       "2026-10-07": 24,
@@ -17123,7 +17422,8 @@
       "2026-12-27": 1960,
       "2026-12-28": 1960,
       "2026-12-29": 1962,
-      "2026-12-30": 1966
+      "2026-12-30": 1966,
+      "2026-12-31": 1969
     },
     "cinar/indicatorts": {
       "2026-10-27": 481,
@@ -17182,7 +17482,8 @@
       "2026-12-27": 485,
       "2026-12-28": 486,
       "2026-12-29": 487,
-      "2026-12-30": 487
+      "2026-12-30": 487,
+      "2026-12-31": 488
     },
     "claw-codes/wx4py": {
       "2026-11-11": 803,
@@ -17232,7 +17533,8 @@
       "2026-12-27": 826,
       "2026-12-28": 828,
       "2026-12-29": 830,
-      "2026-12-30": 830
+      "2026-12-30": 830,
+      "2026-12-31": 832
     },
     "clawyi-com/china-market-data": {
       "2026-09-29": 7,
@@ -17269,7 +17571,8 @@
       "2026-12-27": 975,
       "2026-12-28": 982,
       "2026-12-29": 987,
-      "2026-12-30": 993
+      "2026-12-30": 993,
+      "2026-12-31": 1005
     },
     "cloudQuant/backtrader": {
       "2026-10-03": 191,
@@ -17349,7 +17652,8 @@
       "2026-12-27": 551,
       "2026-12-28": 551,
       "2026-12-29": 551,
-      "2026-12-30": 552
+      "2026-12-30": 552,
+      "2026-12-31": 552
     },
     "cmliu/WorkerVless2sub": {
       "2026-11-11": 6317,
@@ -17399,7 +17703,8 @@
       "2026-12-27": 6386,
       "2026-12-28": 6387,
       "2026-12-29": 6389,
-      "2026-12-30": 6390
+      "2026-12-30": 6390,
+      "2026-12-31": 6390
     },
     "cn-vhql/FactorHub": {
       "2026-11-11": 435,
@@ -17449,7 +17754,8 @@
       "2026-12-27": 441,
       "2026-12-28": 440,
       "2026-12-29": 440,
-      "2026-12-30": 440
+      "2026-12-30": 440,
+      "2026-12-31": 440
     },
     "coconinja2/layerlens": {
       "2026-09-16": 5,
@@ -17538,7 +17844,8 @@
       "2026-12-27": 2860,
       "2026-12-28": 2859,
       "2026-12-29": 2858,
-      "2026-12-30": 2859
+      "2026-12-30": 2859,
+      "2026-12-31": 2858
     },
     "coding-kitties/investing-algorithm-framework": {
       "2026-10-27": 2195,
@@ -17601,7 +17908,8 @@
       "2026-12-27": 2310,
       "2026-12-28": 2313,
       "2026-12-29": 2317,
-      "2026-12-30": 2318
+      "2026-12-30": 2318,
+      "2026-12-31": 2326
     },
     "coffeecoproject/layermap": {
       "2026-10-08": 5,
@@ -17671,7 +17979,8 @@
       "2026-12-27": 664,
       "2026-12-28": 665,
       "2026-12-29": 665,
-      "2026-12-30": 665
+      "2026-12-30": 665,
+      "2026-12-31": 665
     },
     "containers/ramalama": {
       "2026-10-14": 3085,
@@ -17731,7 +18040,8 @@
       "2026-12-27": 2201,
       "2026-12-28": 2201,
       "2026-12-29": 2202,
-      "2026-12-30": 2205
+      "2026-12-30": 2205,
+      "2026-12-31": 2208
     },
     "cosscom/shipyard": {
       "2026-10-08": 272,
@@ -17834,7 +18144,8 @@
       "2026-12-27": 1708,
       "2026-12-28": 1708,
       "2026-12-29": 1707,
-      "2026-12-30": 1707
+      "2026-12-30": 1707,
+      "2026-12-31": 1708
     },
     "csmar432/finai-research": {
       "2026-10-27": 108,
@@ -17903,7 +18214,8 @@
       "2026-12-27": 3738,
       "2026-12-28": 3740,
       "2026-12-29": 3742,
-      "2026-12-30": 3743
+      "2026-12-30": 3743,
+      "2026-12-31": 3740
     },
     "cuemacro/finmarketpy": {
       "2026-11-11": 3825,
@@ -17953,7 +18265,8 @@
       "2026-12-27": 3834,
       "2026-12-28": 3835,
       "2026-12-29": 3835,
-      "2026-12-30": 3836
+      "2026-12-30": 3836,
+      "2026-12-31": 3836
     },
     "cutetailbud/ff-ruyijs": {
       "2026-11-07": 862,
@@ -18009,7 +18322,8 @@
       "2026-12-27": 1351,
       "2026-12-28": 1351,
       "2026-12-29": 1355,
-      "2026-12-30": 1355
+      "2026-12-30": 1355,
+      "2026-12-31": 1357
     },
     "cybergeekgyan/Quant-Developers-Resources": {
       "2026-09-19": 3942,
@@ -18073,7 +18387,8 @@
       "2026-12-27": 4315,
       "2026-12-28": 4316,
       "2026-12-29": 4317,
-      "2026-12-30": 4323
+      "2026-12-30": 4323,
+      "2026-12-31": 4328
     },
     "damobianyuan0325/factor-forge-public": {
       "2026-09-23": 8,
@@ -18153,7 +18468,8 @@
       "2026-12-27": 260,
       "2026-12-28": 261,
       "2026-12-29": 261,
-      "2026-12-30": 261
+      "2026-12-30": 261,
+      "2026-12-31": 261
     },
     "danielvm-git/bigpowers": {
       "2026-10-26": 277,
@@ -18219,7 +18535,8 @@
       "2026-12-27": 11177,
       "2026-12-28": 11179,
       "2026-12-29": 11179,
-      "2026-12-30": 11179
+      "2026-12-30": 11179,
+      "2026-12-31": 11179
     },
     "daoyi2026/vibe-coding-zero-to-ship": {
       "2026-10-10": 21,
@@ -18315,7 +18632,8 @@
       "2026-12-27": 3008,
       "2026-12-28": 3009,
       "2026-12-29": 3010,
-      "2026-12-30": 3011
+      "2026-12-30": 3011,
+      "2026-12-31": 3011
     },
     "datawhalechina/zero-to-sglang": {
       "2026-11-05": 1707,
@@ -18415,7 +18733,8 @@
       "2026-12-27": 4713,
       "2026-12-28": 4720,
       "2026-12-29": 4729,
-      "2026-12-30": 4732
+      "2026-12-30": 4732,
+      "2026-12-31": 4734
     },
     "ddkellar01/AI-Muse-Trading-Advanced-Elite-Agent": {
       "2026-10-26": 3,
@@ -18485,7 +18804,8 @@
       "2026-12-27": 265,
       "2026-12-28": 265,
       "2026-12-29": 265,
-      "2026-12-30": 266
+      "2026-12-30": 266,
+      "2026-12-31": 266
     },
     "deepset-ai/haystack": {
       "2026-10-26": 26843,
@@ -18574,7 +18894,8 @@
       "2026-12-27": 567,
       "2026-12-28": 567,
       "2026-12-29": 567,
-      "2026-12-30": 567
+      "2026-12-30": 567,
+      "2026-12-31": 567
     },
     "disler/ten-levels-of-jev": {
       "2026-10-05": 180,
@@ -18655,7 +18976,8 @@
       "2026-12-27": 4216,
       "2026-12-28": 4218,
       "2026-12-29": 4217,
-      "2026-12-30": 4219
+      "2026-12-30": 4219,
+      "2026-12-31": 4219
     },
     "dorightyang/tushare-openclaw-skill": {
       "2026-10-14": 17,
@@ -18717,7 +19039,8 @@
       "2026-12-27": 2204,
       "2026-12-28": 2204,
       "2026-12-29": 2204,
-      "2026-12-30": 2203
+      "2026-12-30": 2203,
+      "2026-12-31": 2203
     },
     "dphnAI/sonar": {
       "2026-10-26": 1885,
@@ -18783,7 +19106,8 @@
       "2026-12-27": 822,
       "2026-12-28": 822,
       "2026-12-29": 823,
-      "2026-12-30": 823
+      "2026-12-30": 823,
+      "2026-12-31": 823
     },
     "dromara/dante-cloud": {
       "2026-11-11": 969,
@@ -18833,7 +19157,8 @@
       "2026-12-27": 973,
       "2026-12-28": 973,
       "2026-12-29": 974,
-      "2026-12-30": 974
+      "2026-12-30": 974,
+      "2026-12-31": 976
     },
     "dromara/northstar": {
       "2026-11-11": 598,
@@ -18883,7 +19208,8 @@
       "2026-12-27": 599,
       "2026-12-28": 600,
       "2026-12-29": 600,
-      "2026-12-30": 600
+      "2026-12-30": 600,
+      "2026-12-31": 600
     },
     "dromara/orion-visor": {
       "2026-11-11": 1325,
@@ -18933,7 +19259,8 @@
       "2026-12-27": 1341,
       "2026-12-28": 1341,
       "2026-12-29": 1342,
-      "2026-12-30": 1342
+      "2026-12-30": 1342,
+      "2026-12-31": 1342
     },
     "drowzeys/keys-vLLm.0.27.1-GLM-5.3-Flash-NVFP4-NVFP4KV-1M-Context-Abliterated": {
       "2026-09-01": 27,
@@ -19032,7 +19359,8 @@
       "2026-12-27": 545,
       "2026-12-28": 547,
       "2026-12-29": 553,
-      "2026-12-30": 556
+      "2026-12-30": 556,
+      "2026-12-31": 556
     },
     "dzhng/jevgrep": {
       "2026-09-28": 873,
@@ -19155,7 +19483,8 @@
       "2026-12-27": 863,
       "2026-12-28": 864,
       "2026-12-29": 865,
-      "2026-12-30": 866
+      "2026-12-30": 866,
+      "2026-12-31": 868
     },
     "edtechre/pybroker": {
       "2026-10-27": 3662,
@@ -19218,7 +19547,8 @@
       "2026-12-27": 3756,
       "2026-12-28": 3757,
       "2026-12-29": 3759,
-      "2026-12-30": 3761
+      "2026-12-30": 3761,
+      "2026-12-31": 3761
     },
     "eduwxyz/tucano": {
       "2026-11-10": 350
@@ -19344,7 +19674,8 @@
       "2026-12-27": 395,
       "2026-12-28": 396,
       "2026-12-29": 397,
-      "2026-12-30": 399
+      "2026-12-30": 399,
+      "2026-12-31": 402
     },
     "electkismet/eltdx": {
       "2026-11-11": 717,
@@ -19394,7 +19725,8 @@
       "2026-12-27": 873,
       "2026-12-28": 873,
       "2026-12-29": 876,
-      "2026-12-30": 880
+      "2026-12-30": 880,
+      "2026-12-31": 882
     },
     "eliahilse/kyora": {
       "2026-10-06": 8
@@ -19461,7 +19793,8 @@
       "2026-12-27": 659,
       "2026-12-28": 661,
       "2026-12-29": 662,
-      "2026-12-30": 664
+      "2026-12-30": 664,
+      "2026-12-31": 665
     },
     "elizaOS/eliza": {
       "2026-10-26": 19651,
@@ -19560,7 +19893,8 @@
       "2026-12-27": 2222,
       "2026-12-28": 2224,
       "2026-12-29": 2225,
-      "2026-12-30": 2224
+      "2026-12-30": 2224,
+      "2026-12-31": 2224
     },
     "enzoampil/fastquant": {
       "2026-12-13": 1766,
@@ -19579,7 +19913,8 @@
       "2026-12-27": 1767,
       "2026-12-28": 1768,
       "2026-12-29": 1768,
-      "2026-12-30": 1768
+      "2026-12-30": 1768,
+      "2026-12-31": 1768
     },
     "ericpetrovengh0/polymarket-trading-arbitrage-bot-win11": {
       "2026-11-22": 201
@@ -19678,7 +20013,8 @@
       "2026-12-27": 1325,
       "2026-12-28": 1327,
       "2026-12-29": 1329,
-      "2026-12-30": 1332
+      "2026-12-30": 1332,
+      "2026-12-31": 1333
     },
     "evelyyyyynnnnn/3.0-Financial-Ai-Systems": {
       "2026-10-18": 284,
@@ -19797,7 +20133,8 @@
       "2026-12-27": 1940,
       "2026-12-28": 1938,
       "2026-12-29": 1940,
-      "2026-12-30": 1941
+      "2026-12-30": 1941,
+      "2026-12-31": 1943
     },
     "facioquo/stock-indicators-dotnet": {
       "2026-10-27": 1249,
@@ -19860,7 +20197,8 @@
       "2026-12-27": 1267,
       "2026-12-28": 1267,
       "2026-12-29": 1267,
-      "2026-12-30": 1268
+      "2026-12-30": 1268,
+      "2026-12-31": 1268
     },
     "fadelmuhmmat883/crypto-trading-bot": {
       "2026-09-06": 48,
@@ -19914,7 +20252,8 @@
       "2026-12-27": 543,
       "2026-12-28": 541,
       "2026-12-29": 541,
-      "2026-12-30": 541
+      "2026-12-30": 541,
+      "2026-12-31": 541
     },
     "farion1231/cc-switch": {
       "2026-10-14": 143930,
@@ -19993,7 +20332,8 @@
       "2026-12-27": 3890,
       "2026-12-28": 3892,
       "2026-12-29": 3894,
-      "2026-12-30": 3896
+      "2026-12-30": 3896,
+      "2026-12-31": 3897
     },
     "fbertram/TuringTrader": {
       "2026-11-11": 538,
@@ -20043,7 +20383,8 @@
       "2026-12-27": 543,
       "2026-12-28": 543,
       "2026-12-29": 543,
-      "2026-12-30": 542
+      "2026-12-30": 542,
+      "2026-12-31": 542
     },
     "fdiblen/rseng-agent-skills": {
       "2026-09-09": 10,
@@ -20160,7 +20501,8 @@
       "2026-12-27": 342,
       "2026-12-28": 341,
       "2026-12-29": 341,
-      "2026-12-30": 341
+      "2026-12-30": 341,
+      "2026-12-31": 341
     },
     "financialdatanet/fdnpy": {
       "2026-10-22": 62,
@@ -20238,7 +20580,8 @@
       "2026-12-27": 311,
       "2026-12-28": 311,
       "2026-12-29": 311,
-      "2026-12-30": 311
+      "2026-12-30": 311,
+      "2026-12-31": 312
     },
     "fintechees/Expert-Advisor-Studio": {
       "2026-11-11": 366,
@@ -20288,7 +20631,8 @@
       "2026-12-27": 369,
       "2026-12-28": 368,
       "2026-12-29": 368,
-      "2026-12-30": 369
+      "2026-12-30": 369,
+      "2026-12-31": 369
     },
     "finvfamily/finshare": {
       "2026-11-11": 937,
@@ -20389,7 +20733,8 @@
       "2026-12-27": 509,
       "2026-12-28": 509,
       "2026-12-29": 509,
-      "2026-12-30": 509
+      "2026-12-30": 509,
+      "2026-12-31": 509
     },
     "flashinfer-ai/flashinfer": {
       "2026-10-26": 6785,
@@ -20455,7 +20800,8 @@
       "2026-12-27": 6092,
       "2026-12-28": 6092,
       "2026-12-29": 6092,
-      "2026-12-30": 6091
+      "2026-12-30": 6091,
+      "2026-12-31": 6092
     },
     "forgedeploy/ninjatrader-7": {
       "2026-11-27": 307
@@ -20528,7 +20874,8 @@
       "2026-12-27": 2114,
       "2026-12-28": 2113,
       "2026-12-29": 2113,
-      "2026-12-30": 2114
+      "2026-12-30": 2114,
+      "2026-12-31": 2114
     },
     "franzenzenhofer/big-arrow-on-the-screen": {
       "2026-10-10": 503,
@@ -20590,7 +20937,8 @@
       "2026-12-27": 1101,
       "2026-12-28": 1102,
       "2026-12-29": 1102,
-      "2026-12-30": 1103
+      "2026-12-30": 1103,
+      "2026-12-31": 1104
     },
     "freqtrade/freqtrade-strategies": {
       "2026-11-11": 5645,
@@ -20640,7 +20988,8 @@
       "2026-12-27": 5752,
       "2026-12-28": 5756,
       "2026-12-29": 5759,
-      "2026-12-30": 5761
+      "2026-12-30": 5761,
+      "2026-12-31": 5761
     },
     "fumingyang2004/Tulpa": {
       "2026-10-07": 189,
@@ -20717,7 +21066,8 @@
       "2026-12-27": 3948,
       "2026-12-28": 3949,
       "2026-12-29": 3951,
-      "2026-12-30": 3957
+      "2026-12-30": 3957,
+      "2026-12-31": 3959
     },
     "gabrielolympie/sglang-flashnext-sm120": {
       "2026-09-09": 24,
@@ -20773,7 +21123,8 @@
       "2026-12-27": 826,
       "2026-12-28": 826,
       "2026-12-29": 827,
-      "2026-12-30": 829
+      "2026-12-30": 829,
+      "2026-12-31": 829
     },
     "gameworkerkim/vibe-investing": {
       "2026-12-20": 373,
@@ -20786,7 +21137,8 @@
       "2026-12-27": 375,
       "2026-12-28": 375,
       "2026-12-29": 376,
-      "2026-12-30": 376
+      "2026-12-30": 376,
+      "2026-12-31": 376
     },
     "garagesteve1155/PowerTrader_AI": {
       "2026-11-11": 820,
@@ -20836,7 +21188,8 @@
       "2026-12-27": 823,
       "2026-12-28": 823,
       "2026-12-29": 823,
-      "2026-12-30": 823
+      "2026-12-30": 823,
+      "2026-12-31": 823
     },
     "garnermccloud/sglang-ssd-stream": {
       "2026-09-10": 12
@@ -20900,7 +21253,8 @@
       "2026-12-27": 862,
       "2026-12-28": 862,
       "2026-12-29": 862,
-      "2026-12-30": 862
+      "2026-12-30": 862,
+      "2026-12-31": 862
     },
     "gbeced/basana": {
       "2026-10-27": 871,
@@ -20963,7 +21317,8 @@
       "2026-12-27": 878,
       "2026-12-28": 878,
       "2026-12-29": 877,
-      "2026-12-30": 877
+      "2026-12-30": 877,
+      "2026-12-31": 877
     },
     "geraked/metatrader5": {
       "2026-11-11": 690,
@@ -21013,7 +21368,8 @@
       "2026-12-27": 738,
       "2026-12-28": 741,
       "2026-12-29": 742,
-      "2026-12-30": 747
+      "2026-12-30": 747,
+      "2026-12-31": 748
     },
     "getrefined/Qwen3.8-Flash-Next-NVFP4-vLLM-DGX-Spark": {
       "2026-08-31": 8,
@@ -21075,7 +21431,8 @@
       "2026-12-27": 2448,
       "2026-12-28": 2450,
       "2026-12-29": 2451,
-      "2026-12-30": 2451
+      "2026-12-30": 2451,
+      "2026-12-31": 2452
     },
     "giodra96/project-wiki": {
       "2026-08-31": 8,
@@ -21200,7 +21557,8 @@
       "2026-12-27": 1554,
       "2026-12-28": 1555,
       "2026-12-29": 1557,
-      "2026-12-30": 1559
+      "2026-12-30": 1559,
+      "2026-12-31": 1561
     },
     "google/agents-cli": {
       "2026-10-26": 6176,
@@ -21245,7 +21603,11 @@
     "guangxiangdebizi/FinanceMCP": {
       "2026-12-28": 887,
       "2026-12-29": 888,
-      "2026-12-30": 888
+      "2026-12-30": 888,
+      "2026-12-31": 888
+    },
+    "guchengwuyue/yshop-crm": {
+      "2026-12-31": 1897
     },
     "guchengwuyue/yshop-oa-crm": {
       "2026-11-11": 1879,
@@ -21402,7 +21764,8 @@
       "2026-12-27": 900,
       "2026-12-28": 899,
       "2026-12-29": 899,
-      "2026-12-30": 899
+      "2026-12-30": 899,
+      "2026-12-31": 899
     },
     "hanliang97/MatrixMedia": {
       "2026-11-11": 1266,
@@ -21452,7 +21815,8 @@
       "2026-12-27": 2131,
       "2026-12-28": 2140,
       "2026-12-29": 2153,
-      "2026-12-30": 2163
+      "2026-12-30": 2163,
+      "2026-12-31": 2176
     },
     "hanxiao/DeepSeek-V4.1-Flash-1017-FP8-abliterated-4x-RTX-PRO-6000": {
       "2026-10-27": 25,
@@ -21575,7 +21939,8 @@
       "2026-12-27": 3330,
       "2026-12-28": 3331,
       "2026-12-29": 3333,
-      "2026-12-30": 3334
+      "2026-12-30": 3334,
+      "2026-12-31": 3338
     },
     "henrylin99/quantitative_analysis": {
       "2026-11-11": 638,
@@ -21625,7 +21990,8 @@
       "2026-12-27": 694,
       "2026-12-28": 694,
       "2026-12-29": 694,
-      "2026-12-30": 695
+      "2026-12-30": 695,
+      "2026-12-31": 696
     },
     "hermeshai/hermesh": {
       "2026-11-01": 12,
@@ -21671,7 +22037,8 @@
       "2026-12-27": 1223,
       "2026-12-28": 1223,
       "2026-12-29": 1222,
-      "2026-12-30": 1222
+      "2026-12-30": 1222,
+      "2026-12-31": 1222
     },
     "heubme2020/datasinking": {
       "2026-10-27": 22,
@@ -21719,7 +22086,8 @@
       "2026-12-27": 478,
       "2026-12-28": 483,
       "2026-12-29": 487,
-      "2026-12-30": 494
+      "2026-12-30": 494,
+      "2026-12-31": 497
     },
     "himovo/movo": {
       "2026-09-09": 20,
@@ -21788,7 +22156,8 @@
       "2026-12-27": 3743,
       "2026-12-28": 3755,
       "2026-12-29": 3760,
-      "2026-12-30": 3765
+      "2026-12-30": 3765,
+      "2026-12-31": 3771
     },
     "hkqr/my-free-code": {
       "2026-08-31": 472,
@@ -21850,7 +22219,8 @@
       "2026-12-27": 544,
       "2026-12-28": 544,
       "2026-12-29": 544,
-      "2026-12-30": 544
+      "2026-12-30": 544,
+      "2026-12-31": 544
     },
     "hongfaqiu/strata-manager": {
       "2026-10-14": 6,
@@ -21924,7 +22294,8 @@
       "2026-12-27": 3004,
       "2026-12-28": 3004,
       "2026-12-29": 3004,
-      "2026-12-30": 3005
+      "2026-12-30": 3005,
+      "2026-12-31": 3005
     },
     "hotyue/IP-Sentinel": {
       "2026-11-11": 2034,
@@ -21974,7 +22345,8 @@
       "2026-12-27": 2713,
       "2026-12-28": 2714,
       "2026-12-29": 2715,
-      "2026-12-30": 2717
+      "2026-12-30": 2717,
+      "2026-12-31": 2721
     },
     "howardc38/motion-fx-lab": {
       "2026-09-30": 7,
@@ -22053,7 +22425,8 @@
       "2026-12-27": 1199,
       "2026-12-28": 1203,
       "2026-12-29": 1207,
-      "2026-12-30": 1218
+      "2026-12-30": 1218,
+      "2026-12-31": 1223
     },
     "hugo2046/QuantsPlaybook": {
       "2026-11-11": 6873,
@@ -22103,13 +22476,15 @@
       "2026-12-27": 7088,
       "2026-12-28": 7102,
       "2026-12-29": 7116,
-      "2026-12-30": 7135
+      "2026-12-30": 7135,
+      "2026-12-31": 7155
     },
     "hummingbot/quants-lab": {
       "2026-12-27": 314,
       "2026-12-28": 314,
       "2026-12-29": 315,
-      "2026-12-30": 315
+      "2026-12-30": 315,
+      "2026-12-31": 315
     },
     "hustcer/star": {
       "2026-11-11": 1058,
@@ -22159,7 +22534,8 @@
       "2026-12-27": 1067,
       "2026-12-28": 1067,
       "2026-12-29": 1069,
-      "2026-12-30": 1070
+      "2026-12-30": 1070,
+      "2026-12-31": 1070
     },
     "hydrosquall/tiingo-python": {
       "2026-11-11": 321,
@@ -22209,7 +22585,8 @@
       "2026-12-27": 321,
       "2026-12-28": 321,
       "2026-12-29": 321,
-      "2026-12-30": 321
+      "2026-12-30": 321,
+      "2026-12-31": 321
     },
     "hyetigran/legacy-skills": {
       "2026-09-03": 7,
@@ -22273,7 +22650,8 @@
       "2026-12-27": 437,
       "2026-12-28": 438,
       "2026-12-29": 438,
-      "2026-12-30": 439
+      "2026-12-30": 439,
+      "2026-12-31": 439
     },
     "i-am-manware/Manware-s-AI-Learning-Toolkit": {
       "2026-09-09": 251,
@@ -22403,7 +22781,8 @@
       "2026-12-27": 1846,
       "2026-12-28": 1850,
       "2026-12-29": 1851,
-      "2026-12-30": 1852
+      "2026-12-30": 1852,
+      "2026-12-31": 1852
     },
     "ibaihuo/chanvis": {
       "2026-11-11": 630,
@@ -22453,7 +22832,8 @@
       "2026-12-27": 641,
       "2026-12-28": 641,
       "2026-12-29": 642,
-      "2026-12-30": 641
+      "2026-12-30": 641,
+      "2026-12-31": 641
     },
     "ickma2311/FinRunbook": {
       "2026-09-05": 4,
@@ -22536,7 +22916,8 @@
       "2026-12-27": 1057,
       "2026-12-28": 1057,
       "2026-12-29": 1057,
-      "2026-12-30": 1057
+      "2026-12-30": 1057,
+      "2026-12-31": 1057
     },
     "ikarisz/PickleChart": {
       "2026-09-24": 11,
@@ -22652,7 +23033,8 @@
       "2026-12-27": 1733,
       "2026-12-28": 1732,
       "2026-12-29": 1732,
-      "2026-12-30": 1732
+      "2026-12-30": 1732,
+      "2026-12-31": 1733
     },
     "intel/gpu-ai-skills": {
       "2026-08-31": 16,
@@ -22713,7 +23095,8 @@
       "2026-12-27": 534,
       "2026-12-28": 534,
       "2026-12-29": 534,
-      "2026-12-30": 533
+      "2026-12-30": 533,
+      "2026-12-31": 533
     },
     "ismailperim/prompilot": {
       "2026-09-21": 5,
@@ -22792,7 +23175,8 @@
       "2026-12-27": 3589,
       "2026-12-28": 3588,
       "2026-12-29": 3590,
-      "2026-12-30": 3588
+      "2026-12-30": 3588,
+      "2026-12-31": 3589
     },
     "itriones/AI-Quant-Framework": {
       "2026-09-02": 10,
@@ -22860,7 +23244,8 @@
       "2026-12-27": 1736,
       "2026-12-28": 1736,
       "2026-12-29": 1736,
-      "2026-12-30": 1737
+      "2026-12-30": 1737,
+      "2026-12-31": 1738
     },
     "ivyfan-toowell/IvyClaw": {
       "2026-09-16": 59,
@@ -22944,7 +23329,8 @@
       "2026-12-27": 576,
       "2026-12-28": 576,
       "2026-12-29": 576,
-      "2026-12-30": 576
+      "2026-12-30": 576,
+      "2026-12-31": 577
     },
     "jackson-cmd/zeus-options-terminal": {
       "2026-12-05": 513,
@@ -22971,7 +23357,8 @@
       "2026-12-27": 817,
       "2026-12-28": 831,
       "2026-12-29": 843,
-      "2026-12-30": 850
+      "2026-12-30": 850,
+      "2026-12-31": 858
     },
     "jackyideal/AlphaTeam": {
       "2026-11-11": 413,
@@ -23021,7 +23408,8 @@
       "2026-12-27": 414,
       "2026-12-28": 414,
       "2026-12-29": 414,
-      "2026-12-30": 414
+      "2026-12-30": 414,
+      "2026-12-31": 414
     },
     "jadepeng/pytrader": {
       "2026-11-11": 502,
@@ -23071,7 +23459,8 @@
       "2026-12-27": 505,
       "2026-12-28": 505,
       "2026-12-29": 505,
-      "2026-12-30": 505
+      "2026-12-30": 505,
+      "2026-12-31": 506
     },
     "jaedync/crucible-strix-halo": {
       "2026-10-24": 6,
@@ -23144,7 +23533,8 @@
       "2026-12-27": 1075,
       "2026-12-28": 1102,
       "2026-12-29": 1123,
-      "2026-12-30": 1149
+      "2026-12-30": 1149,
+      "2026-12-31": 1168
     },
     "jamro/tiny-engineer": {
       "2026-08-31": 126,
@@ -23210,7 +23600,8 @@
       "2026-12-27": 1207,
       "2026-12-28": 1207,
       "2026-12-29": 1207,
-      "2026-12-30": 1208
+      "2026-12-30": 1208,
+      "2026-12-31": 1208
     },
     "janushendersonassetallocation/loman": {
       "2026-11-11": 124
@@ -23256,7 +23647,8 @@
       "2026-12-27": 519,
       "2026-12-28": 519,
       "2026-12-29": 519,
-      "2026-12-30": 519
+      "2026-12-30": 519,
+      "2026-12-31": 520
     },
     "jasonjfoster/screen": {
       "2026-09-07": 20,
@@ -23365,7 +23757,8 @@
       "2026-12-27": 1657,
       "2026-12-28": 1656,
       "2026-12-29": 1657,
-      "2026-12-30": 1657
+      "2026-12-30": 1657,
+      "2026-12-31": 1657
     },
     "jdj40211/vibe-check-security": {
       "2026-08-31": 7,
@@ -23437,7 +23830,8 @@
       "2026-12-27": 8951,
       "2026-12-28": 8958,
       "2026-12-29": 8963,
-      "2026-12-30": 8967
+      "2026-12-30": 8967,
+      "2026-12-31": 8968
     },
     "jhisse/spoor": {
       "2026-10-14": 5,
@@ -23498,7 +23892,8 @@
       "2026-12-27": 852,
       "2026-12-28": 852,
       "2026-12-29": 855,
-      "2026-12-30": 857
+      "2026-12-30": 857,
+      "2026-12-31": 860
     },
     "jianzhnie/LLamaTuner": {
       "2026-11-11": 623,
@@ -23548,7 +23943,8 @@
       "2026-12-27": 624,
       "2026-12-28": 624,
       "2026-12-29": 624,
-      "2026-12-30": 624
+      "2026-12-30": 624,
+      "2026-12-31": 624
     },
     "jiawanlong/Cesium-Examples": {
       "2026-11-11": 2230,
@@ -23598,7 +23994,8 @@
       "2026-12-27": 2250,
       "2026-12-28": 2252,
       "2026-12-29": 2255,
-      "2026-12-30": 2255
+      "2026-12-30": 2255,
+      "2026-12-31": 2256
     },
     "jinbooooom/ai-infra-hpc": {
       "2026-11-11": 789,
@@ -23648,7 +24045,8 @@
       "2026-12-27": 823,
       "2026-12-28": 824,
       "2026-12-29": 825,
-      "2026-12-30": 826
+      "2026-12-30": 826,
+      "2026-12-31": 828
     },
     "jiyuanwang-afk/Explainable-AI-in-Financial-Fraud-and-Anomaly-Detection": {
       "2026-11-11": 788,
@@ -23698,7 +24096,8 @@
       "2026-12-27": 786,
       "2026-12-28": 786,
       "2026-12-29": 786,
-      "2026-12-30": 786
+      "2026-12-30": 786,
+      "2026-12-31": 786
     },
     "jkdansereau/goldeneye-pc-port": {
       "2026-09-05": 5,
@@ -23777,7 +24176,8 @@
       "2026-12-27": 2132,
       "2026-12-28": 2133,
       "2026-12-29": 2133,
-      "2026-12-30": 2133
+      "2026-12-30": 2133,
+      "2026-12-31": 2133
     },
     "jnardiello/GLM-5.3-Flash-FP8-4-DGX-Spark-Switchless": {
       "2026-09-12": 5,
@@ -23887,7 +24287,8 @@
       "2026-12-27": 3443,
       "2026-12-28": 3444,
       "2026-12-29": 3445,
-      "2026-12-30": 3445
+      "2026-12-30": 3445,
+      "2026-12-31": 3446
     },
     "josephchenhk/qtrader": {
       "2026-11-11": 550,
@@ -23937,7 +24338,8 @@
       "2026-12-27": 549,
       "2026-12-28": 549,
       "2026-12-29": 549,
-      "2026-12-30": 549
+      "2026-12-30": 549,
+      "2026-12-31": 549
     },
     "joshyattridge/smart-money-concepts": {
       "2026-11-11": 2209,
@@ -23987,7 +24389,8 @@
       "2026-12-27": 2376,
       "2026-12-28": 2380,
       "2026-12-29": 2381,
-      "2026-12-30": 2385
+      "2026-12-30": 2385,
+      "2026-12-31": 2387
     },
     "jpezzulli/sglang-rtxpro6000": {
       "2026-08-31": 34,
@@ -24047,7 +24450,8 @@
       "2026-12-27": 610,
       "2026-12-28": 611,
       "2026-12-29": 611,
-      "2026-12-30": 611
+      "2026-12-30": 611,
+      "2026-12-31": 612
     },
     "jshachm/pi-rs": {
       "2026-11-11": 541,
@@ -24097,11 +24501,13 @@
       "2026-12-27": 541,
       "2026-12-28": 541,
       "2026-12-29": 541,
-      "2026-12-30": 541
+      "2026-12-30": 541,
+      "2026-12-31": 541
     },
     "judder659/Forven": {
       "2026-12-29": 366,
-      "2026-12-30": 366
+      "2026-12-30": 366,
+      "2026-12-31": 366
     },
     "jugaad-py/jugaad-data": {
       "2026-11-11": 594,
@@ -24151,7 +24557,8 @@
       "2026-12-27": 612,
       "2026-12-28": 613,
       "2026-12-29": 614,
-      "2026-12-30": 615
+      "2026-12-30": 615,
+      "2026-12-31": 616
     },
     "juliankang4/spark-scope": {
       "2026-10-02": 12,
@@ -24215,7 +24622,8 @@
       "2026-12-27": 2177,
       "2026-12-28": 2179,
       "2026-12-29": 2198,
-      "2026-12-30": 2211
+      "2026-12-30": 2211,
+      "2026-12-31": 2218
     },
     "justkyriecai/nanovllm2deepinfer": {
       "2026-11-02": 22,
@@ -24285,7 +24693,8 @@
       "2026-12-27": 953,
       "2026-12-28": 953,
       "2026-12-29": 953,
-      "2026-12-30": 954
+      "2026-12-30": 954,
+      "2026-12-31": 954
     },
     "jyyang26/Terminal-RSI": {
       "2026-10-22": 12,
@@ -24405,7 +24814,8 @@
       "2026-12-27": 358,
       "2026-12-28": 358,
       "2026-12-29": 358,
-      "2026-12-30": 358
+      "2026-12-30": 358,
+      "2026-12-31": 358
     },
     "kay-ou/ptradeAPI": {
       "2026-12-16": 212,
@@ -24422,7 +24832,8 @@
       "2026-12-27": 212,
       "2026-12-28": 212,
       "2026-12-29": 212,
-      "2026-12-30": 213
+      "2026-12-30": 213,
+      "2026-12-31": 213
     },
     "kdev1966/Handoff-CLI": {
       "2026-10-15": 5,
@@ -24486,7 +24897,8 @@
       "2026-12-27": 856,
       "2026-12-28": 856,
       "2026-12-29": 856,
-      "2026-12-30": 856
+      "2026-12-30": 856,
+      "2026-12-31": 856
     },
     "keptaduona/wickline": {
       "2026-12-02": 327,
@@ -24516,7 +24928,8 @@
       "2026-12-27": 536,
       "2026-12-28": 536,
       "2026-12-29": 538,
-      "2026-12-30": 541
+      "2026-12-30": 541,
+      "2026-12-31": 542
     },
     "kerim0x1/bettercode": {
       "2026-10-04": 252
@@ -24569,7 +24982,8 @@
       "2026-12-27": 9526,
       "2026-12-28": 9548,
       "2026-12-29": 9558,
-      "2026-12-30": 9575
+      "2026-12-30": 9575,
+      "2026-12-31": 9585
     },
     "kerpopule/hermes-jev-skills": {
       "2026-09-21": 297,
@@ -24651,7 +25065,8 @@
       "2026-12-27": 1769,
       "2026-12-28": 1773,
       "2026-12-29": 1774,
-      "2026-12-30": 1774
+      "2026-12-30": 1774,
+      "2026-12-31": 1776
     },
     "kiesxoxo/burnout-crash-recomp": {
       "2026-10-19": 16,
@@ -24759,7 +25174,8 @@
       "2026-12-27": 840,
       "2026-12-28": 840,
       "2026-12-29": 840,
-      "2026-12-30": 840
+      "2026-12-30": 840,
+      "2026-12-31": 840
     },
     "kingston-csj/jforgame": {
       "2026-11-11": 1102,
@@ -24809,7 +25225,8 @@
       "2026-12-27": 1110,
       "2026-12-28": 1111,
       "2026-12-29": 1111,
-      "2026-12-30": 1111
+      "2026-12-30": 1111,
+      "2026-12-31": 1111
     },
     "kiukfungeon/mdr": {
       "2026-11-01": 24,
@@ -24868,7 +25285,8 @@
       "2026-12-27": 1194,
       "2026-12-28": 1194,
       "2026-12-29": 1194,
-      "2026-12-30": 1194
+      "2026-12-30": 1194,
+      "2026-12-31": 1195
     },
     "klonnist/crypto-paper-bot": {
       "2026-09-28": 3,
@@ -24962,7 +25380,8 @@
       "2026-12-27": 430,
       "2026-12-28": 430,
       "2026-12-29": 430,
-      "2026-12-30": 430
+      "2026-12-30": 430,
+      "2026-12-31": 430
     },
     "kraken222/sovereign-observer-mcp": {
       "2026-09-06": 5,
@@ -25030,7 +25449,8 @@
       "2026-12-27": 1208,
       "2026-12-28": 1220,
       "2026-12-29": 1232,
-      "2026-12-30": 1286
+      "2026-12-30": 1286,
+      "2026-12-31": 1320
     },
     "krika2810/agent-trace": {
       "2026-11-07": 7,
@@ -25122,7 +25542,8 @@
       "2026-12-27": 318,
       "2026-12-28": 318,
       "2026-12-29": 318,
-      "2026-12-30": 318
+      "2026-12-30": 318,
+      "2026-12-31": 318
     },
     "kunpengtalk/OmniStudio": {
       "2026-09-10": 17,
@@ -25295,7 +25716,8 @@
       "2026-12-27": 559,
       "2026-12-28": 559,
       "2026-12-29": 559,
-      "2026-12-30": 559
+      "2026-12-30": 559,
+      "2026-12-31": 559
     },
     "lemomo-ai/lemo-opuscar": {
       "2026-09-28": 410,
@@ -25368,7 +25790,8 @@
       "2026-12-27": 796,
       "2026-12-28": 797,
       "2026-12-29": 797,
-      "2026-12-30": 797
+      "2026-12-30": 797,
+      "2026-12-31": 797
     },
     "liangdabiao/easy_investment_Agent_crewai": {
       "2026-11-11": 676,
@@ -25418,7 +25841,8 @@
       "2026-12-27": 680,
       "2026-12-28": 680,
       "2026-12-29": 683,
-      "2026-12-30": 683
+      "2026-12-30": 683,
+      "2026-12-31": 685
     },
     "liangdabiao/ecom-details-image": {
       "2026-11-11": 1648,
@@ -25468,7 +25892,8 @@
       "2026-12-27": 2211,
       "2026-12-28": 2216,
       "2026-12-29": 2229,
-      "2026-12-30": 2244
+      "2026-12-30": 2244,
+      "2026-12-31": 2254
     },
     "liangdabiao/make-prompt-seedance2": {
       "2026-11-11": 759,
@@ -25518,7 +25943,8 @@
       "2026-12-27": 802,
       "2026-12-28": 802,
       "2026-12-29": 802,
-      "2026-12-30": 804
+      "2026-12-30": 804,
+      "2026-12-31": 804
     },
     "lightseekorg/tokenspeed": {
       "2026-10-26": 2784,
@@ -25584,7 +26010,8 @@
       "2026-12-27": 8882,
       "2026-12-28": 8885,
       "2026-12-29": 8888,
-      "2026-12-30": 8890
+      "2026-12-30": 8890,
+      "2026-12-31": 8890
     },
     "lijiahangmax/orion-ops": {
       "2026-11-11": 522,
@@ -25634,7 +26061,8 @@
       "2026-12-27": 520,
       "2026-12-28": 520,
       "2026-12-29": 520,
-      "2026-12-30": 520
+      "2026-12-30": 520,
+      "2026-12-31": 520
     },
     "likaia/nginxpulse": {
       "2026-11-11": 2716,
@@ -25684,7 +26112,8 @@
       "2026-12-27": 2726,
       "2026-12-28": 2726,
       "2026-12-29": 2727,
-      "2026-12-30": 2726
+      "2026-12-30": 2726,
+      "2026-12-31": 2725
     },
     "limitedmovie/DeepSeek-Desktop---DeepSeek-AI-Assistant-2026": {
       "2026-08-31": 10,
@@ -25745,7 +26174,8 @@
       "2026-12-27": 864,
       "2026-12-28": 863,
       "2026-12-29": 865,
-      "2026-12-30": 865
+      "2026-12-30": 865,
+      "2026-12-31": 890
     },
     "linqiu919/better-context-engine": {
       "2026-09-11": 9,
@@ -25771,7 +26201,8 @@
       "2026-12-27": 284,
       "2026-12-28": 284,
       "2026-12-29": 284,
-      "2026-12-30": 284
+      "2026-12-30": 284,
+      "2026-12-31": 284
     },
     "lisazhou886/smart-money-forex-strategy-mt4": {
       "2026-09-10": 3,
@@ -25834,7 +26265,8 @@
       "2026-12-27": 865,
       "2026-12-28": 865,
       "2026-12-29": 865,
-      "2026-12-30": 866
+      "2026-12-30": 866,
+      "2026-12-31": 866
     },
     "liuhuanyong/ChainKnowledgeGraph": {
       "2026-11-11": 779,
@@ -25884,7 +26316,8 @@
       "2026-12-27": 786,
       "2026-12-28": 785,
       "2026-12-29": 785,
-      "2026-12-30": 785
+      "2026-12-30": 785,
+      "2026-12-31": 785
     },
     "liyupi/ai-code-helper": {
       "2026-11-23": 769,
@@ -25922,7 +26355,8 @@
       "2026-12-27": 781,
       "2026-12-28": 781,
       "2026-12-29": 781,
-      "2026-12-30": 781
+      "2026-12-30": 781,
+      "2026-12-31": 782
     },
     "liyupi/ai-guide": {
       "2026-10-22": 21487,
@@ -25984,7 +26418,8 @@
       "2026-12-27": 2097,
       "2026-12-28": 2097,
       "2026-12-29": 2098,
-      "2026-12-30": 2098
+      "2026-12-30": 2098,
+      "2026-12-31": 2098
     },
     "liyupi/sql-generator": {
       "2026-11-23": 3410,
@@ -26022,7 +26457,8 @@
       "2026-12-27": 3412,
       "2026-12-28": 3412,
       "2026-12-29": 3414,
-      "2026-12-30": 3413
+      "2026-12-30": 3413,
+      "2026-12-31": 3411
     },
     "liyupi/yu-ai-agent": {
       "2026-11-11": 2771,
@@ -26072,7 +26508,8 @@
       "2026-12-27": 2836,
       "2026-12-28": 2838,
       "2026-12-29": 2839,
-      "2026-12-30": 2840
+      "2026-12-30": 2840,
+      "2026-12-31": 2841
     },
     "liyupi/yu-auto-reply": {
       "2026-11-23": 887,
@@ -26110,7 +26547,8 @@
       "2026-12-27": 889,
       "2026-12-28": 889,
       "2026-12-29": 890,
-      "2026-12-30": 889
+      "2026-12-30": 889,
+      "2026-12-31": 889
     },
     "liyupi/yuindex": {
       "2026-11-23": 2111,
@@ -26148,7 +26586,8 @@
       "2026-12-27": 2111,
       "2026-12-28": 2111,
       "2026-12-29": 2111,
-      "2026-12-30": 2111
+      "2026-12-30": 2111,
+      "2026-12-31": 2110
     },
     "llmware-ai/llmware": {
       "2026-10-02": 14825,
@@ -26249,7 +26688,8 @@
       "2026-12-27": 502,
       "2026-12-28": 502,
       "2026-12-29": 502,
-      "2026-12-30": 503
+      "2026-12-30": 503,
+      "2026-12-31": 506
     },
     "loopai-hq/pulsar": {
       "2026-10-10": 5,
@@ -26382,7 +26822,8 @@
       "2026-12-27": 546,
       "2026-12-28": 545,
       "2026-12-29": 546,
-      "2026-12-30": 547
+      "2026-12-30": 547,
+      "2026-12-31": 547
     },
     "m-sanchez/clawdeck": {
       "2026-09-02": 6,
@@ -26488,7 +26929,8 @@
       "2026-12-27": 505,
       "2026-12-28": 505,
       "2026-12-29": 505,
-      "2026-12-30": 505
+      "2026-12-30": 505,
+      "2026-12-31": 505
     },
     "marketcalls/openalgo-charts": {
       "2026-10-27": 180,
@@ -26547,7 +26989,8 @@
       "2026-12-27": 262,
       "2026-12-28": 263,
       "2026-12-29": 264,
-      "2026-12-30": 265
+      "2026-12-30": 265,
+      "2026-12-31": 267
     },
     "marketcalls/openscript": {
       "2026-09-20": 2,
@@ -26612,7 +27055,8 @@
       "2026-12-27": 1196,
       "2026-12-28": 1198,
       "2026-12-29": 1198,
-      "2026-12-30": 1198
+      "2026-12-30": 1198,
+      "2026-12-31": 1198
     },
     "marticastany/pyeventbt": {
       "2026-10-15": 61,
@@ -26677,7 +27121,8 @@
       "2026-12-27": 4496,
       "2026-12-28": 4503,
       "2026-12-29": 4507,
-      "2026-12-30": 4511
+      "2026-12-30": 4511,
+      "2026-12-31": 4514
     },
     "matthewprice/JobFinderOS": {
       "2026-09-18": 152,
@@ -26706,7 +27151,8 @@
       "2026-12-27": 254,
       "2026-12-28": 282,
       "2026-12-29": 296,
-      "2026-12-30": 300
+      "2026-12-30": 300,
+      "2026-12-31": 309
     },
     "mementum/backtrader": {
       "2026-11-11": 23715,
@@ -26756,7 +27202,8 @@
       "2026-12-27": 23981,
       "2026-12-28": 23985,
       "2026-12-29": 23990,
-      "2026-12-30": 23993
+      "2026-12-30": 23993,
+      "2026-12-31": 23995
     },
     "merijjeyn/jive": {
       "2026-10-05": 177
@@ -26832,7 +27279,8 @@
       "2026-12-27": 3502,
       "2026-12-28": 3501,
       "2026-12-29": 3501,
-      "2026-12-30": 3501
+      "2026-12-30": 3501,
+      "2026-12-31": 3501
     },
     "mhchy10/Tavrixa": {
       "2026-11-02": 2,
@@ -26918,7 +27366,8 @@
       "2026-12-27": 51490,
       "2026-12-28": 51623,
       "2026-12-29": 51667,
-      "2026-12-30": 51714
+      "2026-12-30": 51714,
+      "2026-12-31": 51766
     },
     "milocaetano/quantick": {
       "2026-10-27": 48,
@@ -26984,7 +27433,8 @@
       "2026-12-27": 624,
       "2026-12-28": 624,
       "2026-12-29": 624,
-      "2026-12-30": 624
+      "2026-12-30": 624,
+      "2026-12-31": 622
     },
     "mingti-org/phyai": {
       "2026-10-26": 137,
@@ -27070,7 +27520,8 @@
       "2026-12-27": 376,
       "2026-12-28": 376,
       "2026-12-29": 376,
-      "2026-12-30": 376
+      "2026-12-30": 376,
+      "2026-12-31": 376
     },
     "missuo/herdrm": {
       "2026-08-31": 641,
@@ -27140,7 +27591,8 @@
       "2026-12-27": 652,
       "2026-12-28": 652,
       "2026-12-29": 652,
-      "2026-12-30": 652
+      "2026-12-30": 652,
+      "2026-12-31": 652
     },
     "mitkox/esf": {
       "2026-09-21": 72,
@@ -27199,7 +27651,8 @@
       "2026-12-27": 2299,
       "2026-12-28": 2298,
       "2026-12-29": 2297,
-      "2026-12-30": 2297
+      "2026-12-30": 2297,
+      "2026-12-31": 2297
     },
     "mlc-ai/web-llm": {
       "2026-10-31": 19337,
@@ -27260,7 +27713,8 @@
       "2026-12-27": 2528,
       "2026-12-28": 2529,
       "2026-12-29": 2529,
-      "2026-12-30": 2530
+      "2026-12-30": 2530,
+      "2026-12-31": 2530
     },
     "mmastrac/djev": {
       "2026-09-22": 14,
@@ -27325,7 +27779,8 @@
       "2026-12-27": 1487,
       "2026-12-28": 1490,
       "2026-12-29": 1498,
-      "2026-12-30": 1528
+      "2026-12-30": 1528,
+      "2026-12-31": 1542
     },
     "modal-projects/spindle": {
       "2026-10-10": 5,
@@ -27404,7 +27859,8 @@
       "2026-12-27": 573,
       "2026-12-28": 578,
       "2026-12-29": 579,
-      "2026-12-30": 585
+      "2026-12-30": 585,
+      "2026-12-31": 586
     },
     "monkeymars/vibesequence": {
       "2026-10-31": 20,
@@ -27562,7 +28018,8 @@
       "2026-12-27": 3981,
       "2026-12-28": 3981,
       "2026-12-29": 3982,
-      "2026-12-30": 3983
+      "2026-12-30": 3983,
+      "2026-12-31": 3985
     },
     "mpquant/MyTT": {
       "2026-11-11": 2891,
@@ -27612,7 +28069,8 @@
       "2026-12-27": 2911,
       "2026-12-28": 2914,
       "2026-12-29": 2914,
-      "2026-12-30": 2914
+      "2026-12-30": 2914,
+      "2026-12-31": 2915
     },
     "mratsim/sglang-qwen38fn-sm120-turbo": {
       "2026-09-07": 14,
@@ -27705,7 +28163,8 @@
       "2026-12-27": 938,
       "2026-12-28": 938,
       "2026-12-29": 938,
-      "2026-12-30": 938
+      "2026-12-30": 938,
+      "2026-12-31": 938
     },
     "mtrinkner/edge-audit": {
       "2026-10-10": 2,
@@ -27817,7 +28276,8 @@
       "2026-12-27": 15749,
       "2026-12-28": 15767,
       "2026-12-29": 15773,
-      "2026-12-30": 15778
+      "2026-12-30": 15778,
+      "2026-12-31": 15786
     },
     "nachisama/ai-data-extractor": {
       "2026-10-08": 31,
@@ -27888,7 +28348,8 @@
       "2026-12-27": 219,
       "2026-12-28": 219,
       "2026-12-29": 219,
-      "2026-12-30": 220
+      "2026-12-30": 220,
+      "2026-12-31": 219
     },
     "nbn07/agent-tracedown": {
       "2026-11-02": 14
@@ -27949,7 +28410,8 @@
       "2026-12-27": 3453,
       "2026-12-28": 3482,
       "2026-12-29": 3530,
-      "2026-12-30": 3567
+      "2026-12-30": 3567,
+      "2026-12-31": 3594
     },
     "nebulaanish/aftersight": {
       "2026-09-02": 7,
@@ -27974,7 +28436,8 @@
       "2026-12-27": 385,
       "2026-12-28": 408,
       "2026-12-29": 422,
-      "2026-12-30": 427
+      "2026-12-30": 427,
+      "2026-12-31": 430
     },
     "nermalcat69/nermal-ide": {
       "2026-09-18": 6,
@@ -28049,7 +28512,8 @@
       "2026-12-27": 473,
       "2026-12-28": 473,
       "2026-12-29": 473,
-      "2026-12-30": 473
+      "2026-12-30": 473,
+      "2026-12-31": 473
     },
     "nexu-io/open-design": {
       "2026-09-04": 93921,
@@ -28080,7 +28544,8 @@
       "2026-12-27": 627,
       "2026-12-28": 631,
       "2026-12-29": 634,
-      "2026-12-30": 635
+      "2026-12-30": 635,
+      "2026-12-31": 636
     },
     "nickmccullum/algorithmic-trading-python": {
       "2026-11-11": 2915,
@@ -28130,7 +28595,8 @@
       "2026-12-27": 2937,
       "2026-12-28": 2938,
       "2026-12-29": 2938,
-      "2026-12-30": 2938
+      "2026-12-30": 2938,
+      "2026-12-31": 2937
     },
     "nieledran/Deribit_Grid_Bot": {
       "2026-10-21": 4,
@@ -28186,7 +28652,8 @@
       "2026-12-27": 5282,
       "2026-12-28": 5287,
       "2026-12-29": 5291,
-      "2026-12-30": 5294
+      "2026-12-30": 5294,
+      "2026-12-31": 5299
     },
     "nkjDSLcvanv/antigravity-codex-theme": {
       "2026-11-24": 508,
@@ -28223,7 +28690,8 @@
       "2026-12-27": 1126,
       "2026-12-28": 1128,
       "2026-12-29": 1130,
-      "2026-12-30": 1135
+      "2026-12-30": 1135,
+      "2026-12-31": 1136
     },
     "nktkas/hyperliquid": {
       "2026-11-11": 454,
@@ -28273,7 +28741,8 @@
       "2026-12-27": 460,
       "2026-12-28": 460,
       "2026-12-29": 460,
-      "2026-12-30": 460
+      "2026-12-30": 460,
+      "2026-12-31": 460
     },
     "nobodywho-ooo/nobodywho": {
       "2026-10-26": 1644,
@@ -28360,7 +28829,8 @@
       "2026-12-27": 622,
       "2026-12-28": 622,
       "2026-12-29": 622,
-      "2026-12-30": 622
+      "2026-12-30": 622,
+      "2026-12-31": 622
     },
     "noorxsingh/backtesting-engine": {
       "2026-09-16": 3,
@@ -28453,7 +28923,8 @@
       "2026-12-27": 649,
       "2026-12-28": 649,
       "2026-12-29": 649,
-      "2026-12-30": 649
+      "2026-12-30": 649,
+      "2026-12-31": 649
     },
     "nykooi1/vibe-wise": {
       "2026-10-06": 1930,
@@ -28534,7 +29005,8 @@
       "2026-12-27": 2169,
       "2026-12-28": 2172,
       "2026-12-29": 2175,
-      "2026-12-30": 2175
+      "2026-12-30": 2175,
+      "2026-12-31": 2177
     },
     "ohgeebtw/geezuz-qwen3.8-27b-dual-gpu": {
       "2026-10-21": 10,
@@ -28624,7 +29096,8 @@
       "2026-12-27": 570,
       "2026-12-28": 570,
       "2026-12-29": 570,
-      "2026-12-30": 570
+      "2026-12-30": 570,
+      "2026-12-31": 570
     },
     "open-net-worth-ai/open-net-worth": {
       "2026-11-15": 504,
@@ -28670,7 +29143,8 @@
       "2026-12-27": 1091,
       "2026-12-28": 1092,
       "2026-12-29": 1096,
-      "2026-12-30": 1093
+      "2026-12-30": 1093,
+      "2026-12-31": 1094
     },
     "openJiuwen-ai/agent-infer": {
       "2026-09-17": 22,
@@ -28759,7 +29233,8 @@
       "2026-12-27": 77009,
       "2026-12-28": 77088,
       "2026-12-29": 77135,
-      "2026-12-30": 77193
+      "2026-12-30": 77193,
+      "2026-12-31": 77255
     },
     "openlake-project/openlake": {
       "2026-10-26": 2637,
@@ -28939,7 +29414,8 @@
       "2026-12-27": 464,
       "2026-12-28": 464,
       "2026-12-29": 464,
-      "2026-12-30": 465
+      "2026-12-30": 465,
+      "2026-12-31": 465
     },
     "paulran/aioquant": {
       "2026-11-11": 501,
@@ -28989,7 +29465,8 @@
       "2026-12-27": 502,
       "2026-12-28": 502,
       "2026-12-29": 502,
-      "2026-12-30": 502
+      "2026-12-30": 502,
+      "2026-12-31": 502
     },
     "pavlenkovit/vibeling-tutor": {
       "2026-10-19": 10,
@@ -29076,7 +29553,8 @@
       "2026-12-27": 1498,
       "2026-12-28": 1499,
       "2026-12-29": 1499,
-      "2026-12-30": 1499
+      "2026-12-30": 1499,
+      "2026-12-31": 1499
     },
     "peizhengl/signaldesk": {
       "2026-10-14": 2,
@@ -29197,7 +29675,8 @@
       "2026-12-27": 618,
       "2026-12-28": 618,
       "2026-12-29": 618,
-      "2026-12-30": 618
+      "2026-12-30": 618,
+      "2026-12-31": 618
     },
     "phoenix-zhou/goshop": {
       "2026-11-11": 1089,
@@ -29247,7 +29726,8 @@
       "2026-12-27": 1095,
       "2026-12-28": 1095,
       "2026-12-29": 1095,
-      "2026-12-30": 1095
+      "2026-12-30": 1095,
+      "2026-12-31": 1095
     },
     "phuryn/product-engineering": {
       "2026-11-10": 422
@@ -29300,7 +29780,8 @@
       "2026-12-27": 613,
       "2026-12-28": 613,
       "2026-12-29": 613,
-      "2026-12-30": 613
+      "2026-12-30": 613,
+      "2026-12-31": 613
     },
     "pinoox/neuromesh": {
       "2026-08-31": 76,
@@ -29358,7 +29839,8 @@
       "2026-12-27": 433,
       "2026-12-28": 433,
       "2026-12-29": 433,
-      "2026-12-30": 433
+      "2026-12-30": 433,
+      "2026-12-31": 435
     },
     "pku-lemonade/TokenCake": {
       "2026-11-04": 15,
@@ -29430,7 +29912,8 @@
       "2026-12-27": 3075,
       "2026-12-28": 3083,
       "2026-12-29": 3086,
-      "2026-12-30": 3088
+      "2026-12-30": 3088,
+      "2026-12-31": 3091
     },
     "poisonxa16/pxa": {
       "2026-09-16": 42,
@@ -29501,7 +29984,8 @@
       "2026-12-27": 10327,
       "2026-12-28": 10338,
       "2026-12-29": 10349,
-      "2026-12-30": 10364
+      "2026-12-30": 10364,
+      "2026-12-31": 10381
     },
     "polytutor-ai/polymarket-black-scholes-hft-bot": {
       "2026-10-15": 20
@@ -29617,7 +30101,8 @@
       "2026-12-27": 212,
       "2026-12-28": 212,
       "2026-12-29": 213,
-      "2026-12-30": 213
+      "2026-12-30": 213,
+      "2026-12-31": 213
     },
     "pskoett/pmx-canvas": {
       "2026-10-27": 30,
@@ -29760,7 +30245,8 @@
       "2026-12-27": 1217,
       "2026-12-28": 1217,
       "2026-12-29": 1217,
-      "2026-12-30": 1217
+      "2026-12-30": 1217,
+      "2026-12-31": 1217
     },
     "quant-king299/EasyXT": {
       "2026-11-11": 756,
@@ -29810,7 +30296,8 @@
       "2026-12-27": 764,
       "2026-12-28": 764,
       "2026-12-29": 764,
-      "2026-12-30": 764
+      "2026-12-30": 764,
+      "2026-12-31": 764
     },
     "quant-science/sunday-quant-scientist": {
       "2026-11-11": 1883,
@@ -29860,7 +30347,8 @@
       "2026-12-27": 1891,
       "2026-12-28": 1891,
       "2026-12-29": 1891,
-      "2026-12-30": 1891
+      "2026-12-30": 1891,
+      "2026-12-31": 1891
     },
     "quant-sentiment-ai/claude-equity-research": {
       "2026-10-27": 746,
@@ -29923,7 +30411,8 @@
       "2026-12-27": 783,
       "2026-12-28": 783,
       "2026-12-29": 784,
-      "2026-12-30": 784
+      "2026-12-30": 784,
+      "2026-12-31": 784
     },
     "quantopian/alphalens": {
       "2026-11-11": 4510,
@@ -29973,7 +30462,8 @@
       "2026-12-27": 4551,
       "2026-12-28": 4553,
       "2026-12-29": 4553,
-      "2026-12-30": 4552
+      "2026-12-30": 4552,
+      "2026-12-31": 4554
     },
     "quantopian/zipline": {
       "2026-11-11": 20230,
@@ -30023,7 +30513,8 @@
       "2026-12-27": 20346,
       "2026-12-28": 20346,
       "2026-12-29": 20348,
-      "2026-12-30": 20349
+      "2026-12-30": 20349,
+      "2026-12-31": 20352
     },
     "quarkfin/qf-lib": {
       "2026-08-31": 957,
@@ -30085,7 +30576,8 @@
       "2026-12-27": 979,
       "2026-12-28": 979,
       "2026-12-29": 979,
-      "2026-12-30": 979
+      "2026-12-30": 979,
+      "2026-12-31": 979
     },
     "questflowai/investorskills": {
       "2026-11-11": 1922,
@@ -30135,7 +30627,8 @@
       "2026-12-27": 1886,
       "2026-12-28": 1886,
       "2026-12-29": 1886,
-      "2026-12-30": 1887
+      "2026-12-30": 1887,
+      "2026-12-31": 1888
     },
     "quiknode-labs/hyperliquid-sdk": {
       "2026-11-11": 291,
@@ -30191,7 +30684,8 @@
       "2026-12-27": 2144,
       "2026-12-28": 2145,
       "2026-12-29": 2148,
-      "2026-12-30": 2148
+      "2026-12-30": 2148,
+      "2026-12-31": 2150
     },
     "qybaihe/mu": {
       "2026-09-27": 237,
@@ -30274,7 +30768,8 @@
       "2026-12-27": 2268,
       "2026-12-28": 2268,
       "2026-12-29": 2268,
-      "2026-12-30": 2268
+      "2026-12-30": 2268,
+      "2026-12-31": 2268
     },
     "raullenchai/Rapid-MLX": {
       "2026-09-11": 3725,
@@ -30488,7 +30983,8 @@
       "2026-12-27": 6958,
       "2026-12-28": 6959,
       "2026-12-29": 6963,
-      "2026-12-30": 6962
+      "2026-12-30": 6962,
+      "2026-12-31": 6962
     },
     "richardrx/autonomous-engineering": {
       "2026-11-01": 8,
@@ -30551,7 +31047,8 @@
       "2026-12-27": 372,
       "2026-12-28": 373,
       "2026-12-29": 373,
-      "2026-12-30": 374
+      "2026-12-30": 374,
+      "2026-12-31": 374
     },
     "richlearntodo-debug/vibe-flow": {
       "2026-08-31": 40,
@@ -30629,7 +31126,8 @@
       "2026-12-27": 240,
       "2026-12-28": 240,
       "2026-12-29": 240,
-      "2026-12-30": 241
+      "2026-12-30": 241,
+      "2026-12-31": 241
     },
     "robaho/go-trader": {
       "2026-11-11": 523,
@@ -30679,7 +31177,8 @@
       "2026-12-27": 520,
       "2026-12-28": 520,
       "2026-12-29": 520,
-      "2026-12-30": 520
+      "2026-12-30": 520,
+      "2026-12-31": 520
     },
     "robert0777/Automate-Financial-Data-Extraction-from-Banxico-into-Google-Sheets": {
       "2026-11-02": 9
@@ -30732,7 +31231,8 @@
       "2026-12-27": 785,
       "2026-12-28": 785,
       "2026-12-29": 785,
-      "2026-12-30": 785
+      "2026-12-30": 785,
+      "2026-12-31": 785
     },
     "rodrigo-brito/ninjabot": {
       "2026-11-11": 1634,
@@ -30782,7 +31282,8 @@
       "2026-12-27": 1642,
       "2026-12-28": 1642,
       "2026-12-29": 1642,
-      "2026-12-30": 1643
+      "2026-12-30": 1643,
+      "2026-12-31": 1643
     },
     "rokbenko/quackd": {
       "2026-08-31": 74,
@@ -30845,7 +31346,8 @@
       "2026-12-27": 617,
       "2026-12-28": 617,
       "2026-12-29": 617,
-      "2026-12-30": 617
+      "2026-12-30": 617,
+      "2026-12-31": 617
     },
     "rootSunc/CNEquity": {
       "2026-10-27": 876,
@@ -30908,7 +31410,8 @@
       "2026-12-27": 1257,
       "2026-12-28": 1267,
       "2026-12-29": 1275,
-      "2026-12-30": 1281
+      "2026-12-30": 1281,
+      "2026-12-31": 1288
     },
     "rosemarycox5334-debug/AlphaMaster": {
       "2026-11-11": 716,
@@ -31027,7 +31530,8 @@
       "2026-12-27": 253,
       "2026-12-28": 254,
       "2026-12-29": 254,
-      "2026-12-30": 254
+      "2026-12-30": 254,
+      "2026-12-31": 254
     },
     "ruc-datalab/EvoOntology": {
       "2026-09-19": 165,
@@ -31117,7 +31621,8 @@
       "2026-12-27": 916,
       "2026-12-28": 916,
       "2026-12-29": 916,
-      "2026-12-30": 916
+      "2026-12-30": 916,
+      "2026-12-31": 916
     },
     "ruthwik511/zelta-btc-strategy": {
       "2026-10-24": 2,
@@ -31174,7 +31679,8 @@
       "2026-12-27": 542,
       "2026-12-28": 543,
       "2026-12-29": 543,
-      "2026-12-30": 543
+      "2026-12-30": 543,
+      "2026-12-31": 543
     },
     "sahibzada-allahyar/Formal-Verification-RSI": {
       "2026-10-22": 2850,
@@ -31284,7 +31790,8 @@
       "2026-12-27": 1738,
       "2026-12-28": 1739,
       "2026-12-29": 1744,
-      "2026-12-30": 1748
+      "2026-12-30": 1748,
+      "2026-12-31": 1752
     },
     "san-digital/tokspur": {
       "2026-11-10": 8
@@ -31347,7 +31854,8 @@
       "2026-12-27": 1088,
       "2026-12-28": 1088,
       "2026-12-29": 1088,
-      "2026-12-30": 1088
+      "2026-12-30": 1088,
+      "2026-12-31": 1088
     },
     "sardi-dev/wirehouse": {
       "2026-10-29": 8,
@@ -31403,7 +31911,8 @@
       "2026-12-27": 658,
       "2026-12-28": 657,
       "2026-12-29": 659,
-      "2026-12-30": 659
+      "2026-12-30": 659,
+      "2026-12-31": 663
     },
     "sarpstar/cinecode": {
       "2026-11-07": 497,
@@ -31477,7 +31986,8 @@
       "2026-12-27": 906,
       "2026-12-28": 906,
       "2026-12-29": 906,
-      "2026-12-30": 906
+      "2026-12-30": 906,
+      "2026-12-31": 906
     },
     "sdi2200262/agentic-project-management": {
       "2026-10-26": 2443,
@@ -31543,7 +32053,8 @@
       "2026-12-27": 566,
       "2026-12-28": 566,
       "2026-12-29": 566,
-      "2026-12-30": 566
+      "2026-12-30": 566,
+      "2026-12-31": 566
     },
     "seanyourhighness/vllm-sm12x-nvfp4-dflash2": {
       "2026-08-31": 26,
@@ -31608,7 +32119,8 @@
       "2026-12-27": 1376,
       "2026-12-28": 1376,
       "2026-12-29": 1376,
-      "2026-12-30": 1376
+      "2026-12-30": 1376,
+      "2026-12-31": 1376
     },
     "sensorsdata/sa-sdk-ios": {
       "2026-11-11": 703,
@@ -31658,7 +32170,8 @@
       "2026-12-27": 703,
       "2026-12-28": 703,
       "2026-12-29": 703,
-      "2026-12-30": 703
+      "2026-12-30": 703,
+      "2026-12-31": 703
     },
     "sensorsdata/sa-sdk-javascript": {
       "2026-11-11": 958,
@@ -31708,7 +32221,8 @@
       "2026-12-27": 956,
       "2026-12-28": 956,
       "2026-12-29": 956,
-      "2026-12-30": 956
+      "2026-12-30": 956,
+      "2026-12-31": 956
     },
     "seoan1024/Korean-llm-v4": {
       "2026-09-12": 8,
@@ -31840,7 +32354,8 @@
       "2026-12-27": 4453,
       "2026-12-28": 4455,
       "2026-12-29": 4458,
-      "2026-12-30": 4460
+      "2026-12-30": 4460,
+      "2026-12-31": 4463
     },
     "shawnshekari/strixite": {
       "2026-10-06": 8,
@@ -31917,7 +32432,8 @@
       "2026-12-27": 4966,
       "2026-12-28": 4967,
       "2026-12-29": 4967,
-      "2026-12-30": 4967
+      "2026-12-30": 4967,
+      "2026-12-31": 4967
     },
     "shidenggui/easyquant": {
       "2026-11-11": 3689,
@@ -31967,7 +32483,8 @@
       "2026-12-27": 3715,
       "2026-12-28": 3715,
       "2026-12-29": 3716,
-      "2026-12-30": 3715
+      "2026-12-30": 3715,
+      "2026-12-31": 3716
     },
     "shidenggui/easytrader": {
       "2026-11-11": 10277,
@@ -32017,7 +32534,8 @@
       "2026-12-27": 10296,
       "2026-12-28": 10294,
       "2026-12-29": 10296,
-      "2026-12-30": 10296
+      "2026-12-30": 10296,
+      "2026-12-31": 10299
     },
     "shinnytech/tqsdk-python": {
       "2026-11-11": 5132,
@@ -32067,7 +32585,8 @@
       "2026-12-27": 5210,
       "2026-12-28": 5211,
       "2026-12-29": 5213,
-      "2026-12-30": 5215
+      "2026-12-30": 5215,
+      "2026-12-31": 5218
     },
     "shinshin86/mesh-avatar-studio": {
       "2026-10-05": 173,
@@ -32171,7 +32690,8 @@
       "2026-12-27": 50709,
       "2026-12-28": 50733,
       "2026-12-29": 50760,
-      "2026-12-30": 50782
+      "2026-12-30": 50782,
+      "2026-12-31": 50822
     },
     "shner-elmo/TradingView-Screener": {
       "2026-11-11": 1355,
@@ -32292,7 +32812,8 @@
       "2026-12-27": 9381,
       "2026-12-28": 9396,
       "2026-12-29": 9409,
-      "2026-12-30": 9431
+      "2026-12-30": 9431,
+      "2026-12-31": 9451
     },
     "sidmanale643/helios": {
       "2026-09-01": 6,
@@ -32353,7 +32874,8 @@
       "2026-12-27": 4273,
       "2026-12-28": 4278,
       "2026-12-29": 4285,
-      "2026-12-30": 4286
+      "2026-12-30": 4286,
+      "2026-12-31": 4292
     },
     "simonlin1212/Vibe-Research": {
       "2026-11-07": 3517,
@@ -32407,7 +32929,8 @@
       "2026-12-27": 4372,
       "2026-12-28": 4380,
       "2026-12-29": 4395,
-      "2026-12-30": 4401
+      "2026-12-30": 4401,
+      "2026-12-31": 4404
     },
     "simonlin1212/a-stock-data": {
       "2026-10-27": 11161,
@@ -32470,7 +32993,8 @@
       "2026-12-27": 12810,
       "2026-12-28": 12841,
       "2026-12-29": 12870,
-      "2026-12-30": 12893
+      "2026-12-30": 12893,
+      "2026-12-31": 12901
     },
     "simonlin1212/global-stock-data": {
       "2026-11-11": 1867,
@@ -32520,7 +33044,8 @@
       "2026-12-27": 2126,
       "2026-12-28": 2135,
       "2026-12-29": 2137,
-      "2026-12-30": 2138
+      "2026-12-30": 2138,
+      "2026-12-31": 2140
     },
     "simonlin1212/investment-news": {
       "2026-11-13": 500,
@@ -32568,7 +33093,8 @@
       "2026-12-27": 524,
       "2026-12-28": 524,
       "2026-12-29": 524,
-      "2026-12-30": 524
+      "2026-12-30": 524,
+      "2026-12-31": 524
     },
     "simonlin1212/vibe-astock": {
       "2026-11-11": 1003,
@@ -32618,7 +33144,8 @@
       "2026-12-27": 1313,
       "2026-12-28": 1317,
       "2026-12-29": 1322,
-      "2026-12-30": 1323
+      "2026-12-30": 1323,
+      "2026-12-31": 1325
     },
     "simranjeet97/AI_Engineer_Roadmap_2027": {
       "2026-11-10": 5
@@ -32671,7 +33198,8 @@
       "2026-12-27": 1250,
       "2026-12-28": 1250,
       "2026-12-29": 1252,
-      "2026-12-30": 1251
+      "2026-12-30": 1251,
+      "2026-12-31": 1251
     },
     "sjbsjb233/ZJ_Quant_03": {
       "2026-10-24": 34,
@@ -32744,7 +33272,8 @@
       "2026-12-27": 320,
       "2026-12-28": 320,
       "2026-12-29": 320,
-      "2026-12-30": 320
+      "2026-12-30": 320,
+      "2026-12-31": 320
     },
     "skiyee/unibest": {
       "2026-12-07": 2337,
@@ -32769,7 +33298,8 @@
       "2026-12-27": 2349,
       "2026-12-28": 2348,
       "2026-12-29": 2349,
-      "2026-12-30": 2351
+      "2026-12-30": 2351,
+      "2026-12-31": 2351
     },
     "skyf0xx/hedgehog-core-copywriting-prose-engineering": {
       "2026-09-06": 6,
@@ -32829,7 +33359,8 @@
       "2026-12-27": 4881,
       "2026-12-28": 4880,
       "2026-12-29": 4880,
-      "2026-12-30": 4880
+      "2026-12-30": 4880,
+      "2026-12-31": 4880
     },
     "skyzh/tiny-llm": {
       "2026-10-26": 4789,
@@ -32895,7 +33426,8 @@
       "2026-12-27": 9601,
       "2026-12-28": 9630,
       "2026-12-29": 9652,
-      "2026-12-30": 9678
+      "2026-12-30": 9678,
+      "2026-12-31": 9693
     },
     "sno-ai/sno-station": {
       "2026-09-26": 232,
@@ -32954,7 +33486,8 @@
       "2026-12-27": 794,
       "2026-12-28": 796,
       "2026-12-29": 797,
-      "2026-12-30": 797
+      "2026-12-30": 797,
+      "2026-12-31": 799
     },
     "sodiumsun/agenttrail": {
       "2026-08-31": 564,
@@ -33060,7 +33593,8 @@
       "2026-12-27": 282,
       "2026-12-28": 282,
       "2026-12-29": 282,
-      "2026-12-30": 282
+      "2026-12-30": 282,
+      "2026-12-31": 282
     },
     "soumatheusgomes/vibe-coding-toolkit": {
       "2026-11-07": 2298,
@@ -33227,7 +33761,8 @@
       "2026-12-27": 22744,
       "2026-12-28": 22777,
       "2026-12-29": 22793,
-      "2026-12-30": 22821
+      "2026-12-30": 22821,
+      "2026-12-31": 22846
     },
     "stlavcd/qanat": {
       "2026-12-18": 343,
@@ -33304,7 +33839,8 @@
       "2026-12-27": 373,
       "2026-12-28": 373,
       "2026-12-29": 374,
-      "2026-12-30": 374
+      "2026-12-30": 374,
+      "2026-12-31": 374
     },
     "surajrimal07/NepseAPI-Unofficial": {
       "2026-10-27": 64,
@@ -33377,7 +33913,8 @@
       "2026-12-27": 852,
       "2026-12-28": 852,
       "2026-12-29": 852,
-      "2026-12-30": 852
+      "2026-12-30": 852,
+      "2026-12-31": 852
     },
     "swcstudiospace/PumpGrok": {
       "2026-09-01": 2,
@@ -33523,7 +34060,8 @@
       "2026-12-27": 784,
       "2026-12-28": 784,
       "2026-12-29": 784,
-      "2026-12-30": 784
+      "2026-12-30": 784,
+      "2026-12-31": 784
     },
     "tastytrade/tastytrade-mcp": {
       "2026-10-27": 34,
@@ -33620,7 +34158,8 @@
       "2026-12-27": 358,
       "2026-12-28": 358,
       "2026-12-29": 358,
-      "2026-12-30": 358
+      "2026-12-30": 358,
+      "2026-12-31": 358
     },
     "tensortrade-org/tensortrade": {
       "2026-11-11": 7269,
@@ -33670,7 +34209,8 @@
       "2026-12-27": 7378,
       "2026-12-28": 7380,
       "2026-12-29": 7380,
-      "2026-12-30": 7378
+      "2026-12-30": 7378,
+      "2026-12-31": 7378
     },
     "tetriz-ai/session-intelligence": {
       "2026-10-14": 17,
@@ -33738,7 +34278,8 @@
       "2026-12-27": 763,
       "2026-12-28": 764,
       "2026-12-29": 765,
-      "2026-12-30": 769
+      "2026-12-30": 769,
+      "2026-12-31": 769
     },
     "theOGognf/finagg": {
       "2026-11-11": 552,
@@ -33788,7 +34329,8 @@
       "2026-12-27": 553,
       "2026-12-28": 553,
       "2026-12-29": 553,
-      "2026-12-30": 553
+      "2026-12-30": 553,
+      "2026-12-31": 553
     },
     "thedotmack/claude-mem": {
       "2026-08-31": 92714,
@@ -33868,7 +34410,8 @@
       "2026-12-27": 1428,
       "2026-12-28": 1428,
       "2026-12-29": 1429,
-      "2026-12-30": 1429
+      "2026-12-30": 1429,
+      "2026-12-31": 1429
     },
     "thinkgem/jeesite5": {
       "2026-11-11": 1804,
@@ -33918,7 +34461,8 @@
       "2026-12-27": 1802,
       "2026-12-28": 1802,
       "2026-12-29": 1801,
-      "2026-12-30": 1801
+      "2026-12-30": 1801,
+      "2026-12-31": 1801
     },
     "thrasher-corp/gocryptotrader": {
       "2026-11-11": 3468,
@@ -33968,7 +34512,8 @@
       "2026-12-27": 3470,
       "2026-12-28": 3470,
       "2026-12-29": 3471,
-      "2026-12-30": 3471
+      "2026-12-30": 3471,
+      "2026-12-31": 3471
     },
     "thusinh1969/vibe_rescue": {
       "2026-10-27": 14,
@@ -34054,7 +34599,8 @@
       "2026-12-27": 658,
       "2026-12-28": 658,
       "2026-12-29": 659,
-      "2026-12-30": 659
+      "2026-12-30": 659,
+      "2026-12-31": 659
     },
     "tigerless-labs/agent-memory": {
       "2026-09-09": 618,
@@ -34116,7 +34662,8 @@
       "2026-12-27": 8509,
       "2026-12-28": 8510,
       "2026-12-29": 8512,
-      "2026-12-30": 8515
+      "2026-12-30": 8515,
+      "2026-12-31": 8517
     },
     "titechprabhasolutions/Brahma-Ai-Evo": {
       "2026-10-02": 9,
@@ -34178,7 +34725,8 @@
       "2026-12-27": 1960,
       "2026-12-28": 1960,
       "2026-12-29": 1960,
-      "2026-12-30": 1965
+      "2026-12-30": 1965,
+      "2026-12-31": 1970
     },
     "tlzmw001/naiyue-test-agent": {
       "2026-10-10": 10,
@@ -34307,7 +34855,8 @@
       "2026-12-27": 11298,
       "2026-12-28": 11333,
       "2026-12-29": 11378,
-      "2026-12-30": 11439
+      "2026-12-30": 11439,
+      "2026-12-31": 11490
     },
     "tradingeconomics/tradingeconomics-js": {
       "2026-09-02": 27,
@@ -34395,7 +34944,8 @@
       "2026-12-27": 387,
       "2026-12-28": 387,
       "2026-12-29": 387,
-      "2026-12-30": 387
+      "2026-12-30": 387,
+      "2026-12-31": 387
     },
     "tradoor-terminal/tradoor": {
       "2026-11-18": 216,
@@ -34438,7 +34988,8 @@
       "2026-12-27": 628,
       "2026-12-28": 633,
       "2026-12-29": 636,
-      "2026-12-30": 639
+      "2026-12-30": 639,
+      "2026-12-31": 640
     },
     "transkatgirl/vibeclaude": {
       "2026-10-08": 36,
@@ -34569,7 +35120,8 @@
       "2026-12-27": 2310,
       "2026-12-28": 2310,
       "2026-12-29": 2310,
-      "2026-12-30": 2310
+      "2026-12-30": 2310,
+      "2026-12-31": 2310
     },
     "tw93/Waza": {
       "2026-10-26": 7358,
@@ -34635,7 +35187,8 @@
       "2026-12-27": 804,
       "2026-12-28": 805,
       "2026-12-29": 805,
-      "2026-12-30": 807
+      "2026-12-30": 807,
+      "2026-12-31": 807
     },
     "twinnydotdev/twinny": {
       "2026-09-26": 3651,
@@ -34766,7 +35319,8 @@
       "2026-12-27": 868,
       "2026-12-28": 868,
       "2026-12-29": 868,
-      "2026-12-30": 867
+      "2026-12-30": 867,
+      "2026-12-31": 867
     },
     "unitshaperextol/Legion-os": {
       "2026-10-31": 75,
@@ -34970,7 +35524,8 @@
       "2026-12-27": 2046,
       "2026-12-28": 2046,
       "2026-12-29": 2045,
-      "2026-12-30": 2045
+      "2026-12-30": 2045,
+      "2026-12-31": 2045
     },
     "virattt/dexter": {
       "2026-11-11": 27816,
@@ -35020,7 +35575,8 @@
       "2026-12-27": 28120,
       "2026-12-28": 28120,
       "2026-12-29": 28121,
-      "2026-12-30": 28120
+      "2026-12-30": 28120,
+      "2026-12-31": 28119
     },
     "virattt/financial-agent-ui": {
       "2026-11-11": 795,
@@ -35070,7 +35626,8 @@
       "2026-12-27": 797,
       "2026-12-28": 797,
       "2026-12-29": 797,
-      "2026-12-30": 797
+      "2026-12-30": 797,
+      "2026-12-31": 797
     },
     "vivian-labs/1point3acres-toolkit": {
       "2026-09-25": 10,
@@ -35197,7 +35754,8 @@
       "2026-12-27": 6757,
       "2026-12-28": 6760,
       "2026-12-29": 6764,
-      "2026-12-30": 6767
+      "2026-12-30": 6767,
+      "2026-12-31": 6771
     },
     "wangchenxi99/nova-trade-ai": {
       "2026-08-31": 12,
@@ -35257,7 +35815,8 @@
       "2026-12-27": 643,
       "2026-12-28": 643,
       "2026-12-29": 643,
-      "2026-12-30": 643
+      "2026-12-30": 643,
+      "2026-12-31": 643
     },
     "warp-id/solana-trading-bot": {
       "2026-11-11": 2346,
@@ -35307,7 +35866,8 @@
       "2026-12-27": 2356,
       "2026-12-28": 2356,
       "2026-12-29": 2357,
-      "2026-12-30": 2356
+      "2026-12-30": 2356,
+      "2026-12-31": 2357
     },
     "wayn111/newbee-mall-pro": {
       "2026-11-11": 512,
@@ -35357,7 +35917,8 @@
       "2026-12-27": 513,
       "2026-12-28": 513,
       "2026-12-29": 513,
-      "2026-12-30": 513
+      "2026-12-30": 513,
+      "2026-12-31": 513
     },
     "wbh604/UZI-Skill": {
       "2026-11-11": 7584,
@@ -35407,7 +35968,8 @@
       "2026-12-27": 7879,
       "2026-12-28": 7886,
       "2026-12-29": 7888,
-      "2026-12-30": 7890
+      "2026-12-30": 7890,
+      "2026-12-31": 7910
     },
     "webull-inc/webull-openapi-python-sdk": {
       "2026-10-27": 72,
@@ -35468,7 +36030,8 @@
       "2026-12-27": 13264,
       "2026-12-28": 13266,
       "2026-12-29": 13268,
-      "2026-12-30": 13273
+      "2026-12-30": 13273,
+      "2026-12-31": 13272
     },
     "weijt606/crypto-trident": {
       "2026-11-01": 2,
@@ -35532,7 +36095,8 @@
       "2026-12-27": 3025,
       "2026-12-28": 3025,
       "2026-12-29": 3025,
-      "2026-12-30": 3025
+      "2026-12-30": 3025,
+      "2026-12-31": 3024
     },
     "whaleyxbt/claude-motion": {
       "2026-10-11": 292
@@ -35585,7 +36149,8 @@
       "2026-12-27": 1153,
       "2026-12-28": 1153,
       "2026-12-29": 1153,
-      "2026-12-30": 1153
+      "2026-12-30": 1153,
+      "2026-12-31": 1155
     },
     "whittlem/pycryptobot": {
       "2026-11-11": 2061,
@@ -35635,7 +36200,8 @@
       "2026-12-27": 2065,
       "2026-12-28": 2066,
       "2026-12-29": 2066,
-      "2026-12-30": 2066
+      "2026-12-30": 2066,
+      "2026-12-31": 2066
     },
     "whyefkan/eLuajs": {
       "2026-11-07": 5,
@@ -35741,7 +36307,8 @@
       "2026-12-27": 245,
       "2026-12-28": 245,
       "2026-12-29": 245,
-      "2026-12-30": 245
+      "2026-12-30": 245,
+      "2026-12-31": 246
     },
     "wingsmith-dev/wingsmith": {
       "2026-10-29": 5,
@@ -35804,7 +36371,8 @@
       "2026-12-27": 818,
       "2026-12-28": 818,
       "2026-12-29": 818,
-      "2026-12-30": 818
+      "2026-12-30": 818,
+      "2026-12-31": 818
     },
     "wnstnb/foliome": {
       "2026-10-05": 7,
@@ -35879,7 +36447,8 @@
       "2026-12-27": 2763,
       "2026-12-28": 2763,
       "2026-12-29": 2761,
-      "2026-12-30": 2759
+      "2026-12-30": 2759,
+      "2026-12-31": 2759
     },
     "wshobson/maverick-mcp": {
       "2026-10-27": 711,
@@ -35942,7 +36511,8 @@
       "2026-12-27": 746,
       "2026-12-28": 746,
       "2026-12-29": 746,
-      "2026-12-30": 746
+      "2026-12-30": 746,
+      "2026-12-31": 746
     },
     "x1xhlol/system-prompts-and-models-of-ai-tools": {
       "2026-10-14": 144011,
@@ -36044,7 +36614,8 @@
       "2026-12-27": 14871,
       "2026-12-28": 14870,
       "2026-12-29": 14868,
-      "2026-12-30": 14866
+      "2026-12-30": 14866,
+      "2026-12-31": 14868
     },
     "xhluca/session-migrate": {
       "2026-08-31": 74
@@ -36100,7 +36671,8 @@
       "2026-12-27": 2913,
       "2026-12-28": 2913,
       "2026-12-29": 2913,
-      "2026-12-30": 2913
+      "2026-12-30": 2913,
+      "2026-12-31": 2913
     },
     "xiaomoBoy/pi-bluebook": {
       "2026-09-16": 226,
@@ -36159,7 +36731,8 @@
       "2026-12-27": 972,
       "2026-12-28": 973,
       "2026-12-29": 973,
-      "2026-12-30": 973
+      "2026-12-30": 973,
+      "2026-12-31": 973
     },
     "xinbetween/flowlight": {
       "2026-10-06": 6
@@ -36222,7 +36795,8 @@
       "2026-12-27": 924,
       "2026-12-28": 926,
       "2026-12-29": 927,
-      "2026-12-30": 928
+      "2026-12-30": 928,
+      "2026-12-31": 928
     },
     "xingwudao/xquant-learning": {
       "2026-11-11": 445,
@@ -36272,7 +36846,8 @@
       "2026-12-27": 462,
       "2026-12-28": 462,
       "2026-12-29": 464,
-      "2026-12-30": 464
+      "2026-12-30": 464,
+      "2026-12-31": 464
     },
     "xlabsg/prompTrading": {
       "2026-09-10": 2,
@@ -36365,7 +36940,8 @@
       "2026-12-27": 2507,
       "2026-12-28": 2507,
       "2026-12-29": 2507,
-      "2026-12-30": 2506
+      "2026-12-30": 2506,
+      "2026-12-31": 2506
     },
     "xuchonglang/investing-for-beginners": {
       "2026-11-11": 4452,
@@ -36415,7 +36991,8 @@
       "2026-12-27": 6007,
       "2026-12-28": 6011,
       "2026-12-29": 6016,
-      "2026-12-30": 6021
+      "2026-12-30": 6021,
+      "2026-12-31": 6027
     },
     "xxDoman/strata-gfx906": {
       "2026-10-09": 5,
@@ -36486,7 +37063,8 @@
       "2026-12-27": 608,
       "2026-12-28": 608,
       "2026-12-29": 608,
-      "2026-12-30": 608
+      "2026-12-30": 608,
+      "2026-12-31": 608
     },
     "xxjwxc/shares": {
       "2026-11-11": 674,
@@ -36536,7 +37114,8 @@
       "2026-12-27": 672,
       "2026-12-28": 673,
       "2026-12-29": 673,
-      "2026-12-30": 672
+      "2026-12-30": 672,
+      "2026-12-31": 672
     },
     "xxnuo/dns-benchmark": {
       "2026-11-11": 750,
@@ -36586,7 +37165,8 @@
       "2026-12-27": 749,
       "2026-12-28": 749,
       "2026-12-29": 748,
-      "2026-12-30": 748
+      "2026-12-30": 748,
+      "2026-12-31": 748
     },
     "xzf-thu/VoiceMem": {
       "2026-08-31": 416
@@ -36639,7 +37219,8 @@
       "2026-12-27": 727,
       "2026-12-28": 727,
       "2026-12-29": 727,
-      "2026-12-30": 727
+      "2026-12-30": 727,
+      "2026-12-31": 727
     },
     "yadavshivkumar/amazon-stock-analysis-excel-dashboard": {
       "2026-10-24": 2,
@@ -36707,7 +37288,8 @@
       "2026-12-27": 763,
       "2026-12-28": 763,
       "2026-12-29": 763,
-      "2026-12-30": 766
+      "2026-12-30": 766,
+      "2026-12-31": 766
     },
     "yanght27/GPU-Perf-Playground": {
       "2026-08-31": 104
@@ -36807,7 +37389,8 @@
       "2026-12-27": 2763,
       "2026-12-28": 2763,
       "2026-12-29": 2764,
-      "2026-12-30": 2764
+      "2026-12-30": 2764,
+      "2026-12-31": 2764
     },
     "yassinelsharkawy/Comparative-Analysis-of-Particle-Swarm-Optimization-Variants-for-Clustering": {
       "2026-10-20": 2,
@@ -36869,7 +37452,8 @@
       "2026-12-27": 497,
       "2026-12-28": 497,
       "2026-12-29": 497,
-      "2026-12-30": 497
+      "2026-12-30": 497,
+      "2026-12-31": 497
     },
     "yennanliu/InvestSkill": {
       "2026-10-27": 261,
@@ -36929,7 +37513,11 @@
       "2026-12-27": 307,
       "2026-12-28": 309,
       "2026-12-29": 310,
-      "2026-12-30": 310
+      "2026-12-30": 310,
+      "2026-12-31": 310
+    },
+    "yeonholee50/ampyfin": {
+      "2026-12-31": 429
     },
     "yetone/cumora": {
       "2026-08-31": 3339
@@ -37007,7 +37595,8 @@
       "2026-12-27": 1147,
       "2026-12-28": 1147,
       "2026-12-29": 1148,
-      "2026-12-30": 1149
+      "2026-12-30": 1149,
+      "2026-12-31": 1150
     },
     "yjid/kensaku": {
       "2026-11-04": 740,
@@ -37077,7 +37666,8 @@
       "2026-12-27": 931,
       "2026-12-28": 932,
       "2026-12-29": 932,
-      "2026-12-30": 933
+      "2026-12-30": 933,
+      "2026-12-31": 934
     },
     "yukayuchen-star/stock_analyse": {
       "2026-10-14": 7,
@@ -37139,7 +37729,8 @@
       "2026-12-27": 361,
       "2026-12-28": 361,
       "2026-12-29": 361,
-      "2026-12-30": 361
+      "2026-12-30": 361,
+      "2026-12-31": 361
     },
     "yutiansut/QUANTAXIS": {
       "2026-11-11": 11359,
@@ -37189,7 +37780,8 @@
       "2026-12-27": 11459,
       "2026-12-28": 11459,
       "2026-12-29": 11463,
-      "2026-12-30": 11464
+      "2026-12-30": 11464,
+      "2026-12-31": 11462
     },
     "ywEdAi/teachable-code": {
       "2026-11-05": 10,
@@ -37256,7 +37848,8 @@
       "2026-12-27": 648,
       "2026-12-28": 648,
       "2026-12-29": 648,
-      "2026-12-30": 647
+      "2026-12-30": 647,
+      "2026-12-31": 647
     },
     "zadescoxp/order-flow-screener": {
       "2026-10-27": 33,
@@ -37305,7 +37898,8 @@
       "2026-12-27": 387,
       "2026-12-28": 389,
       "2026-12-29": 389,
-      "2026-12-30": 391
+      "2026-12-30": 391,
+      "2026-12-31": 392
     },
     "zai-org/GLM-5": {
       "2026-10-15": 7329,
@@ -37366,7 +37960,8 @@
       "2026-12-27": 525,
       "2026-12-28": 525,
       "2026-12-29": 525,
-      "2026-12-30": 525
+      "2026-12-30": 525,
+      "2026-12-31": 525
     },
     "zandy700/supply-chain-shock-map": {
       "2026-11-14": 379,
@@ -37434,7 +38029,8 @@
       "2026-12-27": 470,
       "2026-12-28": 470,
       "2026-12-29": 470,
-      "2026-12-30": 470
+      "2026-12-30": 470,
+      "2026-12-31": 470
     },
     "zeroFhacker/vibeguard": {
       "2026-08-31": 7,
@@ -37498,7 +38094,8 @@
       "2026-12-27": 1449,
       "2026-12-28": 1463,
       "2026-12-29": 1472,
-      "2026-12-30": 1484
+      "2026-12-30": 1484,
+      "2026-12-31": 1487
     },
     "zhangshuibai/molten": {
       "2026-10-26": 12,
@@ -37562,7 +38159,8 @@
       "2026-12-27": 2092,
       "2026-12-28": 2095,
       "2026-12-29": 2096,
-      "2026-12-30": 2098
+      "2026-12-30": 2098,
+      "2026-12-31": 2104
     },
     "zhengzihaoPKU/KERV": {
       "2026-08-31": 114,
@@ -37617,7 +38215,8 @@
       "2026-12-27": 406,
       "2026-12-28": 408,
       "2026-12-29": 409,
-      "2026-12-30": 411
+      "2026-12-30": 411,
+      "2026-12-31": 415
     },
     "zickrian/isle": {
       "2026-10-25": 5,
@@ -37688,7 +38287,8 @@
       "2026-12-27": 678,
       "2026-12-28": 678,
       "2026-12-29": 678,
-      "2026-12-30": 678
+      "2026-12-30": 678,
+      "2026-12-31": 678
     },
     "zju3dv/PhysStudio": {
       "2026-11-04": 27,
@@ -37759,7 +38359,8 @@
       "2026-12-27": 680,
       "2026-12-28": 680,
       "2026-12-29": 680,
-      "2026-12-30": 680
+      "2026-12-30": 680,
+      "2026-12-31": 680
     },
     "ztx888/HaloWebUI": {
       "2026-11-11": 1157,
@@ -37809,7 +38410,8 @@
       "2026-12-27": 1134,
       "2026-12-28": 1133,
       "2026-12-29": 1133,
-      "2026-12-30": 1133
+      "2026-12-30": 1133,
+      "2026-12-31": 1133
     },
     "zvtvz/zvt": {
       "2026-11-11": 4335,
@@ -37859,7 +38461,8 @@
       "2026-12-27": 4361,
       "2026-12-28": 4384,
       "2026-12-29": 4387,
-      "2026-12-30": 4387
+      "2026-12-30": 4387,
+      "2026-12-31": 4386
     },
     "zwldarren/akshare-one": {
       "2026-10-27": 75,
@@ -37934,7 +38537,8 @@
       "2026-12-27": 514,
       "2026-12-28": 527,
       "2026-12-29": 537,
-      "2026-12-30": 544
+      "2026-12-30": 544,
+      "2026-12-31": 550
     },
     "zzn199216/Introduction-to-quantitative-trading": {
       "2026-11-11": 314,
@@ -37952,7 +38556,8 @@
       "2026-12-27": 501,
       "2026-12-28": 503,
       "2026-12-29": 503,
-      "2026-12-30": 505
+      "2026-12-30": 505,
+      "2026-12-31": 506
     }
   },
   "repositories": {
@@ -41353,6 +41958,35 @@
       "url": "https://github.com/alchaincyf/huashu-report",
       "verified_at": "2026-11-20"
     },
+    "algorover/algorover-hub": {
+      "archived": false,
+      "created_at": "2026-10-29",
+      "description": "AlgoRover’s official plugin distribution repository for strategy research, backtesting, and trade execution.",
+      "disabled": false,
+      "discovery": "active",
+      "first_seen": "2026-12-31",
+      "forks": 5,
+      "full_name": "algorover/algorover-hub",
+      "id": 1437969335,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-30",
+      "score": 15.63,
+      "star_baseline_12m": null,
+      "star_baseline_6m": null,
+      "stars": 453,
+      "topics": [
+        "backtesting",
+        "chatgpt",
+        "claude",
+        "codex",
+        "codex-plugin",
+        "quantitative-trading-tool",
+        "trading-strategy-simulation",
+        "trading-toolkit"
+      ],
+      "url": "https://github.com/algorover/algorover-hub"
+    },
     "alleyway/add-tradingview-alerts-tool": {
       "archived": false,
       "created_at": "2020-09-28",
@@ -42927,6 +43561,33 @@
       ],
       "url": "https://github.com/fintechees/Expert-Advisor-Studio"
     },
+    "flagify-com/OctoMation": {
+      "archived": false,
+      "created_at": "2023-09-30",
+      "description": "OctoMation是一款免费的，具有可视化拖拽功能的编排与自动化产品。通过精心编排的Playbook，OctoMation能够联动数百款安全、网络、IT和SaaS等产品的基础能力。其主要特点包括低代码剧本编排、自动化事件响应、标准化流程操作以及可视化过程监控。  借助OctoMation，运营团队能够开展7x24小时自动化事件响应，不仅可以大幅减少对人员的过度依赖，还能确保团队工作质量始终维持在较高的水准上，最终实现“极速降本增效”。",
+      "disabled": false,
+      "discovery": "historical",
+      "first_seen": "2026-12-31",
+      "forks": 37,
+      "full_name": "flagify-com/OctoMation",
+      "id": 698622486,
+      "language": "Shell",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-31",
+      "score": 15.83,
+      "star_baseline_12m": {
+        "date": "2026-11-11",
+        "stars": 512
+      },
+      "star_baseline_6m": {
+        "date": "2026-11-11",
+        "stars": 512
+      },
+      "stars": 509,
+      "topics": [],
+      "url": "https://github.com/flagify-com/OctoMation",
+      "verified_at": "2026-12-31"
+    },
     "forgedeploy/ninjatrader-7": {
       "archived": false,
       "created_at": "2026-11-24",
@@ -43223,6 +43884,27 @@
       ],
       "url": "https://github.com/guangxiangdebizi/FinanceMCP",
       "verified_at": "2026-12-28"
+    },
+    "guchengwuyue/yshop-crm": {
+      "archived": false,
+      "created_at": "2019-11-07",
+      "description": "YSHOP意象AI-CRM，Spring Boot 3 + LangChain4j + Vue3 前后端分离，打通企业微信 SCRM 一体，AI 智能助手 + MCP 可接入，帮销售全流程管好客户，从线索到成交、续费与库存全链路覆盖，直接拉动销售业绩。",
+      "disabled": false,
+      "discovery": "historical",
+      "first_seen": "2026-12-31",
+      "forks": 569,
+      "full_name": "guchengwuyue/yshop-crm",
+      "id": 220248572,
+      "language": "Java",
+      "license": "MIT",
+      "pushed_at": "2026-12-31",
+      "score": 18.11,
+      "star_baseline_12m": null,
+      "star_baseline_6m": null,
+      "stars": 1897,
+      "topics": [],
+      "url": "https://github.com/guchengwuyue/yshop-crm",
+      "verified_at": "2026-12-31"
     },
     "hananedupouy/LLMs-in-Finance": {
       "archived": false,
@@ -46265,6 +46947,38 @@
       ],
       "url": "https://github.com/yeahrb/CEX-Option-Futures-Crypto-Quant-Algorithm-Trading-Bot"
     },
+    "yeonholee50/ampyfin": {
+      "archived": false,
+      "created_at": "2024-09-25",
+      "description": "End-to-end ensemble trading framework that trains, backtests, and promotes validated strategies to live execution.",
+      "disabled": false,
+      "discovery": "growth-watch",
+      "first_seen": "2026-12-31",
+      "forks": 132,
+      "full_name": "yeonholee50/ampyfin",
+      "id": 862829962,
+      "language": "Python",
+      "license": "MIT",
+      "pushed_at": "2026-08-06",
+      "score": 10.53,
+      "star_baseline_12m": null,
+      "star_baseline_6m": null,
+      "stars": 429,
+      "topics": [
+        "algo-trading",
+        "algorithmic-trading",
+        "ensemble-learning",
+        "finance",
+        "machine-learning",
+        "open-source",
+        "python",
+        "trade",
+        "trading-algorithms",
+        "trading-bot",
+        "trading-strategies"
+      ],
+      "url": "https://github.com/yeonholee50/ampyfin"
+    },
     "yyexee/stocks-agent": {
       "archived": false,
       "created_at": "2026-12-15",
@@ -47638,7 +48352,10 @@
       "2612.23219",
       "2612.23566",
       "2612.31148",
-      "2612.36412"
+      "2612.36412",
+      "2612.43403",
+      "2612.45617",
+      "2612.48039"
     ],
     "repository_names": [
       "0Chencc/clawgod",
@@ -47923,6 +48640,7 @@
       "alchaincyf/3d-vibe-coding-handbook",
       "alchaincyf/huashu-motion",
       "alchaincyf/huashu-report",
+      "algorover/algorover-hub",
       "alibaba/MNN",
       "alibaba/ServeGen",
       "alihaskar/pycharting",
@@ -48064,6 +48782,7 @@
       "finos/common-domain-model",
       "fintechees/Expert-Advisor-Studio",
       "fitchmultz/pi-posthorse",
+      "flagify-com/OctoMation",
       "flashinfer-ai/flashinfer",
       "forgedeploy/ninjatrader-7",
       "franzenzenhofer/big-arrow-on-the-screen",
@@ -48081,6 +48800,7 @@
       "google/artemis",
       "griddaimyorun/Metatraider-Traiding-Bot",
       "guangxiangdebizi/FinanceMCP",
+      "guchengwuyue/yshop-crm",
       "halfrost/Halfrost-Field",
       "hananedupouy/LLMs-in-Finance",
       "hanxiao/DeepSeek-V4.1-Flash-1017-FP8-abliterated-4x-RTX-PRO-6000",
@@ -48399,6 +49119,7 @@
       "yaya-sy/specspeech",
       "yeahrb/CEX-Option-Futures-Crypto-Quant-Algorithm-Trading-Bot",
       "yennanliu/InvestSkill",
+      "yeonholee50/ampyfin",
       "yetone/cumora",
       "yetone/magpie",
       "yjid/kensaku",

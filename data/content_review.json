@@ -11,12 +11,12 @@
   },
   "0105f1ecc8be4936e95236307947becfa841a1d328199352b6d8c037bd8cb1da": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "014097f6bdf421c7b58812268a34246e49386d05e19caf797604ae82ace524c4": {
     "policy_version": 2,
-    "revision": "2026-12-25",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "01d5d48f737704f258313a9495b2051a0dceef0b0be9e2f6d54cd4fe0aab9505": {
@@ -26,7 +26,7 @@
   },
   "01f202beb638810245cf92f9db91474a3682a609f3bc5b583ccae97e93ba35ca": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "unavailable"
   },
   "02949c1917bea870536b090355992768ad2cd7c192b59cfd34cd924b4103333e": {
@@ -81,7 +81,7 @@
   },
   "07d381f4a3b65a89025132ef16dab07601d4966546f9b32709c6e9a855f59a35": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "0858c8d26f81b5d04d18ddaaf364a6394f02211c41094f3d2328a3812453ce36": {
@@ -151,7 +151,7 @@
   },
   "0d5a4bf1b6b8829c3b84764470ef4f4181651d619e7cabf073f78fa48967d55a": {
     "policy_version": 2,
-    "revision": "2026-12-28",
+    "revision": "2026-12-31",
     "status": "excluded"
   },
   "0d94cf8b7302c6c73c24032ae4c3ea9f58867799ddec5451a5479f89643711ca": {
@@ -161,7 +161,7 @@
   },
   "0df1c78ea14afdf551dd1b261106956cedc29214829abf0c3fed3c88d3ce776a": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "0f031a438d9876db2274e98396886d2838e0010144c53ad862255582d601d958": {
@@ -201,7 +201,7 @@
   },
   "11b4039d7664690ed8d5f298e7c33173ef123d0cf78cb0a6d2334b01f8686d6c": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "1214b185a4de7cb517d22515999a39387deef031efe97aa972b5af4d463ae9c0": {
@@ -251,7 +251,7 @@
   },
   "166e053c945d0a77440d9bbfe1c977a2d44d995126ac7b4f935d1315c6254872": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "171f0b666d27a852183b03c576375173677ab697a92c7b5c5907ff4c688e2a9b": {
@@ -271,7 +271,7 @@
   },
   "1846971666a3f6c8b25d10da701ff396de5f0cbf80e84c9d2cc7f9a989d86e6f": {
     "policy_version": 2,
-    "revision": "2026-12-27",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "1895550d8b4f1148b60a90f2381954a2ef86f8810d410c329ba70dfcb8eb2648": {
@@ -355,7 +355,7 @@
   },
   "1e73037243f527f859bbd705068b623b1ff47ebf71fb460018186076a9ea14e8": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "1ebb632552ddce06753f8f163bb7c4ccf89d0a69916a7cdafd471cdd2a2724c6": {
@@ -450,7 +450,7 @@
   },
   "26ac2ff712a4891fb4cc5223574dbac3cf1a9e1b8dd86aa2385432a84c21581d": {
     "policy_version": 2,
-    "revision": "2026-12-24",
+    "revision": "2026-12-30",
     "status": "excluded"
   },
   "26d30b5ef856be4934f0a89994117bba0334ad0cbe4164ab2a401b8cb418d135": {
@@ -475,7 +475,7 @@
   },
   "29823a8e7f2a2f3f0e0f15681e8d507c9f12c589dcbf6187b0e2ad1e2285221d": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "2a7321057ac1a540de065ca4d50261dade753b2182d4f5353f5506a2dd6d5843": {
@@ -508,9 +508,14 @@
     "revision": "2026-09-07",
     "status": "passed"
   },
+  "2bd4230411c7b54a85c369a48465ea1f2c5e101cf6f382f1ff0d46a2cf3390e5": {
+    "policy_version": 2,
+    "revision": "2026-08-06",
+    "status": "passed"
+  },
   "2bd6a3dadd587a129d3c50875aa9843add21f345e51359222332af4a12581f41": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "2bea803e0d6026a6e08070add0ac8f1d60d6d5b2f1c5b984e3f3545e7fac2938": {
@@ -723,7 +728,7 @@
   },
   "3af81f34749e5b7949a77b87fb65ac47d896ae89e7a1616deac93e53cfc14ce2": {
     "policy_version": 2,
-    "revision": "2026-12-28",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "3ce19775cd1a40f39546c073a906ef2ea38f0dd155a5cda37e6d339554349a56": {
@@ -773,7 +778,7 @@
   },
   "42899a0cfa0dd9196d9d38c0bff449983cb133dfc4f996740102316299230d89": {
     "policy_version": 2,
-    "revision": "2026-12-28",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "42c9f59310819932697008fbc94474674aad7cc019055a32ab120dfe6771a645": {
@@ -823,7 +828,7 @@
   },
   "45525008a33b56b45a3f2003464684d8552896cd5f68cb5c1ff88027ed35dc3f": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "4709fd76123ae72f8ba3df52225a20461a0af106045db9e25a03ae245a0ed0f3": {
@@ -838,7 +843,7 @@
   },
   "4793d6817187072f7d103b7b28cbf6a3eaa5b53158e2d03160ac4cd5c3c1e4ea": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "492b495f3ecc533f5f243cf62dd5c6b074e00823b19605dc91554a89f2dd3ba4": {
@@ -912,7 +917,7 @@
   },
   "50abe543ced3fd3fd84af56ee5ae104d6a6f7a58a5660620e9f817b6d2999ef3": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "50cc292db4ce57e69bf36215e591ad2392d15d55278e35b1ebf7f14dc495e707": {
@@ -942,7 +947,7 @@
   },
   "51a63d5b0cc010122f999b1505a07fe7eb75af9e8584347129e31f45d433a437": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "5274d33334a84ee7d74ef144b4711fded35edc2274b3f24b995abba091120e61": {
@@ -957,7 +962,7 @@
   },
   "53249347065fe8b4a4fcb8b18f4333ed75985285f2002ea9a3f3098dcf671dcf": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "53805acb62d84e4daf04806e98a6719948bb86a1793d0abad299aac7dd7313d4": {
@@ -982,7 +987,7 @@
   },
   "54a089f281475c9c1cbcd813af957fefba8ea219274232f28ae2724453dc9b40": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "excluded"
   },
   "54d44c78106e849e4b68ac756f58a3ad889ef9753eba39ab857a6fb871744d16": {
@@ -992,7 +997,7 @@
   },
   "54fc9f958f2f0e7058fbe8545be3f3a2e7f3cfdbb898f6f47a16292e813c2117": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "55212a1571e0eb96fc04c6b39ebc50f95b66c3ea2a37fbc79254abda6be05f2d": {
@@ -1067,7 +1072,7 @@
   },
   "5992cb59febb5f36f8c959b713fcbb9972fa48e7f8ef622b63a2ea38c7c50f5e": {
     "policy_version": 2,
-    "revision": "2026-12-24",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "59da4a48e78215e4c8f9095e5d804f6803cd1a50ab14881764d7559e88760d82": {
@@ -1122,7 +1127,7 @@
   },
   "5ce11f6e6dfcc6ba65efcdfce0a6f92fc5a93ba988c2f3f662d22f582e25b8b2": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "5ce65e7b2a37b6bb62872717d6fb09781cede7647359af76ee3f7eb0756b5cad": {
@@ -1156,7 +1161,7 @@
   },
   "5fb5fa89e7c46f3cb8635ab5136e08ab745302f7dfa58b186873a5a52c25c0a0": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "5fdfc815d103594ad320f36e3283359186466387715a743a6954f8af0d8a6c0e": {
@@ -1223,6 +1228,11 @@
     "revision": "2025-07-04",
     "status": "passed"
   },
+  "64669e308c819f4f778e923e4c95b1a283499e3707e3498d5776f4e44dcd5c3d": {
+    "policy_version": 2,
+    "revision": "2026-12-31",
+    "status": "passed"
+  },
   "64b89b1dd147088d70e0be6d0ea92f213d4dca739fa1e0a3b468332a5599ba68": {
     "policy_version": 2,
     "revision": "2026-08-25",
@@ -1254,7 +1264,7 @@
   },
   "66924e1578458de6848dc0a0d4e1e37283c6d5f5a06fea427c280b20470c1b5b": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "67a5e19792a3591a0fb23f52ce96c98aea7ac009b6d5e5b26efa6e5b8412bdb1": {
@@ -1279,7 +1289,7 @@
   },
   "6d46c964723658a9e6f04646676d5316ff602d2bae893fd174774802f57f0976": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "6db022f257909d2053b4c2359c084a10fad1ea5238b8760aab6a663decbc12fa": {
@@ -1409,7 +1419,7 @@
   },
   "76b7b64449704713da23e640c2b84ad4f4dd833d53d1716c9216c98c20f4a997": {
     "policy_version": 2,
-    "revision": "2026-12-24",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "7724900c5d82712cc7ae6f9bbd2643bd22b096f23cce0cad5dade36a4032de9f": {
@@ -1518,7 +1528,7 @@
   },
   "8055d870390449dbd97298e2cb01a06f294c12057d865ea29f3105719a65ed72": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "80c730d7f1821105b62e8299f7a998fc6eeb29d14d6d500f2c01c9cb0f0a8a13": {
@@ -1623,7 +1633,7 @@
   },
   "8709b8bc95c4504a3ef02a34a00a33fcf4eb35182dce19da34b706d7f00b2109": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "876fcb9edf0ecacc1f76ebdf436bb6c317af4af7e6307b03943a32074f696f45": {
@@ -1663,7 +1673,7 @@
   },
   "8ac9b6de890cbc4c247dd8f40bc29abc182c60a7f1d7262ebefb5a113bf68343": {
     "policy_version": 2,
-    "revision": "2026-12-28",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "8b18d45d704067f5c1a00532e0db95626a4089ec6e2a41138447ca2747dd3b92": {
@@ -1703,12 +1713,12 @@
   },
   "8e357117c5a0ddc8a3ec2841b8a12ac49c105ebc4c93483ecb87b065db62a1f8": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "8ec39546cfd1a5a044883461364ab21727a0ab0e46db0c3c750c25dff6a50175": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "8f0ac1eb2fcd54baea848c1c5711871874d7778cb71b733cdf06874d4a12a1e0": {
@@ -1733,7 +1743,7 @@
   },
   "8fcf9c9d740a2a26b42cd369d274493990a10c2bf78784e7d66a5734266602c6": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "903198db8afcec78ce5b3e41e36d46d9f72a0fc97d685fa8eac1565fe9965f08": {
@@ -1842,7 +1852,7 @@
   },
   "99c3ac233976915ce504a3260a5485cae30cfa1f41a65495b540c0f4d3532a0b": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "99db71354e8e1117fcff661ed321c8dc435316f8152d9951fa0910f64f58075e": {
@@ -1897,7 +1907,7 @@
   },
   "a251dc337b4cab60ec841d599fd376097f7583365c97fcc0ca121f16351f54c5": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "a26ae20ce9712bfbce91fddb258fc46109b9cd5521021b2e39765aeb113183fc": {
@@ -1932,7 +1942,7 @@
   },
   "a4e4c5a475eae4e2742d323913078b37424dcbb053a474a4bd293c355508a3e8": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "a4fee3198b2be904a0237ac4291d94e1fcc175abadb4eac83bc751858ac94302": {
@@ -2032,7 +2042,7 @@
   },
   "ae513b22bd22c3bbd1d81f5da1319bc7f92be9ec57a5a4a99d2214dd1210bc87": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "ae79e83b5a6db77627ec8d0f215b1f5edb4b1fca5c21ebffd7e394d73396b137": {
@@ -2230,7 +2240,7 @@
   },
   "b9e2706e278b0e6588b61f0ad2bb2751b33c0a8a4e7e651cfc525ef5c8ab8cc9": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "ba7ccf4140d3cf67541167c65a3c9a526379d66af3f4eadbcc7d7d5df7382307": {
@@ -2295,7 +2305,7 @@
   },
   "be69bc3a060895afd711f786deabeb86a210552be5d9de3996aee380e653840e": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "be6c97a465348faadb59bfa6ad877d5a1051b333865e9dd732709d25b7a6c601": {
@@ -2380,7 +2390,7 @@
   },
   "c471b468b0d168d49520c3c274aa95978c4a9f4033b4629a3cbc5f6392a9f101": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "c50a8ca7eb093a66b616e4a68f5f1656fbcbd32849548db2795c0f8b595dfc6a": {
@@ -2390,7 +2400,7 @@
   },
   "c5a2cda6f8513ac5cc6b5683ad3705388b7ba3e1f563f5caed41886574230ad0": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "c5f721ba1e403f3da9761949e877f5051962a7d460921cb89efbfda8030062b1": {
@@ -2425,7 +2435,7 @@
   },
   "c796be38f576a4a4f44d5f9de86d0a5799f1f1040bcf553a8132fb8265500b23": {
     "policy_version": 2,
-    "revision": "2026-12-28",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "c83d8514bc2b595fc8a7e3b7add6cacfd32b9c89a9af886b82e869735fb055f9": {
@@ -2534,7 +2544,7 @@
   },
   "d113704e2c6a7213abe9b14abd1f7024228d05a827ab487d279654cd871bcaa5": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "excluded"
   },
   "d16aa29b8998dfac439683831691b511e94af3779ceeae4dea730b86bec01955": {
@@ -2623,12 +2633,12 @@
   },
   "d5ba2b61fb6949133f9398da1b7d1a96404d76344a99ee1ce96718a0d0a74620": {
     "policy_version": 2,
-    "revision": "2026-12-30",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "d779bf7cf55c24a0c3776e955a0da27e0a6d64908c4de11f544eee95e2518bfb": {
     "policy_version": 2,
-    "revision": "2026-10-14",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "d77d6bc3160a433a89b064bff05be420c0c67562bb1d7a0c7bbca7093a886b57": {
@@ -2668,7 +2678,7 @@
   },
   "dadf60002625e99778ab6c0a1bee2c075b5594ab9b4aef1f9c0adb3909fd44dc": {
     "policy_version": 2,
-    "revision": "2026-12-25",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "db165f6e053268457b369eddaaae6b11b90cf0ffe15de8da37480b6388088e75": {
@@ -2723,7 +2733,7 @@
   },
   "dfef27720abbd2b06291ae5f23d8037dcd3c3c3eb1f0a5a8479ca76e93c1854d": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "e13cd08e9ab096eaeb317b0a882f0d1a30c76bcf02ed77c99f126027e92359d5": {
@@ -2753,7 +2763,7 @@
   },
   "e2c76980fa4b6c2c441c29135f625e22736d6637d912ca6e24f54aea4c4eda40": {
     "policy_version": 2,
-    "revision": "2026-12-29",
+    "revision": "2026-12-30",
     "status": "passed"
   },
   "e575c7338a491eb433ded9391c0e206d99779e8120d53adffd1fa729d9917087": {
@@ -2830,9 +2840,19 @@
     "revision": "2026-05-16",
     "status": "passed"
   },
+  "ec5d5f77e836554cf0dd05623aef7f30e85ab9ff6866a3fb8714b8a071a04ebc": {
+    "policy_version": 2,
+    "revision": "2026-12-30",
+    "status": "passed"
+  },
   "ecbd07eb80ab4d4d43890b2938fd0d817c2b9c70db0167716a9fb5ae380bd62e": {
     "policy_version": 2,
-    "revision": "2026-12-28",
+    "revision": "2026-12-31",
+    "status": "passed"
+  },
+  "ecf1e5931edab452df0bdeb328d9c8e560e5cd4b6abae8f49410df3d506478bd": {
+    "policy_version": 2,
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "ed31c6c945b1ea2ce214d86d3a221e6f48b69354c9927a87aaba172067d4d37d": {
@@ -3002,7 +3022,7 @@
   },
   "fc942dac10e37d791c72911d4488ff023d749b512ce0182eb6a68e231c135916": {
     "policy_version": 2,
-    "revision": "2026-12-09",
+    "revision": "2026-12-31",
     "status": "passed"
   },
   "fcea423eed3ef4f89371712e3c3c5d45db5179dc5b0c10f0fef8b5d7e4fb021c": {
